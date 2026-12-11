@@ -115,4 +115,4 @@ ControlNet 锁定预训练扩散模型（如 Stable Diffusion）参数，复制�
 - [\[ICCV 2023\] X-Mesh: Text-driven 3D Stylization](x_mesh_towards_fast_and_accurate_text_driven_3d_stylization_via.md)
 - [\[CVPR 2025\] TRELLIS: Structured 3D Latents](../CVPR/structured_3d_latents_for_scalable_and_versatile_3d_generation_trellis.md)
 - [\[CVPR 2024\] RichDreamer: Normal-Depth Diffusion](../CVPR/richdreamer_a_generalizable_normal_depth_diffusion_model_for_detail.md)
-- [\[NeurIPS 2024\] Atlas3D: Physically Constrained Text-to-3D](../NEURIPS/atlas3d_physically_constrained_self_supporting_text_to_3d_for.md)
+- [\[NeurIPS 2024\] Atlas3D: Physically Constrained Text-to-3D](../NeurIPS/atlas3d_physically_constrained_self_supporting_text_to_3d_for.md)

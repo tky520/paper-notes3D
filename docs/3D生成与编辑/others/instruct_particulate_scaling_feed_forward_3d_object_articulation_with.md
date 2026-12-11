@@ -139,6 +139,6 @@ Instruct-Particulate 把"从 3D mesh 恢复关节结构"这一数据稀缺任务
 
 ## 相关论文
 - [\[ICCV 2025\] DSO: Aligning 3D Generators with Simulation Feedback（同团队）](../ICCV/dso_aligning_3d_generators_with_simulation_feedback_for_physical.md)
-- [\[NeurIPS 2025\] PhysX-3D: Physical-Grounded 3D Asset Generation](../NEURIPS/physx_3d_physical_grounded_3d_asset_generation.md)
+- [\[NeurIPS 2025\] PhysX-3D: Physical-Grounded 3D Asset Generation](../NeurIPS/physx_3d_physical_grounded_3d_asset_generation.md)
 - [\[CVPR 2019\] PartNet: A Large-scale Benchmark for Part-level 3D Understanding](../CVPR/partnet_a_large_scale_benchmark_for_fine_grained_and_hierarchical_part.md)
 - [\[CVPR 2025\] TRELLIS: Structured 3D Latents](../CVPR/structured_3d_latents_for_scalable_and_versatile_3d_generation_trellis.md)

@@ -105,4 +105,4 @@ VQ-VAE 通过两处关键改动把 VAE 改造成**离散表示学习器**：①�
 - [\[CVPR 2025\] TRELLIS: Structured 3D Latents](../CVPR/structured_3d_latents_for_scalable_and_versatile_3d_generation_trellis.md)
 - [\[ICLR 2026\] CAD Tokenizer: Modality-Specific Tokenization](../ICLR/cad_tokenize_towards_text_based_cad_prototyping_via_modality_specific.md)
 - [\[ICML 2021\] Learning Transferable Visual Models (CLIP)](../ICML/learning_transferable_visual_models_from_natural_language_supervision.md)
-- [\[NeurIPS 2023\] Direct Preference Optimization](../NEURIPS/direct_preference_optimization_your_language_model_is_secretly_a.md)
+- [\[NeurIPS 2023\] Direct Preference Optimization](../NeurIPS/direct_preference_optimization_your_language_model_is_secretly_a.md)

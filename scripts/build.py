@@ -25,20 +25,20 @@ TOPIC = "3D生成与编辑"
 CARD_MAX = 12  # 首页每张会议卡片最多列出的论文数
 TOPIC_DIR = os.path.join(DOCS, TOPIC)
 
-CONFS = ["SIGGRAPH", "CVPR", "AAAI", "ICLR", "ICML", "NEURIPS", "ICCV", "ECCV", "others"]
+CONFS = ["SIGGRAPH", "CVPR", "AAAI", "ICLR", "ICML", "NeurIPS", "ICCV", "ECCV", "others"]
 CONF_EMOJI = {
     "SIGGRAPH": "🎨", "CVPR": "📷", "AAAI": "🤖", "ICLR": "🔬", "ICML": "🧪",
-    "NEURIPS": "🧠", "ICCV": "📹", "ECCV": "👁️", "others": "📂",
+    "NeurIPS": "🧠", "ICCV": "📹", "ECCV": "👁️", "others": "📂",
 }
 CONF_SHORT = {
     "SIGGRAPH": "SIGGRAPH / Asia / ACM TOG", "CVPR": "CVPR", "AAAI": "AAAI", "ICLR": "ICLR",
-    "ICML": "ICML", "NEURIPS": "NeurIPS", "ICCV": "ICCV", "ECCV": "ECCV",
+    "ICML": "ICML", "NeurIPS": "NeurIPS", "ICCV": "ICCV", "ECCV": "ECCV",
     "others": "arXiv / TMLR / 期刊等",
 }
 CONF_DESC = {
     "SIGGRAPH": "SIGGRAPH / SIGGRAPH Asia / ACM TOG",
     "CVPR": "CVPR", "AAAI": "AAAI", "ICLR": "ICLR", "ICML": "ICML",
-    "NEURIPS": "NeurIPS", "ICCV": "ICCV", "ECCV": "ECCV",
+    "NeurIPS": "NeurIPS", "ICCV": "ICCV", "ECCV": "ECCV",
     "others": "arXiv / TMLR / 期刊 / 专题会议",
 }
 
@@ -53,7 +53,7 @@ VENUE_DISPLAY = {"siggraph": "SIGGRAPH", "arxiv": "arXiv", "NIPS": "NeurIPS", "T
 VENUE_TO_CONF = {
     "SIGGRAPH Asia": "SIGGRAPH", "SIGGRAPH": "SIGGRAPH", "siggraph": "SIGGRAPH",
     "ACM TOG": "SIGGRAPH", "TOG": "SIGGRAPH",
-    "CVPR": "CVPR", "NeurIPS": "NEURIPS", "NIPS": "NEURIPS",
+    "CVPR": "CVPR", "NeurIPS": "NeurIPS", "NIPS": "NeurIPS",
     "ICCV": "ICCV", "ICLR": "ICLR", "ICML": "ICML", "AAAI": "AAAI", "ECCV": "ECCV",
 }
 # 中文标题的手工 slug

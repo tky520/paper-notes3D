@@ -108,7 +108,7 @@ Circular-DPO 解决多阶段 3D 生成对齐的核心难题：像 TRELLIS 这样
 - 对我的价值: ⭐⭐⭐⭐⭐⭐ TRELLIS 两阶段结构对齐的直接方案，DSO-v2 关键参考
 
 ## 相关论文
-- [\[NeurIPS 2023\] Direct Preference Optimization (DPO)](../NEURIPS/direct_preference_optimization_your_language_model_is_secretly_a.md)
+- [\[NeurIPS 2023\] Direct Preference Optimization (DPO)](../NeurIPS/direct_preference_optimization_your_language_model_is_secretly_a.md)
 - [\[ICCV 2025\] DSO: Aligning 3D Generators（单阶段对齐）](../ICCV/dso_aligning_3d_generators_with_simulation_feedback_for_physical.md)
 - [\[CVPR 2025\] TRELLIS: Structured 3D Latents（两阶段生成）](structured_3d_latents_for_scalable_and_versatile_3d_generation_trellis.md)
 - [\[ICML 2026\] GIFT: Geometric Feedback Bootstrap](../ICML/gift_bootstrapping_image_to_cad_program_synthesis_via_geometric_feedback.md)

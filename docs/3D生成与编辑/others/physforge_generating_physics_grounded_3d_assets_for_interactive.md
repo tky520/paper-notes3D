@@ -119,7 +119,7 @@ PhysForge（腾讯混元 + HKU 等）提出**解耦两阶段框架**生成物理
 - 对我的价值: ⭐⭐⭐⭐⭐ 蓝图式可控生成 + 物理属性联合建模，对我的家具生成 pipeline 有直接价值
 
 ## 相关论文
-- [\[NeurIPS 2025\] PhysX-3D: Physical-Grounded 3D Asset Generation](../NEURIPS/physx_3d_physical_grounded_3d_asset_generation.md)
+- [\[NeurIPS 2025\] PhysX-3D: Physical-Grounded 3D Asset Generation](../NeurIPS/physx_3d_physical_grounded_3d_asset_generation.md)
 - [\[arXiv 2026\] Instruct-Particulate: Scaling Articulation with Kinematic Control](instruct_particulate_scaling_feed_forward_3d_object_articulation_with.md)
 - [\[arXiv 2026\] PhyScene3D: Physically Consistent Tabletop Scenes](physcene3d_physically_consistent_interactive_3d_tabletop_scene.md)
 - [\[CVPR 2025\] TRELLIS: Structured 3D Latents](../CVPR/structured_3d_latents_for_scalable_and_versatile_3d_generation_trellis.md)

@@ -1,10 +1,10 @@
 ---
 title: >-
-  3D生成与编辑 · NEURIPS 论文汇总 · 9 篇论文解读
+  3D生成与编辑 · NeurIPS 论文汇总 · 9 篇论文解读
 description: >-
-  9 篇 NEURIPS（NeurIPS）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
+  9 篇 NeurIPS（NeurIPS）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
 tags:
-  - "NEURIPS"
+  - "NeurIPS"
   - "3D生成与编辑"
   - "论文解读"
   - "论文笔记"
@@ -30,7 +30,7 @@ item_list:
 item_total: 9
 ---
 
-# 🧠 NEURIPS
+# 🧠 NeurIPS
 
 **3D生成与编辑** · **9** 篇论文解读 · NeurIPS
 

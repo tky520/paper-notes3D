@@ -125,4 +125,4 @@ VQ-VAE 学习离散表示；下游 LLM 在该表示上做文本条件的统一�
 - [\[CVPR 2026\] CAD-Refiner: Unified Framework for CAD Generation and Editing](../CVPR/cad_refiner_a_unified_framework_for_cad_generation_and_iterative_editing.md)
 - [\[ICLR 2026\] Seek-CAD: Self-refined Generative Modeling via DeepSeek](seek_cad_a_self_refined_generative_modeling_for_3d_parametric_cad.md)
 - [\[ICML 2025\] CAD-Editor: A Locate-then-Infill Framework](../ICML/cad_editor_a_locate_then_infill_framework_with_automated_training_data.md)
-- [\[NeurIPS 2024\] Text2CAD: Generating Sequential CAD Models](../NEURIPS/text2cad_generating_sequential_cad_models_from_beginner_to_expert.md)
+- [\[NeurIPS 2024\] Text2CAD: Generating Sequential CAD Models](../NeurIPS/text2cad_generating_sequential_cad_models_from_beginner_to_expert.md)

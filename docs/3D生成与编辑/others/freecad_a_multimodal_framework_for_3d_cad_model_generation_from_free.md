@@ -83,5 +83,5 @@ tags:
 - 对我的价值: ⭐⭐⭐⭐ 多模态自由输入对设计生成接口有借鉴
 
 ## 相关论文
-- [\[NeurIPS 2024\] Text2CAD: Generating Sequential CAD Models from Text Prompts](../NEURIPS/text2cad_generating_sequential_cad_models_from_beginner_to_expert.md)
+- [\[NeurIPS 2024\] Text2CAD: Generating Sequential CAD Models from Text Prompts](../NeurIPS/text2cad_generating_sequential_cad_models_from_beginner_to_expert.md)
 - [\[AAAI 2025\] CAD-GPT: Synthesising CAD Construction Sequence with Spatial Reasoning](../AAAI/cad_gpt_synthesising_cad_construction_sequence_with_spatial_reasoning.md)

@@ -125,4 +125,4 @@ Pointer-CAD 把 CAD 生成分解为多个步骤，每步的生成都以**文本�
 - [\[ECCV 2026\] Pointer-CAD v2: Plan-Then-Construct with Dimension-Aware Precision](../ECCV/pointer_cad_v2_plan_then_construct_cad_generation_with_dimension_aware.md)
 - [\[CVPR 2026\] CAD-Refiner: Unified Framework for CAD Generation and Editing](cad_refiner_a_unified_framework_for_cad_generation_and_iterative_editing.md)
 - [\[CVPR 2026\] CADFS: A Big CAD Program Dataset and Framework](cadfs_a_big_cad_program_dataset_and_framework_for_computer_aided.md)
-- [\[NeurIPS 2024\] Text2CAD: Generating Sequential CAD Models](../NEURIPS/text2cad_generating_sequential_cad_models_from_beginner_to_expert.md)
+- [\[NeurIPS 2024\] Text2CAD: Generating Sequential CAD Models](../NeurIPS/text2cad_generating_sequential_cad_models_from_beginner_to_expert.md)

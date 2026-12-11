@@ -216,7 +216,7 @@ hide:
 
 <div class="conf-card" markdown>
 
-### 🧠 [NEURIPS](3D生成与编辑/NEURIPS/index.md)
+### 🧠 [NeurIPS](3D生成与编辑/NeurIPS/index.md)
 
 <div class="conf-count">9 篇 · NeurIPS</div>
 
@@ -224,30 +224,30 @@ hide:
 <div class="area-group">
 <div class="area-group-label">2025</div>
 <div class="area-tags">
-<a class="area-tag" href="3D生成与编辑/NEURIPS/cad_coder_text_to_cad_generation_with_chain_of_thought_and_geometric.md">CAD-Coder</a>
-<a class="area-tag" href="3D生成与编辑/NEURIPS/geocad_local_geometry_controllable_cad_generation_with_large_language.md">GeoCAD</a>
-<a class="area-tag" href="3D生成与编辑/NEURIPS/partcad_learning_cad_modeling_sequences_via_projection_and_part.md">PartCAD</a>
-<a class="area-tag" href="3D生成与编辑/NEURIPS/physx_3d_physical_grounded_3d_asset_generation.md">PhysX-3D</a>
+<a class="area-tag" href="3D生成与编辑/NeurIPS/cad_coder_text_to_cad_generation_with_chain_of_thought_and_geometric.md">CAD-Coder</a>
+<a class="area-tag" href="3D生成与编辑/NeurIPS/geocad_local_geometry_controllable_cad_generation_with_large_language.md">GeoCAD</a>
+<a class="area-tag" href="3D生成与编辑/NeurIPS/partcad_learning_cad_modeling_sequences_via_projection_and_part.md">PartCAD</a>
+<a class="area-tag" href="3D生成与编辑/NeurIPS/physx_3d_physical_grounded_3d_asset_generation.md">PhysX-3D</a>
 </div>
 </div>
 <div class="area-group">
 <div class="area-group-label">2024</div>
 <div class="area-tags">
-<a class="area-tag" href="3D生成与编辑/NEURIPS/atlas3d_physically_constrained_self_supporting_text_to_3d_for.md">Atlas3D</a>
-<a class="area-tag" href="3D生成与编辑/NEURIPS/physically_compatible_3d_object_modeling_from_a_single_image.md">Physically Compatible…</a>
-<a class="area-tag" href="3D生成与编辑/NEURIPS/text2cad_generating_sequential_cad_models_from_beginner_to_expert.md">Text2CAD</a>
+<a class="area-tag" href="3D生成与编辑/NeurIPS/atlas3d_physically_constrained_self_supporting_text_to_3d_for.md">Atlas3D</a>
+<a class="area-tag" href="3D生成与编辑/NeurIPS/physically_compatible_3d_object_modeling_from_a_single_image.md">Physically Compatible…</a>
+<a class="area-tag" href="3D生成与编辑/NeurIPS/text2cad_generating_sequential_cad_models_from_beginner_to_expert.md">Text2CAD</a>
 </div>
 </div>
 <div class="area-group">
 <div class="area-group-label">2023</div>
 <div class="area-tags">
-<a class="area-tag" href="3D生成与编辑/NEURIPS/direct_preference_optimization_your_language_model_is_secretly_a.md">Direct Preference…</a>
+<a class="area-tag" href="3D生成与编辑/NeurIPS/direct_preference_optimization_your_language_model_is_secretly_a.md">Direct Preference…</a>
 </div>
 </div>
 <div class="area-group">
 <div class="area-group-label">2017</div>
 <div class="area-tags">
-<a class="area-tag" href="3D生成与编辑/NEURIPS/attention_is_all_you_need.md">Attention Is All You…</a>
+<a class="area-tag" href="3D生成与编辑/NeurIPS/attention_is_all_you_need.md">Attention Is All You…</a>
 </div>
 </div>
 </div>

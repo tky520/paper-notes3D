@@ -99,6 +99,6 @@ X-Mesh：裸 mesh → X-Mesh（TDAM + 文本引导）→ 风格化 mesh → CLIP
 
 ## 相关论文
 - [\[ICCV 2023\] ControlNet: Conditional Control to Diffusion Models](adding_conditional_control_to_text_to_image_diffusion_models_controlnet.md)
-- [\[NeurIPS 2024\] Atlas3D: Physically Constrained Self-Supporting Text-to-3D](../NEURIPS/atlas3d_physically_constrained_self_supporting_text_to_3d_for.md)
+- [\[NeurIPS 2024\] Atlas3D: Physically Constrained Self-Supporting Text-to-3D](../NeurIPS/atlas3d_physically_constrained_self_supporting_text_to_3d_for.md)
 - [\[CVPR 2023\] Objaverse: A Universe of Annotated 3D Objects](../CVPR/objaverse_a_universe_of_annotated_3d_objects.md)
 - [\[CVPR 2025\] TRELLIS: Structured 3D Latents](../CVPR/structured_3d_latents_for_scalable_and_versatile_3d_generation_trellis.md)

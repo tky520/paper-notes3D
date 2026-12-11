@@ -85,5 +85,5 @@ text-to-CAD 与 image-to-CAD 均达 SOTA，大幅超越基线，分布内外几�
 - 对我的价值: ⭐⭐⭐⭐⭐ RL+统一奖励与我的多目标结构优化同构
 
 ## 相关论文
-- [\[NeurIPS 2025\] CAD-Coder: Text-to-CAD with CoT and Geometric Reward](../NEURIPS/cad_coder_text_to_cad_generation_with_chain_of_thought_and_geometric.md)
+- [\[NeurIPS 2025\] CAD-Coder: Text-to-CAD with CoT and Geometric Reward](../NeurIPS/cad_coder_text_to_cad_generation_with_chain_of_thought_and_geometric.md)
 - [\[ICML 2025\] CADFusion: Text-to-CAD via Visual Feedback](../ICML/text_to_cad_generation_through_infusing_visual_feedback_in_large.md)

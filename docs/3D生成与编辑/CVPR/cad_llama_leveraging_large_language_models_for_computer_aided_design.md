@@ -86,5 +86,5 @@ SPCC 预训练 + CAD 指令微调两阶段，让通用 LLM 迁移到 CAD 参数�
 - 对我的价值: ⭐⭐⭐⭐ LLM+CAD 表示设计对我有启发
 
 ## 相关论文
-- [\[NeurIPS 2024\] Text2CAD: Generating Sequential CAD Models from Text Prompts](../NEURIPS/text2cad_generating_sequential_cad_models_from_beginner_to_expert.md)
+- [\[NeurIPS 2024\] Text2CAD: Generating Sequential CAD Models from Text Prompts](../NeurIPS/text2cad_generating_sequential_cad_models_from_beginner_to_expert.md)
 - [\[ICCV 2021\] DeepCAD: A Deep Generative Network for CAD Models](../ICCV/deepcad_a_deep_generative_network_for_computer_aided_design_models.md)

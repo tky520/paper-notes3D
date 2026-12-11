@@ -23,7 +23,7 @@ item_total: 91
 | 🤖 AAAI | AAAI | 3 | [AAAI/index.md](AAAI/index.md) |
 | 🔬 ICLR | ICLR | 5 | [ICLR/index.md](ICLR/index.md) |
 | 🧪 ICML | ICML | 5 | [ICML/index.md](ICML/index.md) |
-| 🧠 NEURIPS | NeurIPS | 9 | [NEURIPS/index.md](NEURIPS/index.md) |
+| 🧠 NeurIPS | NeurIPS | 9 | [NeurIPS/index.md](NeurIPS/index.md) |
 | 📹 ICCV | ICCV | 6 | [ICCV/index.md](ICCV/index.md) |
 | 👁️ ECCV | ECCV | 1 | [ECCV/index.md](ECCV/index.md) |
 | 📂 others | arXiv / TMLR / 期刊 / 专题会议 | 30 | [others/index.md](others/index.md) |
@@ -90,17 +90,17 @@ item_total: 91
 - [Text-to-CAD Generation Through Infusing Visual Feedback in Large Language Models (CADFusion)](ICML/text_to_cad_generation_through_infusing_visual_feedback_in_large.md) · ICML 2025
 - [Learning Transferable Visual Models From Natural Language Supervision (CLIP)](ICML/learning_transferable_visual_models_from_natural_language_supervision.md) · ICML 2021
 
-### 🧠 NEURIPS（9）
+### 🧠 NeurIPS（9）
 
-- [CAD-Coder: Text-to-CAD Generation with Chain-of-Thought and Geometric Reward](NEURIPS/cad_coder_text_to_cad_generation_with_chain_of_thought_and_geometric.md) · NeurIPS 2025
-- [GeoCAD: Local Geometry-Controllable CAD Generation with Large Language Models](NEURIPS/geocad_local_geometry_controllable_cad_generation_with_large_language.md) · NeurIPS 2025
-- [PartCAD: Learning CAD Modeling Sequences via Projection and Part Awareness (from Point Clouds)](NEURIPS/partcad_learning_cad_modeling_sequences_via_projection_and_part.md) · NeurIPS 2025
-- [PhysX-3D: Physical-Grounded 3D Asset Generation](NEURIPS/physx_3d_physical_grounded_3d_asset_generation.md) · NeurIPS 2025
-- [Atlas3D: Physically Constrained Self-Supporting Text-to-3D for Simulation and Fabrication](NEURIPS/atlas3d_physically_constrained_self_supporting_text_to_3d_for.md) · NeurIPS 2024
-- [Physically Compatible 3D Object Modeling from a Single Image](NEURIPS/physically_compatible_3d_object_modeling_from_a_single_image.md) · NeurIPS 2024
-- [Text2CAD: Generating Sequential CAD Models from Beginner-to-Expert Level Text Prompts](NEURIPS/text2cad_generating_sequential_cad_models_from_beginner_to_expert.md) · NeurIPS 2024
-- [Direct Preference Optimization: Your Language Model is Secretly a Reward Model](NEURIPS/direct_preference_optimization_your_language_model_is_secretly_a.md) · NeurIPS 2023
-- [Attention Is All You Need](NEURIPS/attention_is_all_you_need.md) · NeurIPS 2017
+- [CAD-Coder: Text-to-CAD Generation with Chain-of-Thought and Geometric Reward](NeurIPS/cad_coder_text_to_cad_generation_with_chain_of_thought_and_geometric.md) · NeurIPS 2025
+- [GeoCAD: Local Geometry-Controllable CAD Generation with Large Language Models](NeurIPS/geocad_local_geometry_controllable_cad_generation_with_large_language.md) · NeurIPS 2025
+- [PartCAD: Learning CAD Modeling Sequences via Projection and Part Awareness (from Point Clouds)](NeurIPS/partcad_learning_cad_modeling_sequences_via_projection_and_part.md) · NeurIPS 2025
+- [PhysX-3D: Physical-Grounded 3D Asset Generation](NeurIPS/physx_3d_physical_grounded_3d_asset_generation.md) · NeurIPS 2025
+- [Atlas3D: Physically Constrained Self-Supporting Text-to-3D for Simulation and Fabrication](NeurIPS/atlas3d_physically_constrained_self_supporting_text_to_3d_for.md) · NeurIPS 2024
+- [Physically Compatible 3D Object Modeling from a Single Image](NeurIPS/physically_compatible_3d_object_modeling_from_a_single_image.md) · NeurIPS 2024
+- [Text2CAD: Generating Sequential CAD Models from Beginner-to-Expert Level Text Prompts](NeurIPS/text2cad_generating_sequential_cad_models_from_beginner_to_expert.md) · NeurIPS 2024
+- [Direct Preference Optimization: Your Language Model is Secretly a Reward Model](NeurIPS/direct_preference_optimization_your_language_model_is_secretly_a.md) · NeurIPS 2023
+- [Attention Is All You Need](NeurIPS/attention_is_all_you_need.md) · NeurIPS 2017
 
 ### 📹 ICCV（6）
 

@@ -88,4 +88,4 @@ RL（策略网络 + 几何差异奖励）在 gym 中训练，从 B-Rep 生成命
 
 ## 相关论文
 - [\[AAAI 2026\] ReCAD: RL Enhanced Parametric CAD Generation with VLMs](../AAAI/recad_reinforcement_learning_enhanced_parametric_cad_model_generation.md)
-- [\[NeurIPS 2025\] CAD-Coder: Text-to-CAD with CoT and Geometric Reward](../NEURIPS/cad_coder_text_to_cad_generation_with_chain_of_thought_and_geometric.md)
+- [\[NeurIPS 2025\] CAD-Coder: Text-to-CAD with CoT and Geometric Reward](../NeurIPS/cad_coder_text_to_cad_generation_with_chain_of_thought_and_geometric.md)

@@ -100,4 +100,4 @@ Iowa State 构建了一个**自然语言驱动的 CFD 智能体**：核心是一
 - [\[ACM TOG 2026\] Field Optimization for Hybrid Manufacturing](../SIGGRAPH/field_optimization_for_scalable_and_distortion_aware_process_planning.md)
 - [\[SCF 2025\] MechStyle: FEA-Augmented Stylization](mechstyle_augmenting_generative_ai_with_mechanical_simulation_to.md)
 - [\[ACM TOG 2013\] Worst-case Structural Analysis](../SIGGRAPH/worst_case_structural_analysis.md)
-- [\[NeurIPS 2025\] PhysX-3D: Physical-Grounded 3D Asset Generation](../NEURIPS/physx_3d_physical_grounded_3d_asset_generation.md)
+- [\[NeurIPS 2025\] PhysX-3D: Physical-Grounded 3D Asset Generation](../NeurIPS/physx_3d_physical_grounded_3d_asset_generation.md)

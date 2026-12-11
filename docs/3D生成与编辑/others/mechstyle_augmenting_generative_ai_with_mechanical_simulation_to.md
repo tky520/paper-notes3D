@@ -104,7 +104,7 @@ MIT CSAIL 等机构的 MechStyle 把**有限元仿真反馈**接入文本驱动�
 - 对我的价值: ⭐⭐⭐⭐⭐ FEA 内环反馈范式与掩码接口，是我结构感知生成的重要对比方案
 
 ## 相关论文
-- [\[NeurIPS 2024\] Atlas3D: Physically Constrained Self-Supporting Text-to-3D](../NEURIPS/atlas3d_physically_constrained_self_supporting_text_to_3d_for.md)
+- [\[NeurIPS 2024\] Atlas3D: Physically Constrained Self-Supporting Text-to-3D](../NeurIPS/atlas3d_physically_constrained_self_supporting_text_to_3d_for.md)
 - [\[ICCV 2025\] DSO: Aligning 3D Generators with Simulation Feedback](../ICCV/dso_aligning_3d_generators_with_simulation_feedback_for_physical.md)
-- [\[NeurIPS 2024\] Physically Compatible 3D Object Modeling](../NEURIPS/physically_compatible_3d_object_modeling_from_a_single_image.md)
-- [\[NeurIPS 2025\] PhysX-3D: Physical-Grounded 3D Asset Generation](../NEURIPS/physx_3d_physical_grounded_3d_asset_generation.md)
+- [\[NeurIPS 2024\] Physically Compatible 3D Object Modeling](../NeurIPS/physically_compatible_3d_object_modeling_from_a_single_image.md)
+- [\[NeurIPS 2025\] PhysX-3D: Physical-Grounded 3D Asset Generation](../NeurIPS/physx_3d_physical_grounded_3d_asset_generation.md)

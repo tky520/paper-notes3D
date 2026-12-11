@@ -126,4 +126,4 @@ LoRA 微调 Qwen2.5-Coder；在合成数据（GPT-4.1 描述）与人工标注�
 - [\[ICLR 2026\] CAD-Tokenizer: Modality-Specific Tokenization](../ICLR/cad_tokenize_towards_text_based_cad_prototyping_via_modality_specific.md)
 - [\[ECCV 2026\] Pointer-CAD v2: Dimension-Aware Parametric Precision](../ECCV/pointer_cad_v2_plan_then_construct_cad_generation_with_dimension_aware.md)
 - [\[CVPR 2026\] CADFS: A Big CAD Program Dataset and Framework](../CVPR/cadfs_a_big_cad_program_dataset_and_framework_for_computer_aided.md)
-- [\[NeurIPS 2024\] Text2CAD: Generating Sequential CAD Models](../NEURIPS/text2cad_generating_sequential_cad_models_from_beginner_to_expert.md)
+- [\[NeurIPS 2024\] Text2CAD: Generating Sequential CAD Models](../NeurIPS/text2cad_generating_sequential_cad_models_from_beginner_to_expert.md)

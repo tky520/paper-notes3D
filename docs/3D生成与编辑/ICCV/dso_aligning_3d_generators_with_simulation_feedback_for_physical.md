@@ -177,8 +177,8 @@ tags:
 - 对我的价值: ⭐⭐⭐⭐⭐⭐ 我的 DSO-v2 项目直接前身，方法与配置可直接迁移，必读必复现
 
 ## 相关论文
-- [\[NeurIPS 2024\] Atlas3D: Physically Constrained Self-Supporting Text-to-3D](../NEURIPS/atlas3d_physically_constrained_self_supporting_text_to_3d_for.md)
-- [\[NeurIPS 2024\] Physically Compatible 3D Object Modeling](../NEURIPS/physically_compatible_3d_object_modeling_from_a_single_image.md)
-- [\[NeurIPS 2023\] Direct Preference Optimization (DPO)](../NEURIPS/direct_preference_optimization_your_language_model_is_secretly_a.md)
+- [\[NeurIPS 2024\] Atlas3D: Physically Constrained Self-Supporting Text-to-3D](../NeurIPS/atlas3d_physically_constrained_self_supporting_text_to_3d_for.md)
+- [\[NeurIPS 2024\] Physically Compatible 3D Object Modeling](../NeurIPS/physically_compatible_3d_object_modeling_from_a_single_image.md)
+- [\[NeurIPS 2023\] Direct Preference Optimization (DPO)](../NeurIPS/direct_preference_optimization_your_language_model_is_secretly_a.md)
 - [\[CVPR 2026\] Circular-DPO: Aligning Multi-Stage 3D Generative Models](../CVPR/circular_dpo_aligning_multi_stage_3d_generative_models_via_preference.md)
 - [\[CVPR 2025\] TRELLIS: Structured 3D Latents](../CVPR/structured_3d_latents_for_scalable_and_versatile_3d_generation_trellis.md)

@@ -97,4 +97,4 @@ CLIP-Similarity / PSNR / LPIPS 对比中 SyncDreamer（0.837 / 25.896 / 0.059）
 
 ## 相关论文
 - [\[CVPR 2025\] TRELLIS: Structured 3D Latents for Scalable and Versatile 3D Generation](../CVPR/structured_3d_latents_for_scalable_and_versatile_3d_generation_trellis.md)
-- [\[AAAI 2026\] Advances in 3D Generation 后续：3D Generation with Diffusion](../NEURIPS/attention_is_all_you_need.md)
+- [\[AAAI 2026\] Advances in 3D Generation 后续：3D Generation with Diffusion](../NeurIPS/attention_is_all_you_need.md)

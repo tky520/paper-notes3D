@@ -86,5 +86,5 @@ CAD 命令序列是一种 CAD 模型表示（画 2D 草图 + 拉伸成 3D 实体
 - 对我的价值: ⭐⭐⭐⭐ 空间推理+MLLM 对我的家具装配生成有启发
 
 ## 相关论文
-- [\[NeurIPS 2024\] Text2CAD: Generating Sequential CAD Models from Text Prompts](../NEURIPS/text2cad_generating_sequential_cad_models_from_beginner_to_expert.md)
+- [\[NeurIPS 2024\] Text2CAD: Generating Sequential CAD Models from Text Prompts](../NeurIPS/text2cad_generating_sequential_cad_models_from_beginner_to_expert.md)
 - [\[arXiv 2024\] GenCAD: Image-Conditioned CAD Generation](../others/gencad_image_conditioned_computer_aided_design_generation_with.md)

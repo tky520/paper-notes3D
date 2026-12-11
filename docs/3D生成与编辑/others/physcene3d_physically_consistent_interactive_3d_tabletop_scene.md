@@ -122,7 +122,7 @@ PhyScene3D 把物理一致的桌面场景生成重构为**"人类式构建过程
 - 对我的价值: ⭐⭐⭐⭐ SDF 物理接口与流形投影思路，对结构优化有方法借鉴
 
 ## 相关论文
-- [\[NeurIPS 2024\] Atlas3D: Physically Constrained Self-Supporting Text-to-3D](../NEURIPS/atlas3d_physically_constrained_self_supporting_text_to_3d_for.md)
+- [\[NeurIPS 2024\] Atlas3D: Physically Constrained Self-Supporting Text-to-3D](../NeurIPS/atlas3d_physically_constrained_self_supporting_text_to_3d_for.md)
 - [\[ICCV 2025\] DSO: Aligning 3D Generators with Simulation Feedback](../ICCV/dso_aligning_3d_generators_with_simulation_feedback_for_physical.md)
-- [\[NeurIPS 2025\] PhysX-3D: Physical-Grounded 3D Asset Generation](../NEURIPS/physx_3d_physical_grounded_3d_asset_generation.md)
+- [\[NeurIPS 2025\] PhysX-3D: Physical-Grounded 3D Asset Generation](../NeurIPS/physx_3d_physical_grounded_3d_asset_generation.md)
 - [\[arXiv 2026\] PhysForge: Physics-Grounded 3D Assets](physforge_generating_physics_grounded_3d_assets_for_interactive.md)

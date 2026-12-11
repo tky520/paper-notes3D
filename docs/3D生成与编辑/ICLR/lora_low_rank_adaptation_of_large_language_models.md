@@ -117,6 +117,6 @@ NLP 的范式是大规模预训练 + 下游适配。全量微调要重训所有�
 
 ## 相关论文
 - [\[ICCV 2025\] DSO: Aligning 3D Generators with Simulation Feedback（用 LoRA 微调 TRELLIS）](../ICCV/dso_aligning_3d_generators_with_simulation_feedback_for_physical.md)
-- [\[NeurIPS 2023\] Direct Preference Optimization](../NEURIPS/direct_preference_optimization_your_language_model_is_secretly_a.md)
+- [\[NeurIPS 2023\] Direct Preference Optimization](../NeurIPS/direct_preference_optimization_your_language_model_is_secretly_a.md)
 - [\[CVPR 2026\] Circular-DPO: Aligning Multi-Stage 3D Generative Models](../CVPR/circular_dpo_aligning_multi_stage_3d_generative_models_via_preference.md)
 - [\[CVPR 2025\] TRELLIS: Structured 3D Latents](../CVPR/structured_3d_latents_for_scalable_and_versatile_3d_generation_trellis.md)
