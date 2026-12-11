@@ -1,0 +1,180 @@
+/* ──────────────────────────────────────────────────────────────
+   首页样式：hero + 统计数字 + 会议卡片网格
+   设计参考 papernotes.org（zhaoyang97/Paper-Notes，CC BY-NC-SA 4.0），
+   本文件为按本仓库主题色改写的版本。
+   ────────────────────────────────────────────────────────────── */
+
+/* ── 隐藏首页的侧边栏开关（桌面端） ── */
+@media (min-width: 76.25em) {
+  body:has(.hero) .md-header__button.md-icon[for="__drawer"] {
+    display: none;
+  }
+}
+
+/* ── Hero ── */
+.hero {
+  text-align: center;
+  padding: 1.2rem 0 0.6rem;
+}
+.hero h1 {
+  font-size: 2.2rem !important;
+  margin-bottom: 0.3rem !important;
+}
+.hero .hero-subtitle {
+  color: var(--md-default-fg-color--light);
+  font-size: 1.02rem;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+.hero .hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 2.2rem;
+  margin: 0.9rem 0 0.4rem;
+  flex-wrap: wrap;
+}
+.hero .stat {
+  text-align: center;
+}
+.hero .stat-number {
+  display: block;
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--md-accent-fg-color);
+}
+.hero .stat-label {
+  font-size: 0.85rem;
+  color: var(--md-default-fg-color--light);
+}
+.hero .github-link {
+  display: inline-block;
+  margin-top: 0.9rem;
+  padding: 0.45rem 1.4rem;
+  border-radius: 2rem;
+  background: var(--md-accent-fg-color);
+  color: #fff !important;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none !important;
+  transition: opacity 0.2s;
+}
+.hero .github-link:hover {
+  opacity: 0.85;
+}
+
+/* ── 会议卡片网格 ── */
+.conf-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+@media (max-width: 960px) {
+  .conf-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .conf-grid { grid-template-columns: 1fr; }
+}
+
+.conf-card {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 8px;
+  padding: 1.1rem 1.3rem 1.2rem;
+  background: var(--md-default-bg-color);
+  transition: box-shadow 0.2s, transform 0.15s;
+}
+.conf-card:hover {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+[data-md-color-scheme="slate"] .conf-card {
+  background: var(--md-default-bg-color--light);
+}
+[data-md-color-scheme="slate"] .conf-card:hover {
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+}
+.conf-card h3 {
+  margin: 0 0 0.3rem 0 !important;
+  font-size: 1.12rem;
+}
+.conf-card h3 a {
+  color: var(--md-default-fg-color) !important;
+  text-decoration: none;
+}
+.conf-card .conf-count {
+  color: var(--md-default-fg-color--light);
+  font-size: 0.82rem;
+  margin-bottom: 0.7rem;
+}
+.conf-card .area-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+.conf-card .area-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+.conf-card .area-group-label {
+  font-size: 0.7rem;
+  color: var(--md-default-fg-color--lighter);
+  letter-spacing: 0.05em;
+  opacity: 0.85;
+}
+.conf-card .area-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.conf-card .area-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.22rem;
+  background: color-mix(in srgb, var(--md-accent-fg-color) 9%, transparent);
+  color: var(--md-accent-fg-color) !important;
+  padding: 0.2rem 0.55rem 0.22rem;
+  border: 1px solid color-mix(in srgb, var(--md-accent-fg-color) 26%, transparent);
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.25;
+  white-space: nowrap;
+  text-decoration: none !important;
+  transition: background 0.15s, border-color 0.15s, color 0.15s, transform 0.12s, box-shadow 0.15s;
+  cursor: pointer;
+}
+.conf-card .area-tag::after {
+  content: "›";
+  font-size: 0.9em;
+  font-weight: 700;
+  line-height: 1;
+  opacity: 0.65;
+  transform: translateY(-0.02rem);
+}
+.conf-card .area-tag:hover {
+  background: var(--md-accent-fg-color);
+  border-color: var(--md-accent-fg-color);
+  color: #fff !important;
+  box-shadow: 0 2px 10px color-mix(in srgb, var(--md-accent-fg-color) 30%, transparent);
+  transform: translateY(-1px);
+}
+.conf-card .area-tag:active {
+  transform: translateY(0);
+}
+.conf-card .area-tag:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 2px;
+}
+.conf-card .area-more {
+  display: inline-block;
+  margin-top: 0.7rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--md-accent-fg-color) !important;
+  text-decoration: none !important;
+}
+.conf-card .area-more:hover {
+  text-decoration: underline !important;
+}

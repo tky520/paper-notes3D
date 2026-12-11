@@ -13,6 +13,7 @@
 import os
 import re
 import sys
+import html
 import shutil
 import urllib.parse
 import collections
@@ -21,12 +22,18 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "相关论文", "解读笔记")
 DOCS = os.path.join(ROOT, "docs")
 TOPIC = "3D生成与编辑"
+CARD_MAX = 12  # 首页每张会议卡片最多列出的论文数
 TOPIC_DIR = os.path.join(DOCS, TOPIC)
 
 CONFS = ["SIGGRAPH", "CVPR", "AAAI", "ICLR", "ICML", "NEURIPS", "ICCV", "ECCV", "others"]
 CONF_EMOJI = {
     "SIGGRAPH": "🎨", "CVPR": "📷", "AAAI": "🤖", "ICLR": "🔬", "ICML": "🧪",
     "NEURIPS": "🧠", "ICCV": "📹", "ECCV": "👁️", "others": "📂",
+}
+CONF_SHORT = {
+    "SIGGRAPH": "SIGGRAPH / Asia", "CVPR": "CVPR", "AAAI": "AAAI", "ICLR": "ICLR",
+    "ICML": "ICML", "NEURIPS": "NeurIPS", "ICCV": "ICCV", "ECCV": "ECCV",
+    "others": "arXiv / TOG / TMLR / 期刊等",
 }
 CONF_DESC = {
     "SIGGRAPH": "SIGGRAPH / SIGGRAPH Asia",
@@ -115,6 +122,17 @@ def norm_key(s):
     s = re.sub(r"\.pdf\.md$|\.md$|\.pdf$", "", s)
     s = re.sub(r"^\d{4}-", "", s)
     return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+def short_name(h1, maxlen=24):
+    """首页卡片标签用短名：优先取冒号前的简称，否则按词截断。"""
+    base = h1.split(":")[0].strip() if ":" in h1 else h1
+    if len(base) < 2:
+        base = h1
+    if len(base) > maxlen:
+        cut = base[:maxlen].rsplit(" ", 1)[0]
+        base = (cut or base[:maxlen]).rstrip() + "…"
+    return html.escape(base)
 
 
 def one_liner(body, desc):
@@ -357,45 +375,89 @@ def main():
         lines.append("")
     write(os.path.join(TOPIC_DIR, "index.md"), "\n".join(lines).rstrip() + "\n")
 
-    # ---- 站点首页
+    # ---- 站点首页（hero + 会议卡片网格，样式见 docs/stylesheets/extra.css）
+    years = sorted({n["year"] for n in keep if n["year"]})
+    span = "%s–%s" % (years[0], years[-1]) if years else "-"
+    n_conf = len([c for c in CONFS if c != "others" and by_conf.get(c)])
     lines = [
         "---",
         "title: >-",
-        "  3D 生成与编辑论文笔记",
+        "  %d 篇 3D 生成与编辑顶会论文解读 · 每篇 5 分钟读懂核心思想" % total,
         "description: >-",
-        "  3D 生成与编辑方向论文解读合集，%d 篇笔记，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / "
-        "ICML / NeurIPS / ICCV / ECCV 等会议。" % total,
+        "  %d 篇 3D 生成与编辑方向论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / "
+        "NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，每篇含一句话总结、背景动机、"
+        "方法详解、实验数据、亮点洞察与局限性分析。" % total,
         "tags:",
         '  - "3D 生成"',
         '  - "3D 编辑"',
         '  - "CAD"',
         '  - "论文解读"',
+        "search:",
+        "  exclude: true",
+        "hide:",
+        "  - toc",
+        "  - navigation",
         "---",
+        "",
+        "<!-- 由 scripts/build.py 自动生成 -->",
+        "",
+        '<div class="hero" markdown>',
         "",
         "# 📚 3D 生成与编辑论文笔记",
         "",
-        "**5 分钟读懂一篇论文，一个仓库读懂 3D 生成与编辑。**",
+        '<p class="hero-subtitle">B-rep / CAD 生成 · 仿真反馈对齐 · 结构强度优化 · 关节化建模<br>'
+        "覆盖 SIGGRAPH · CVPR · AAAI · ICLR · ICML · NeurIPS · ICCV · ECCV 等会议<br>持续更新中</p>",
         "",
-        "- 📖 **%d** 篇论文解读（B-rep / CAD 生成、仿真反馈对齐、结构强度优化、关节化建模）" % total,
-        "- 🏛️ 覆盖 SIGGRAPH · CVPR · AAAI · ICLR · ICML · NeurIPS · ICCV · ECCV 及 arXiv / ACM TOG / TMLR",
-        "- 🔬 每篇含：一句话总结 · 背景与动机 · 核心问题 · 方法详解 · 实验关键数据 · 与相关工作对比 · 局限与展望",
+        '<div class="hero-stats">',
+        '<div class="stat"><span class="stat-number">%d</span><span class="stat-label">篇笔记</span></div>' % total,
+        '<div class="stat"><span class="stat-number">%d</span><span class="stat-label">个会议</span></div>' % n_conf,
+        '<div class="stat"><span class="stat-number">%s</span><span class="stat-label">年跨度</span></div>' % span,
+        "</div>",
         "",
-        "## 🗂️ 研究领域",
+        '<a class="github-link" href="https://github.com/tky520/paper-notes3D">GitHub 仓库 →</a>',
         "",
-        "| 文件夹 | 领域 | 笔记数 |",
-        "|---|---|---|",
-        "| [`%s/`](%s/index.md) | 🧊 %s | %d |" % (TOPIC, TOPIC, TOPIC, total),
+        "</div>",
         "",
-        "## 📊 会议覆盖",
+        "---",
         "",
-        "| 会议 | 篇数 | 索引 |",
-        "|---|---|---|",
+        '<div class="conf-grid" markdown>',
+        "",
     ]
     for conf in CONFS:
-        cnt = len(by_conf.get(conf, []))
-        lines.append("| %s %s | %d | [%s/index.md](%s/%s/index.md) |"
-                     % (CONF_EMOJI[conf], conf, cnt, conf, TOPIC, conf))
+        items = sorted(by_conf.get(conf, []), key=lambda x: (-int(x["year"] or 0), x["h1"]))
+        if not items:
+            continue
+        lines.append('<div class="conf-card" markdown>')
+        lines.append("")
+        lines.append("### %s [%s](%s/%s/index.md)" % (CONF_EMOJI[conf], conf, TOPIC, conf))
+        lines.append("")
+        lines.append('<div class="conf-count">%d 篇 · %s</div>' % (len(items), CONF_SHORT[conf]))
+        lines.append("")
+        lines.append('<div class="area-groups">')
+        shown = items[:CARD_MAX]
+        grouped = collections.defaultdict(list)
+        for n in shown:
+            grouped[n["year"]].append(n)
+        for year in sorted(grouped, key=lambda y: -int(y or 0)):
+            lines.append('<div class="area-group">')
+            lines.append('<div class="area-group-label">%s</div>' % year)
+            lines.append('<div class="area-tags">')
+            for n in grouped[year]:
+                lines.append('<a class="area-tag" href="%s/%s/%s.md">%s</a>'
+                             % (TOPIC, conf, n["slug"], short_name(n["h1"])))
+            lines.append("</div>")
+            lines.append("</div>")
+        lines.append("</div>")
+        if len(items) > len(shown):
+            lines.append('<a class="area-more" href="%s/%s/index.md">全部 %d 篇 →</a>'
+                         % (TOPIC, conf, len(items)))
+        lines.append("")
+        lines.append("</div>")
+        lines.append("")
     lines += [
+        "</div>",
+        "",
+        "---",
         "",
         "## 📄 笔记格式",
         "",
