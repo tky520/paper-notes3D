@@ -18,6 +18,8 @@ import shutil
 import urllib.parse
 import collections
 
+from clusters import CLUSTERS
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "相关论文", "解读笔记")
 DOCS = os.path.join(ROOT, "docs")
@@ -190,8 +192,8 @@ def bullets_of(content, maxn=5, limit=46):
     return out
 
 
-def method_of(body, limit=300):
-    """解决方法：取「方法详解」的首段流程 + 关键设计要点。"""
+def method_of(body, limit=300, with_keys=True):
+    """解决方法：取「方法详解」的首段流程（+ 关键设计要点）。"""
     sec = strip_noise(section(body, "方法详解"))
     if not sec:
         return ""
@@ -214,6 +216,8 @@ def method_of(body, limit=300):
             break
     text = re.sub(r"[。；，、\s]+$", "", text)
     text = re.sub(r"[。；，、\s]+$", "", text)
+    if not with_keys:
+        return text
     if key:
         text += "；关键设计：" + "、".join(key)
     else:
@@ -510,6 +514,67 @@ def main():
                 lines.append("**方法**：%s" % meth)
                 lines.append("")
     write(os.path.join(TOPIC_DIR, "问题与方法.md"), "\n".join(lines).rstrip() + "\n")
+
+    # ---- 按研究问题聚类（配置见 scripts/clusters.py）
+    assigned = {}
+    for ci, c in enumerate(CLUSTERS):
+        for pre in c["papers"]:
+            matches = [n for n in keep if n["slug"].startswith(pre)]
+            if len(matches) != 1:
+                sys.exit("clusters.py: 前缀 %r 匹配到 %d 篇（应恰好 1 篇）" % (pre, len(matches)))
+            slug = matches[0]["slug"]
+            if slug in assigned:
+                sys.exit("clusters.py: %s 被重复归类" % slug)
+            assigned[slug] = ci
+    missing = [n["slug"] for n in keep if n["slug"] not in assigned]
+    if missing:
+        sys.exit("clusters.py: 以下论文未归类 -> " + ", ".join(missing))
+
+    lines = [
+        "---",
+        "title: >-",
+        "  按研究问题聚类（%d 篇 / %d 个问题簇）" % (total, len(CLUSTERS)),
+        "description: >-",
+        "  把 %d 篇论文按「解决什么问题」重新归类成 %d 个问题簇，每簇给出问题定义、演进脉络与逐篇解决思路，"
+        "便于按问题而不是按会议检索。" % (total, len(CLUSTERS)),
+        "tags:",
+        '  - "%s"' % TOPIC,
+        '  - "论文解读"',
+        '  - "研究问题"',
+        '  - "问题聚类"',
+        "---",
+        "",
+        "# 🧩 按研究问题聚类",
+        "",
+        "把 **%d** 篇笔记按「解决什么问题」重新归类，共 **%d** 个问题簇；"
+        "每簇给出问题定义、演进小结和逐篇解决思路（按年份排序）。" % (total, len(CLUSTERS)),
+        "",
+        "## 目录",
+        "",
+        "| # | 问题簇 | 篇数 |",
+        "|---|---|---|",
+    ]
+    for ci, c in enumerate(CLUSTERS, 1):
+        lines.append("| %d | %s | %d |" % (ci, c["title"], len(c["papers"])))
+    lines.append("")
+    for ci, c in enumerate(CLUSTERS, 1):
+        items = sorted((n for n in keep if assigned[n["slug"]] == ci - 1),
+                       key=lambda x: (int(x["year"] or 0), x["h1"]))
+        lines.append("## %d. %s（%d 篇）" % (ci, c["title"], len(items)))
+        lines.append("")
+        lines.append("**问题**：%s" % c["problem"])
+        lines.append("")
+        lines.append("**演进**：%s" % c["summary"])
+        lines.append("")
+        lines.append("| 论文 | 会议 | 解决思路 |")
+        lines.append("|---|---|---|")
+        for n in items:
+            short = clip(one_liner(n["body"], n["desc"]), 130)
+            short = re.sub(r"\s+-\s+", "；", short).replace("|", "\\|")
+            lines.append("| [%s](%s/%s.md) | %s | %s |"
+                         % (n["h1"].replace("|", "\\|"), n["conf"], n["slug"], n["venue_tag"], short))
+        lines.append("")
+    write(os.path.join(TOPIC_DIR, "问题聚类.md"), "\n".join(lines).rstrip() + "\n")
 
     # ---- 站点首页（hero + 会议卡片网格，样式见 docs/stylesheets/extra.css）
     years = sorted({n["year"] for n in keep if n["year"]})
