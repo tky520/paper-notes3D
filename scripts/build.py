@@ -433,24 +433,26 @@ def main():
         lines.append("")
         lines.append('<div class="conf-count">%d 篇 · %s</div>' % (len(items), CONF_SHORT[conf]))
         lines.append("")
-        lines.append('<div class="area-groups">')
+        lines.append('<div class="area-groups" markdown>')
         shown = items[:CARD_MAX]
         grouped = collections.defaultdict(list)
         for n in shown:
             grouped[n["year"]].append(n)
         for year in sorted(grouped, key=lambda y: -int(y or 0)):
-            lines.append('<div class="area-group">')
+            lines.append('<div class="area-group" markdown>')
             lines.append('<div class="area-group-label">%s</div>' % year)
-            lines.append('<div class="area-tags">')
+            lines.append('<div class="area-tags" markdown>')
             for n in grouped[year]:
-                lines.append('<a class="area-tag" href="%s/%s/%s.md">%s</a>'
-                             % (TOPIC, conf, n["slug"], short_name(n["h1"])))
+                # 用 Markdown 链接 + attr_list 加类名：MkDocs 才能重写相对路径并校验死链，
+                # 裸 <a> 标签不会被重写（会点进字面 .md 路径 → 空白页）
+                lines.append("[%s](%s/%s/%s.md){ .area-tag }"
+                             % (short_name(n["h1"]), TOPIC, conf, n["slug"]))
             lines.append("</div>")
             lines.append("</div>")
         lines.append("</div>")
         if len(items) > len(shown):
-            lines.append('<a class="area-more" href="%s/%s/index.md">全部 %d 篇 →</a>'
-                         % (TOPIC, conf, len(items)))
+            lines.append("[全部 %d 篇 →](%s/%s/index.md){ .area-more }"
+                         % (len(items), TOPIC, conf))
         lines.append("")
         lines.append("</div>")
         lines.append("")
