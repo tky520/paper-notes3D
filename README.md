@@ -1,6 +1,6 @@
 # 📚 3D 生成与编辑论文笔记
 
-**5 分钟读懂一篇论文，一个仓库读懂物理引导的 3D 生成与编辑。**
+**5 分钟读懂一篇论文，一个仓库读懂 3D 生成与编辑。**
 
 - 📖 **91** 篇论文解读（B-rep / CAD 生成、仿真反馈对齐、结构强度优化、关节化建模）
 - 🏛️ 覆盖 SIGGRAPH · CVPR · AAAI · ICLR · ICML · NeurIPS · ICCV · ECCV，以及 arXiv / ACM TOG / TMLR / 期刊
@@ -15,15 +15,15 @@
 
 | 会议 | 来源 | 篇数 | 索引 |
 |---|---|---|---|
-| 🎨 SIGGRAPH | SIGGRAPH / SIGGRAPH Asia | 4 | [SIGGRAPH/index.md →](docs/物理引导的3D生成与编辑/SIGGRAPH/index.md) |
-| 📷 CVPR | CVPR | 21 | [CVPR/index.md →](docs/物理引导的3D生成与编辑/CVPR/index.md) |
-| 🤖 AAAI | AAAI | 3 | [AAAI/index.md →](docs/物理引导的3D生成与编辑/AAAI/index.md) |
-| 🔬 ICLR | ICLR | 5 | [ICLR/index.md →](docs/物理引导的3D生成与编辑/ICLR/index.md) |
-| 🧪 ICML | ICML | 5 | [ICML/index.md →](docs/物理引导的3D生成与编辑/ICML/index.md) |
-| 🧠 NEURIPS | NeurIPS | 9 | [NEURIPS/index.md →](docs/物理引导的3D生成与编辑/NEURIPS/index.md) |
-| 📹 ICCV | ICCV | 6 | [ICCV/index.md →](docs/物理引导的3D生成与编辑/ICCV/index.md) |
-| 👁️ ECCV | ECCV | 1 | [ECCV/index.md →](docs/物理引导的3D生成与编辑/ECCV/index.md) |
-| 📂 others | arXiv / ACM TOG / TMLR / 期刊 / 专题会议 | 37 | [others/index.md →](docs/物理引导的3D生成与编辑/others/index.md) |
+| 🎨 SIGGRAPH | SIGGRAPH / SIGGRAPH Asia | 4 | [SIGGRAPH/index.md →](docs/3D生成与编辑/SIGGRAPH/index.md) |
+| 📷 CVPR | CVPR | 21 | [CVPR/index.md →](docs/3D生成与编辑/CVPR/index.md) |
+| 🤖 AAAI | AAAI | 3 | [AAAI/index.md →](docs/3D生成与编辑/AAAI/index.md) |
+| 🔬 ICLR | ICLR | 5 | [ICLR/index.md →](docs/3D生成与编辑/ICLR/index.md) |
+| 🧪 ICML | ICML | 5 | [ICML/index.md →](docs/3D生成与编辑/ICML/index.md) |
+| 🧠 NEURIPS | NeurIPS | 9 | [NEURIPS/index.md →](docs/3D生成与编辑/NEURIPS/index.md) |
+| 📹 ICCV | ICCV | 6 | [ICCV/index.md →](docs/3D生成与编辑/ICCV/index.md) |
+| 👁️ ECCV | ECCV | 1 | [ECCV/index.md →](docs/3D生成与编辑/ECCV/index.md) |
+| 📂 others | arXiv / ACM TOG / TMLR / 期刊 / 专题会议 | 37 | [others/index.md →](docs/3D生成与编辑/others/index.md) |
 
 ## 🗂️ 研究领域
 
@@ -36,7 +36,7 @@
 ```
 docs/
 ├── index.md                              # 站点首页（总索引）
-└── 物理引导的3D生成与编辑/
+└── 3D生成与编辑/
     ├── index.md                          # 领域索引（会议分布 + 全部论文清单）
     ├── SIGGRAPH/
     │   ├── index.md                      # 会议索引（按年份聚合）

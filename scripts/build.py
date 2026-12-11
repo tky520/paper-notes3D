@@ -7,7 +7,7 @@
     python scripts/build.py
 
 输入:  相关论文/解读笔记/<知识库>/*.md   (从 ima 知识库导出并解读后的笔记)
-输出:  docs/物理引导的3D生成与编辑/<会议>/*.md + 各层级 index.md
+输出:  docs/3D生成与编辑/<会议>/*.md + 各层级 index.md
        README.md / mkdocs.yml / .github/workflows/deploy.yml 等
 """
 import os
@@ -20,7 +20,7 @@ import collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "相关论文", "解读笔记")
 DOCS = os.path.join(ROOT, "docs")
-TOPIC = "物理引导的3D生成与编辑"
+TOPIC = "3D生成与编辑"
 TOPIC_DIR = os.path.join(DOCS, TOPIC)
 
 CONFS = ["SIGGRAPH", "CVPR", "AAAI", "ICLR", "ICML", "NEURIPS", "ICCV", "ECCV", "others"]
@@ -271,7 +271,7 @@ def main():
             "title: >-",
             "  %s · %s 论文汇总 · %d 篇论文解读" % (TOPIC, conf, len(items)),
             "description: >-",
-            "  %d 篇 %s（%s）论文解读，聚焦物理引导的 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、"
+            "  %d 篇 %s（%s）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、"
             "仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、"
             "实验关键数据与局限展望。" % (len(items), conf, CONF_DESC[conf]),
             "tags:",
@@ -324,7 +324,7 @@ def main():
         "  %s · %d 篇论文解读" % (TOPIC, total),
         "description: >-",
         "  %d 篇论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、"
-        "ACM TOG、TMLR 等来源，聚焦物理引导的 3D 生成与编辑。" % total,
+        "ACM TOG、TMLR 等来源，聚焦 3D 生成与编辑。" % total,
         "tags:",
         '  - "%s"' % TOPIC,
         '  - "论文解读"',
@@ -363,7 +363,7 @@ def main():
         "title: >-",
         "  3D 生成与编辑论文笔记",
         "description: >-",
-        "  物理引导的 3D 生成与编辑方向论文解读合集，%d 篇笔记，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / "
+        "  3D 生成与编辑方向论文解读合集，%d 篇笔记，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / "
         "ICML / NeurIPS / ICCV / ECCV 等会议。" % total,
         "tags:",
         '  - "3D 生成"',
@@ -374,7 +374,7 @@ def main():
         "",
         "# 📚 3D 生成与编辑论文笔记",
         "",
-        "**5 分钟读懂一篇论文，一个仓库读懂物理引导的 3D 生成与编辑。**",
+        "**5 分钟读懂一篇论文，一个仓库读懂 3D 生成与编辑。**",
         "",
         "- 📖 **%d** 篇论文解读（B-rep / CAD 生成、仿真反馈对齐、结构强度优化、关节化建模）" % total,
         "- 🏛️ 覆盖 SIGGRAPH · CVPR · AAAI · ICLR · ICML · NeurIPS · ICCV · ECCV 及 arXiv / ACM TOG / TMLR",

@@ -1,5 +1,5 @@
 site_name: 3D 生成与编辑论文笔记
-site_description: 物理引导的 3D 生成与编辑方向论文解读合集（91 篇）
+site_description: 3D 生成与编辑方向论文解读合集（91 篇）
 site_url: https://tky520.github.io/paper-notes3D/
 repo_url: https://github.com/tky520/paper-notes3D
 repo_name: tky520/paper-notes3D
@@ -88,14 +88,14 @@ extra:
 
 nav:
   - 首页: index.md
-  - 物理引导的3D生成与编辑:
-      - 总览: 物理引导的3D生成与编辑/index.md
-      - SIGGRAPH: 物理引导的3D生成与编辑/SIGGRAPH/index.md
-      - CVPR: 物理引导的3D生成与编辑/CVPR/index.md
-      - AAAI: 物理引导的3D生成与编辑/AAAI/index.md
-      - ICLR: 物理引导的3D生成与编辑/ICLR/index.md
-      - ICML: 物理引导的3D生成与编辑/ICML/index.md
-      - NEURIPS: 物理引导的3D生成与编辑/NEURIPS/index.md
-      - ICCV: 物理引导的3D生成与编辑/ICCV/index.md
-      - ECCV: 物理引导的3D生成与编辑/ECCV/index.md
-      - others: 物理引导的3D生成与编辑/others/index.md
+  - 3D生成与编辑:
+      - 总览: 3D生成与编辑/index.md
+      - SIGGRAPH: 3D生成与编辑/SIGGRAPH/index.md
+      - CVPR: 3D生成与编辑/CVPR/index.md
+      - AAAI: 3D生成与编辑/AAAI/index.md
+      - ICLR: 3D生成与编辑/ICLR/index.md
+      - ICML: 3D生成与编辑/ICML/index.md
+      - NEURIPS: 3D生成与编辑/NEURIPS/index.md
+      - ICCV: 3D生成与编辑/ICCV/index.md
+      - ECCV: 3D生成与编辑/ECCV/index.md
+      - others: 3D生成与编辑/others/index.md
