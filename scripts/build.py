@@ -135,6 +135,94 @@ def short_name(h1, maxlen=24):
     return html.escape(base)
 
 
+def section(body, name):
+    """取笔记里某个二级标题下的正文。"""
+    m = re.search(r"^##\s*%s[^\n]*\n(.*?)(?=\n##\s|\Z)" % name, body, re.S | re.M)
+    return m.group(1).strip() if m else ""
+
+
+def strip_noise(text):
+    """去掉代码块、表格、图片、HTML 注释，只留正文文字。"""
+    text = re.sub(r"```.*?```", "", text, flags=re.S)
+    text = re.sub(r"^\|.*$", "", text, flags=re.M)
+    text = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", text)
+    text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
+    return text.strip()
+
+
+def clip(text, limit):
+    text = re.sub(r"\s+", " ", text).strip()
+    if len(text) <= limit:
+        return text
+    cut = text[:limit]
+    for sep in ("。", "；", "，", ". "):
+        i = cut.rfind(sep)
+        if i > limit * 0.55:
+            return cut[:i + 1].rstrip()
+    return cut.rstrip() + "…"
+
+
+def problem_of(body, limit=220):
+    """研究问题：取「核心问题」一节。"""
+    sec = strip_noise(section(body, "核心问题"))
+    return clip(sec.split("\n\n")[0], limit)
+
+
+KEY_SUB = ("关键设计", "核心设计", "关键创新", "核心创新", "关键点", "核心思想", "技术亮点")
+
+
+def bullets_of(content, maxn=5, limit=46):
+    """从「关键设计」小节里抽每条要点的短标题。"""
+    out = []
+    for line in content.split("\n"):
+        line = line.strip()
+        m = re.match(r"^[-*]\s+(.*)$", line) or re.match(r"^\d+[.)]\s+(.*)$", line)
+        if not m:
+            continue
+        item = m.group(1).strip()
+        b = re.match(r"^\*\*(.+?)\*\*", item)
+        item = b.group(1) if b else item
+        item = clip(item, limit)
+        if item:
+            out.append(item)
+        if len(out) >= maxn:
+            break
+    return out
+
+
+def method_of(body, limit=300):
+    """解决方法：取「方法详解」的首段流程 + 关键设计要点。"""
+    sec = strip_noise(section(body, "方法详解"))
+    if not sec:
+        return ""
+    blocks = re.split(r"^###\s+", sec, flags=re.M)
+    lead = blocks[0].strip()
+    subs = []
+    for b in blocks[1:]:
+        lines = b.strip().split("\n", 1)
+        subs.append((lines[0].strip(), lines[1].strip() if len(lines) > 1 else ""))
+    if lead:
+        text, rest = clip(lead, limit), subs
+    elif subs:
+        text, rest = clip("%s：%s" % (subs[0][0], subs[0][1]), limit), subs[1:]
+    else:
+        return ""
+    key = []
+    for t, c in rest:
+        if any(k in t for k in KEY_SUB):
+            key = bullets_of(c)
+            break
+    text = re.sub(r"[。；，、\s]+$", "", text)
+    text = re.sub(r"[。；，、\s]+$", "", text)
+    if key:
+        text += "；关键设计：" + "、".join(key)
+    else:
+        titles = [re.sub(r"\s+", " ", t).strip() for t, _ in rest if t.strip()][:4]
+        if titles:
+            text += "（另有：" + "、".join(titles) + "）"
+    return text
+
+
 def one_liner(body, desc):
     m = re.search(r"^##\s*一句话总结[^\n]*\n+(.+?)(?=\n##\s|\Z)", body, re.S | re.M)
     if m:
@@ -374,6 +462,54 @@ def main():
             lines.append("- [%s](%s/%s.md) · %s" % (n["h1"], conf, n["slug"], n["venue_tag"]))
         lines.append("")
     write(os.path.join(TOPIC_DIR, "index.md"), "\n".join(lines).rstrip() + "\n")
+
+    # ---- 逐篇：研究问题与解决方法
+    lines = [
+        "---",
+        "title: >-",
+        "  逐篇：研究问题与解决方法（%d 篇）" % total,
+        "description: >-",
+        "  %d 篇论文逐篇提炼「核心问题」与「解决方法」，覆盖 B-rep/CAD 生成、3D 资产生成、"
+        "物理与仿真引导、CAD 编辑与关节化等方向，便于快速定位研究切入点。" % total,
+        "tags:",
+        '  - "%s"' % TOPIC,
+        '  - "论文解读"',
+        '  - "研究问题"',
+        '  - "解决方法"',
+        "---",
+        "",
+        "# 🔬 逐篇：研究问题与解决方法",
+        "",
+        "**%d** 篇论文 · 每篇提炼「问题」与「方法」两段，按会议分组。" % total,
+        "",
+        "| 会议 | 篇数 |",
+        "|---|---|",
+    ]
+    for conf in CONFS:
+        cnt = len(by_conf.get(conf, []))
+        if cnt:
+            lines.append("| %s %s | %d |" % (CONF_EMOJI[conf], conf, cnt))
+    lines.append("")
+    for conf in CONFS:
+        items = sorted(by_conf.get(conf, []), key=lambda x: (-int(x["year"] or 0), x["h1"]))
+        if not items:
+            continue
+        lines.append("## %s %s（%d）" % (CONF_EMOJI[conf], conf, len(items)))
+        lines.append("")
+        for n in items:
+            lines.append("### [%s](%s/%s.md)" % (n["h1"], conf, n["slug"]))
+            lines.append("")
+            lines.append("**会议**：%s" % n["venue_tag"])
+            lines.append("")
+            prob = problem_of(n["body"])
+            meth = method_of(n["body"])
+            if prob:
+                lines.append("**问题**：%s" % prob)
+                lines.append("")
+            if meth:
+                lines.append("**方法**：%s" % meth)
+                lines.append("")
+    write(os.path.join(TOPIC_DIR, "问题与方法.md"), "\n".join(lines).rstrip() + "\n")
 
     # ---- 站点首页（hero + 会议卡片网格，样式见 docs/stylesheets/extra.css）
     years = sorted({n["year"] for n in keep if n["year"]})

@@ -93,6 +93,8 @@ nav:
   - 首页: index.md
   - 3D生成与编辑:
       - 总览: 3D生成与编辑/index.md
+      - 逐篇问题与方法: 3D生成与编辑/问题与方法.md
+      - 逐篇问题与方法: 3D生成与编辑/问题与方法.md
       - SIGGRAPH: 3D生成与编辑/SIGGRAPH/index.md
       - CVPR: 3D生成与编辑/CVPR/index.md
       - AAAI: 3D生成与编辑/AAAI/index.md
