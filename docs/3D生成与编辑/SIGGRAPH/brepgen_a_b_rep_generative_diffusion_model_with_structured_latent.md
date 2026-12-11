@@ -110,7 +110,7 @@ BrepGen 用扩散直接生成 B-rep：
 - 对我的价值: ⭐⭐⭐⭐⭐ 水密 B-rep + 家具数据 + 自由曲面，直击我的网格化与家具设计链路
 
 ## 相关论文
-- [\[TMLR 2023\] SolidGen: Direct B-rep Synthesis](solidgen_an_autoregressive_model_for_direct_b_rep_synthesis.md)
-- [\[SIGGRAPH 2026\] B-repLer: Language-guided Editing of CAD Models](../SIGGRAPH/b_repler_language_guided_editing_of_cad_models.md)
+- [\[TMLR 2023\] SolidGen: Direct B-rep Synthesis](../others/solidgen_an_autoregressive_model_for_direct_b_rep_synthesis.md)
+- [\[SIGGRAPH 2026\] B-repLer: Language-guided Editing of CAD Models](b_repler_language_guided_editing_of_cad_models.md)
 - [\[CVPR 2019\] ABC: A Big CAD Model Dataset](../CVPR/abc_a_big_cad_model_dataset_for_geometric_deep_learning.md)
 - [\[CVPR 2023\] Objaverse: A Universe of Annotated 3D Objects](../CVPR/objaverse_a_universe_of_annotated_3d_objects.md)

@@ -18,7 +18,7 @@ item_total: 91
 
 | 会议 | 来源 | 篇数 | 索引 |
 |---|---|---|---|
-| 🎨 SIGGRAPH | SIGGRAPH / SIGGRAPH Asia | 4 | [SIGGRAPH/index.md](SIGGRAPH/index.md) |
+| 🎨 SIGGRAPH | SIGGRAPH / SIGGRAPH Asia / ACM TOG | 11 | [SIGGRAPH/index.md](SIGGRAPH/index.md) |
 | 📷 CVPR | CVPR | 21 | [CVPR/index.md](CVPR/index.md) |
 | 🤖 AAAI | AAAI | 3 | [AAAI/index.md](AAAI/index.md) |
 | 🔬 ICLR | ICLR | 5 | [ICLR/index.md](ICLR/index.md) |
@@ -26,16 +26,23 @@ item_total: 91
 | 🧠 NEURIPS | NeurIPS | 9 | [NEURIPS/index.md](NEURIPS/index.md) |
 | 📹 ICCV | ICCV | 6 | [ICCV/index.md](ICCV/index.md) |
 | 👁️ ECCV | ECCV | 1 | [ECCV/index.md](ECCV/index.md) |
-| 📂 others | arXiv / ACM TOG / TMLR / 期刊 / 专题会议 | 37 | [others/index.md](others/index.md) |
+| 📂 others | arXiv / TMLR / 期刊 / 专题会议 | 30 | [others/index.md](others/index.md) |
 
 ## 📂 全部论文
 
-### 🎨 SIGGRAPH（4）
+### 🎨 SIGGRAPH（11）
 
 - [B-repLer: Language-guided Editing of CAD Models](SIGGRAPH/b_repler_language_guided_editing_of_cad_models.md) · SIGGRAPH 2026
+- [Field Optimization for Scalable and Distortion-Aware Process Planning in Hybrid Additive-Subtractive Manufacturing](SIGGRAPH/field_optimization_for_scalable_and_distortion_aware_process_planning.md) · ACM TOG 2026
 - [Multi-Agent CAD Code Generation (CAD-Factory)](SIGGRAPH/multi_agent_cad_code_generation_cad_factory.md) · SIGGRAPH 2026
 - [AutoBrep: Autoregressive B-Rep Generation with Unified Topology and Geometry](SIGGRAPH/autobrep_autoregressive_b_rep_generation_with_unified_topology_and.md) · SIGGRAPH Asia 2025
 - [BrepDiff: Single-Stage B-rep Diffusion Model](SIGGRAPH/brepdiff_single_stage_b_rep_diffusion_model.md) · SIGGRAPH 2025
+- [HoLa: B-Rep Generation using a Holistic Latent Representation](SIGGRAPH/hola_b_rep_generation_using_a_holistic_latent_representation.md) · ACM TOG 2025
+- [BrepGen: A B-rep Generative Diffusion Model with Structured Latent Geometry](SIGGRAPH/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md) · ACM TOG 2024
+- [Fusion 360 Gallery: A Dataset and Environment for Programmatic CAD Construction from Human Design Sequences](SIGGRAPH/fusion_360_gallery_a_dataset_and_environment_for_programmatic_cad.md) · ACM TOG 2021
+- [Stochastic Structural Analysis for Context-Aware Design and Fabrication](SIGGRAPH/stochastic_structural_analysis_for_context_aware_design_and_fabrication.md) · ACM TOG 2016
+- [Worst-case Structural Analysis](SIGGRAPH/worst_case_structural_analysis.md) · ACM TOG 2013
+- [Stress Relief: Improving Structural Strength of 3D Printable Objects](SIGGRAPH/stress_relief_improving_structural_strength_of_3d_printable_objects.md) · ACM TOG 2012
 
 ### 📷 CVPR（21）
 
@@ -108,7 +115,7 @@ item_total: 91
 
 - [Pointer-CAD v2: Plan-Then-Construct CAD Generation with Dimension-Aware Parametric Precision](ECCV/pointer_cad_v2_plan_then_construct_cad_generation_with_dimension_aware.md) · ECCV 2026
 
-### 📂 others（37）
+### 📂 others（30）
 
 - [Agentic AI for Conversational Aerodynamic Analysis and Optimization of Airfoils and Wings](others/agentic_ai_for_conversational_aerodynamic_analysis_and_optimization_of.md) · AIAA SciTech 2026
 - [ArtiCAD: Articulated CAD Assembly Design via Multi-Agent Code Generation](others/articad_articulated_cad_assembly_design_via_multi_agent_code_generation.md) · arXiv 2026
@@ -116,7 +123,6 @@ item_total: 91
 - [AutoRegressive Generation with B-rep Holistic Token Sequence Representation (BrepARG)](others/autoregressive_generation_with_b_rep_holistic_token_sequence.md) · arXiv 2026
 - [CAD Designer: Conceptual CAD Model Generation with a General-Purpose Agent](others/cad_designer_conceptual_cad_model_generation_with_a_general_purpose.md) · CAD 2026
 - [CADmium: Fine-Tuning Code Language Models for Text-Driven Sequential CAD Design](others/cadmium_fine_tuning_code_language_models_for_text_driven_sequential.md) · TMLR 2026
-- [Field Optimization for Scalable and Distortion-Aware Process Planning in Hybrid Additive-Subtractive Manufacturing](others/field_optimization_for_scalable_and_distortion_aware_process_planning.md) · ACM TOG 2026
 - [Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control](others/instruct_particulate_scaling_feed_forward_3d_object_articulation_with.md) · arXiv 2026
 - [PhyScene3D: Physically Consistent Interactive 3D Tabletop Scene Generation](others/physcene3d_physically_consistent_interactive_3d_tabletop_scene.md) · arXiv 2026
 - [PhysForge: Generating Physics-Grounded 3D Assets for Interactive Virtual World](others/physforge_generating_physics_grounded_3d_assets_for_interactive.md) · arXiv 2026
@@ -131,19 +137,13 @@ item_total: 91
 - [CAD-Coder: An Open-Source Vision-Language Model for Computer-Aided Design Code Generation](others/cad_coder_an_open_source_vision_language_model_for_computer_aided.md) · ASME 2025
 - [DTGBrepGen: A Novel B-rep Generative Model through Decoupling Topology and Geometry](others/dtgbrepgen_a_novel_b_rep_generative_model_through_decoupling_topology.md) · arXiv 2025
 - [FreeCAD: A Multimodal Framework for 3D CAD Model Generation from Free-Form Prompts](others/freecad_a_multimodal_framework_for_3d_cad_model_generation_from_free.md) · ACM MM 2025
-- [HoLa: B-Rep Generation using a Holistic Latent Representation](others/hola_b_rep_generation_using_a_holistic_latent_representation.md) · ACM TOG 2025
 - [Hunyuan3D 2.0: Scaling Diffusion Models for High Resolution Textured 3D Assets Generation](others/hunyuan3d_2_0_scaling_diffusion_models_for_high_resolution_textured_3d.md) · arXiv 2025
 - [Large Language Models for Computer-Aided Design: A Survey](others/large_language_models_for_computer_aided_design_a_survey.md) · arXiv 2025
 - [MechStyle: Augmenting Generative AI with Mechanical Simulation to Create Stylized and Structurally Viable 3D Models](others/mechstyle_augmenting_generative_ai_with_mechanical_simulation_to.md) · SCF 2025
 - [Zero-to-CAD: Agentic Synthesis of Interpretable CAD Programs at Million-Scale Without Real Data](others/zero_to_cad_agentic_synthesis_of_interpretable_cad_programs_at_million.md) · arXiv 2025
 - [Advances in 3D Generation: A Survey](others/advances_in_3d_generation_a_survey.md) · arXiv 2024
-- [BrepGen: A B-rep Generative Diffusion Model with Structured Latent Geometry](others/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md) · ACM TOG 2024
 - [GenCAD: Image-Conditioned Computer-Aided Design Generation with Transformer-Based Contrastive Representation and Diffusion Priors](others/gencad_image_conditioned_computer_aided_design_generation_with.md) · arXiv 2024
 - [InstantMesh: Efficient 3D Mesh Generation from a Single Image with Sparse-view Large Reconstruction Models](others/instantmesh_efficient_3d_mesh_generation_from_a_single_image_with.md) · arXiv 2024
 - [Unique3D: High-Quality and Efficient 3D Mesh Generation from a Single Image](others/unique3d_high_quality_and_efficient_3d_mesh_generation_from_a_single.md) · arXiv 2024
 - [SolidGen: An Autoregressive Model for Direct B-rep Synthesis](others/solidgen_an_autoregressive_model_for_direct_b_rep_synthesis.md) · TMLR 2023
-- [Fusion 360 Gallery: A Dataset and Environment for Programmatic CAD Construction from Human Design Sequences](others/fusion_360_gallery_a_dataset_and_environment_for_programmatic_cad.md) · ACM TOG 2021
 - [Neural Discrete Representation Learning (VQ-VAE)](others/neural_discrete_representation_learning_vq_vae.md) · arXiv 2017
-- [Stochastic Structural Analysis for Context-Aware Design and Fabrication](others/stochastic_structural_analysis_for_context_aware_design_and_fabrication.md) · ACM TOG 2016
-- [Worst-case Structural Analysis](others/worst_case_structural_analysis.md) · ACM TOG 2013
-- [Stress Relief: Improving Structural Strength of 3D Printable Objects](others/stress_relief_improving_structural_strength_of_3d_printable_objects.md) · ACM TOG 2012

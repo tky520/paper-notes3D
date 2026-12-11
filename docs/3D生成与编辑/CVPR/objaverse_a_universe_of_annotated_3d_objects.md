@@ -108,5 +108,5 @@ Objaverse 1.0 包含 **80 万+** 免费 3D 资产，来自 **15 万+** 艺术家
 
 ## 相关论文
 - [\[CVPR 2019\] ABC: A Big CAD Model Dataset](abc_a_big_cad_model_dataset_for_geometric_deep_learning.md)
-- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](../others/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
+- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](../SIGGRAPH/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
 - [\[arXiv 2025\] GenCAD: Image-Conditioned CAD Generation](../others/gencad_image_conditioned_computer_aided_design_generation_with.md)

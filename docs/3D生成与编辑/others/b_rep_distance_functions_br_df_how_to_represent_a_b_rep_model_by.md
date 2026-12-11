@@ -110,7 +110,7 @@ Simon Fraser University、Autodesk 与 Wayve 提出 BR-DF——一种全新的 B
 - 对我的价值: ⭐⭐⭐⭐⭐ 100% 水密 + 体积表示 + FEA 亲和，直击我的可网格化链路
 
 ## 相关论文
-- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
+- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](../SIGGRAPH/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
 - [\[TMLR 2023\] SolidGen: Direct B-rep Synthesis](solidgen_an_autoregressive_model_for_direct_b_rep_synthesis.md)
-- [\[TOG 2025\] HoLa: B-Rep Generation using Holistic Latent Representation](hola_b_rep_generation_using_a_holistic_latent_representation.md)
+- [\[TOG 2025\] HoLa: B-Rep Generation using Holistic Latent Representation](../SIGGRAPH/hola_b_rep_generation_using_a_holistic_latent_representation.md)
 - [\[TOG 2025\] BrepGPT: Autoregressive B-rep Generation with Voronoi Half-Patch](brepgpt_autoregressive_b_rep_generation_with_voronoi_half_patch.md)

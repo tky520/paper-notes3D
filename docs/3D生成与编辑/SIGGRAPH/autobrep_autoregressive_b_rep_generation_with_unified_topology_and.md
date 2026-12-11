@@ -112,6 +112,6 @@ AutoBrep 想用一个统一 token 化 + 单一自回归 Transformer，像 GPT �
 
 ## 相关论文
 - [\[TOG 2025\] BrepGPT: Autoregressive B-rep Generation with Voronoi Half-Patch](../others/brepgpt_autoregressive_b_rep_generation_with_voronoi_half_patch.md)
-- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](../others/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
-- [\[TOG 2025\] HoLa: B-Rep Generation using Holistic Latent Representation](../others/hola_b_rep_generation_using_a_holistic_latent_representation.md)
+- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
+- [\[TOG 2025\] HoLa: B-Rep Generation using Holistic Latent Representation](hola_b_rep_generation_using_a_holistic_latent_representation.md)
 - [\[SIGGRAPH 2025\] BrepDiff: Single-Stage B-rep Diffusion Model](brepdiff_single_stage_b_rep_diffusion_model.md)

@@ -109,4 +109,4 @@ TRELLIS 想构建一个统一、多用途的潜在空间，支持跨表示的高
 - [\[arXiv 2025\] Hunyuan3D 2.0: Scaling Diffusion for 3D Assets](../others/hunyuan3d_2_0_scaling_diffusion_models_for_high_resolution_textured_3d.md)
 - [\[CVPR 2025\] Kiss3DGen: Repurposing Image Diffusion Models](kiss3dgen_repurposing_image_diffusion_models_for_3d_asset_generation.md)
 - [\[arXiv 2024\] InstantMesh: Efficient 3D Mesh Generation](../others/instantmesh_efficient_3d_mesh_generation_from_a_single_image_with.md)
-- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](../others/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
+- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](../SIGGRAPH/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)

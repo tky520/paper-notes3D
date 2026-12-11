@@ -110,7 +110,7 @@ B-rep 由面、边、顶点及拓扑关系构成，是 CAD 基础数据结构。
 - 对我的价值: ⭐⭐⭐⭐⭐ CAD 检索 + 结构图 + 两阶段训练，直击我的数据管理与结构分析
 
 ## 相关论文
-- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](../others/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
-- [\[TOG 2025\] HoLa: B-Rep Generation using Holistic Latent Representation](../others/hola_b_rep_generation_using_a_holistic_latent_representation.md)
+- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](../SIGGRAPH/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
+- [\[TOG 2025\] HoLa: B-Rep Generation using Holistic Latent Representation](../SIGGRAPH/hola_b_rep_generation_using_a_holistic_latent_representation.md)
 - [\[CVPR 2025\] BrepGiff: Lightweight Generation of Complex B-rep with 3D GAT Diffusion](brepgiff_lightweight_generation_of_complex_b_rep_with_3d_gat_diffusion.md)
 - [\[arXiv 2026\] TG-Diff: Coupling Discrete Topology Diffusion and Geometry Diffusions](../others/tg_diff_coupling_discrete_topology_diffusion_and_topology_conditioned.md)

@@ -110,6 +110,6 @@ AeroAgent 针对"生成模型能快速画出惊艳车辆外形，但把它变成
 
 ## 相关论文
 - [\[AIAA SciTech 2026\] Agentic AI for Conversational Aerodynamic Analysis (MCP+CFD)](../others/agentic_ai_for_conversational_aerodynamic_analysis_and_optimization_of.md)
-- [\[ACM TOG 2026\] Field Optimization for Hybrid Manufacturing](../others/field_optimization_for_scalable_and_distortion_aware_process_planning.md)
+- [\[ACM TOG 2026\] Field Optimization for Hybrid Manufacturing](../SIGGRAPH/field_optimization_for_scalable_and_distortion_aware_process_planning.md)
 - [\[ICCV 2025\] DSO: Aligning 3D Generators with Simulation Feedback](../ICCV/dso_aligning_3d_generators_with_simulation_feedback_for_physical.md)
 - [\[SCF 2025\] MechStyle: FEA-Augmented Stylization](../others/mechstyle_augmenting_generative_ai_with_mechanical_simulation_to.md)

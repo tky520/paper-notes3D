@@ -1,8 +1,8 @@
 ---
 title: >-
-  3D生成与编辑 · others 论文汇总 · 37 篇论文解读
+  3D生成与编辑 · others 论文汇总 · 30 篇论文解读
 description: >-
-  37 篇 others（arXiv / ACM TOG / TMLR / 期刊 / 专题会议）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
+  30 篇 others（arXiv / TMLR / 期刊 / 专题会议）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
 tags:
   - "others"
   - "3D生成与编辑"
@@ -21,8 +21,6 @@ item_list:
     t: "CAD Designer: Conceptual CAD Model Generation with a General-Purpose Agent"
   - u: "cadmium_fine_tuning_code_language_models_for_text_driven_sequential/"
     t: "CADmium: Fine-Tuning Code Language Models for Text-Driven Sequential CAD Design"
-  - u: "field_optimization_for_scalable_and_distortion_aware_process_planning/"
-    t: "Field Optimization for Scalable and Distortion-Aware Process Planning in Hybrid Additive-Subtractive Manufacturing"
   - u: "instruct_particulate_scaling_feed_forward_3d_object_articulation_with/"
     t: "Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control"
   - u: "physcene3d_physically_consistent_interactive_3d_tabletop_scene/"
@@ -51,8 +49,6 @@ item_list:
     t: "DTGBrepGen: A Novel B-rep Generative Model through Decoupling Topology and Geometry"
   - u: "freecad_a_multimodal_framework_for_3d_cad_model_generation_from_free/"
     t: "FreeCAD: A Multimodal Framework for 3D CAD Model Generation from Free-Form Prompts"
-  - u: "hola_b_rep_generation_using_a_holistic_latent_representation/"
-    t: "HoLa: B-Rep Generation using a Holistic Latent Representation"
   - u: "hunyuan3d_2_0_scaling_diffusion_models_for_high_resolution_textured_3d/"
     t: "Hunyuan3D 2.0: Scaling Diffusion Models for High Resolution Textured 3D Assets Generation"
   - u: "large_language_models_for_computer_aided_design_a_survey/"
@@ -63,8 +59,6 @@ item_list:
     t: "Zero-to-CAD: Agentic Synthesis of Interpretable CAD Programs at Million-Scale Without Real Data"
   - u: "advances_in_3d_generation_a_survey/"
     t: "Advances in 3D Generation: A Survey"
-  - u: "brepgen_a_b_rep_generative_diffusion_model_with_structured_latent/"
-    t: "BrepGen: A B-rep Generative Diffusion Model with Structured Latent Geometry"
   - u: "gencad_image_conditioned_computer_aided_design_generation_with/"
     t: "GenCAD: Image-Conditioned Computer-Aided Design Generation with Transformer-Based Contrastive Representation and Diffusion Priors"
   - u: "instantmesh_efficient_3d_mesh_generation_from_a_single_image_with/"
@@ -73,44 +67,20 @@ item_list:
     t: "Unique3D: High-Quality and Efficient 3D Mesh Generation from a Single Image"
   - u: "solidgen_an_autoregressive_model_for_direct_b_rep_synthesis/"
     t: "SolidGen: An Autoregressive Model for Direct B-rep Synthesis"
-  - u: "fusion_360_gallery_a_dataset_and_environment_for_programmatic_cad/"
-    t: "Fusion 360 Gallery: A Dataset and Environment for Programmatic CAD Construction from Human Design Sequences"
   - u: "neural_discrete_representation_learning_vq_vae/"
     t: "Neural Discrete Representation Learning (VQ-VAE)"
-  - u: "stochastic_structural_analysis_for_context_aware_design_and_fabrication/"
-    t: "Stochastic Structural Analysis for Context-Aware Design and Fabrication"
-  - u: "worst_case_structural_analysis/"
-    t: "Worst-case Structural Analysis"
-  - u: "stress_relief_improving_structural_strength_of_3d_printable_objects/"
-    t: "Stress Relief: Improving Structural Strength of 3D Printable Objects"
-item_total: 37
+item_total: 30
 ---
 
 # 📂 others
 
-**3D生成与编辑** · **37** 篇论文解读 · arXiv / ACM TOG / TMLR / 期刊 / 专题会议
+**3D生成与编辑** · **30** 篇论文解读 · arXiv / TMLR / 期刊 / 专题会议
 
-📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (4)](../SIGGRAPH/index.md) · [📷 CVPR (21)](../CVPR/index.md) · [🤖 AAAI (3)](../AAAI/index.md) · [🔬 ICLR (5)](../ICLR/index.md) · [🧪 ICML (5)](../ICML/index.md) · [🧠 NEURIPS (9)](../NEURIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (1)](../ECCV/index.md)
+📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (11)](../SIGGRAPH/index.md) · [📷 CVPR (21)](../CVPR/index.md) · [🤖 AAAI (3)](../AAAI/index.md) · [🔬 ICLR (5)](../ICLR/index.md) · [🧪 ICML (5)](../ICML/index.md) · [🧠 NEURIPS (9)](../NEURIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (1)](../ECCV/index.md)
 
 ## ACM MM
 
 **[FreeCAD: A Multimodal Framework for 3D CAD Model Generation from Free-Form Prompts](freecad_a_multimodal_framework_for_3d_cad_model_generation_from_free.md)** : 吉林大学提出 FreeCAD——支持自由形式输入（文本描述和/或图像）的友好型 CAD 生成框架，用 LLM 文本翻译器把多样化请求统一为标准表达、用多视图表示融合（MVRF）模块捕捉跨视图交互，并构建含文本/图像/CAD 三模态的 RealCAD 数据集，支持文本到 CAD、图像到 CAD、条件自动补全等多任务。
-
-## ACM TOG
-
-**[Field Optimization for Scalable and Distortion-Aware Process Planning in Hybrid Additive-Subtractive Manufacturing](field_optimization_for_scalable_and_distortion_aware_process_planning.md)** : 曼彻斯特大学 Charlie Wang 组把**增材—减材混合制造（HM）工艺规划**从离散体素表述改为**连续场优化**：制造状态用连续场表示，规划问题变成数值优化，从而自然扩展到大模型与精细特征、生成更平滑的刀具运动，并在优化目标中显式加入中间结构变形（distortion）约束。GE-Bracket 上**制造时间估计降低 68.3%**，支撑率、跳跃次数（#Jumps）全面优于体素法（如 GE-Bracket #Jumps 4,934 vs 53,959），几何近似误差更小且保留小特征，计算时间与低分辨率体素法相当。
-
-**[HoLa: B-Rep Generation using a Holistic Latent Representation](hola_b_rep_generation_using_a_holistic_latent_representation.md)** : 提出 HoLa——针对 B-Rep 异质图元（面/曲线/顶点）缺乏统一表示、导致生成模型需多步管线（SolidGen 逐步指针选择、BRepGen 拓扑与几何分离）的难题，把 B-Rep 编码为**单一连续整体潜在向量（holistic latent）**，用神经求交模块统一学习几何与拓扑；在 DeepCAD 上成功率 82.68%（BRepGen 47.74%、DeepCAD 50.82%），Val/LFD/Cov/MMD/JSD 全面更优；还可用于点云到 B-Rep 重建，几何/拓扑指标超越 HPNet/SEDNet + Point2CAD。
-
-**[BrepGen: A B-rep Generative Diffusion Model with Structured Latent Geometry](brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)** : Simon Fraser University 与 Autodesk 提出 BrepGen——**首个直接输出 B-rep 的扩散生成模型**：把 B-rep 表示为 novel 的结构化潜在几何层次树（根节点=整个 CAD 实体，面/边/顶点逐层生成子节点，节点存全局包围盒 + 描述局部形状的潜在码），用**节点复制隐式表达拓扑**（两个面共享的边在树中出现两次，T 型 junction 顶点出现六次），Transformer 扩散从根到叶逐步去噪节点特征并检测合并重复节点以恢复拓扑；首次生成含自由曲面与双曲面的复杂 B-rep，还支持 CAD 自动补全与设计插值。COV 71.26、JSD 0.09（远优于 SolidGen 1.31）、Valid 62.9%，全面超越既有方法。
-
-**[Fusion 360 Gallery: A Dataset and Environment for Programmatic CAD Construction from Human Design Sequences](fusion_360_gallery_a_dataset_and_environment_for_programmatic_cad.md)** : Autodesk 团队发布 Fusion 360 Gallery——一个仅用 sketch 和 extrude 两种操作的简洁 CAD 语言、8,625 条真实人类设计序列数据集，以及把 CAD 程序建造过程建模为马尔可夫决策过程（MDP）的交互式环境 Fusion 360 Gym，并用神经引导搜索在 CAD 重建任务上验证，为程序化 CAD 的机器学习研究奠定基础设施。
-
-**[Stochastic Structural Analysis for Context-Aware Design and Fabrication](stochastic_structural_analysis_for_context_aware_design_and_fabrication.md)** : Disney Research、Cornell、Adobe Research 等提出用**失败概率（probability of failure）**作为物件脆弱性的语义化且力学有意义的度量：随机有限元法（SFEM）结合快速刚体仿真（模拟真实世界载荷，含持续/瞬时摩擦接触）计算空间变化的失败概率；在 30+ 3D 打印模型上验证，算法预测了 **>90%** 的实际观察到的失败；并把失败概率嵌入应力约束拓扑优化，用于设计承重支架与鲁棒 3D 打印物件。降维技术使计算加速 9–21 倍。
-
-**[Worst-case Structural Analysis](worst_case_structural_analysis.md)** : 纽约大学提出 Worst-case Structural Analysis——仅凭物体几何与材料属性、**无需指定载荷或手工载荷设置**，自动识别 3D 打印模型的结构问题：通过求解约束优化问题确定"最容易导致高局部应力或大变形的最坏载荷分布"；虽然一般形式计算成本极高，但近似方法把它化为特征问题 + 线性规划序列，能对广泛打印模型快速求解；弱区域提取比暴力方法快 625–10527 倍，计算与实验验证其对断裂位置/极端变形的良好预测能力。
-
-**[Stress Relief: Improving Structural Strength of 3D Printable Objects](stress_relief_improving_structural_strength_of_3d_printable_objects.md)** : Purdue University 与 Adobe 提出 Stress Relief——自动检测并修正 3D 打印模型结构问题的系统：用轻量结构分析求解器结合 3D 中轴（medial axis）近似检测高应力区域，再用三种手段组合修正——掏空（hollowing）、加厚（thickening）、插入支撑（strut insertion）；检测与修正反复迭代直到问题消除，产出与原模型视觉相似但结构完整性大幅提升的模型。实验中应力降低 49–79%、材料用量基本不变，是"几何→FEA→自动修正"闭环的奠基性工作。
 
 ## AIAA SciTech
 

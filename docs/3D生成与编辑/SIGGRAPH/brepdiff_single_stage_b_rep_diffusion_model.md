@@ -106,7 +106,7 @@ masked UV grid（面上结构化点采样）→ diffusion transformer（异步�
 - 对我的价值: ⭐⭐⭐⭐⭐ 形状编辑 + 显式可编辑表示，直击我的家具迭代设计与 FEA
 
 ## 相关论文
-- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](../others/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
+- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
 - [\[SIGGRAPH Asia 2025\] AutoBrep: Autoregressive B-Rep Generation](autobrep_autoregressive_b_rep_generation_with_unified_topology_and.md)
 - [\[TOG 2025\] BrepGPT: Autoregressive B-rep Generation with Voronoi Half-Patch](../others/brepgpt_autoregressive_b_rep_generation_with_voronoi_half_patch.md)
 - [\[arXiv 2025\] BR-DF: B-Rep Distance Functions](../others/b_rep_distance_functions_br_df_how_to_represent_a_b_rep_model_by.md)

@@ -107,7 +107,7 @@ VQ-VAE 学习离散表示（codebook size 1024–8192，多 quantizer 提升重�
 - 对我的价值: ⭐⭐⭐⭐ 高覆盖 B-rep + 紧凑表示 + 单阶段，契合我的家具生成与数据 pipeline
 
 ## 相关论文
-- [\[TOG 2025\] HoLa: B-Rep Generation using Holistic Latent Representation](hola_b_rep_generation_using_a_holistic_latent_representation.md)
+- [\[TOG 2025\] HoLa: B-Rep Generation using Holistic Latent Representation](../SIGGRAPH/hola_b_rep_generation_using_a_holistic_latent_representation.md)
 - [\[arXiv 2025\] DTGBrepGen: Decoupling Topology and Geometry](dtgbrepgen_a_novel_b_rep_generative_model_through_decoupling_topology.md)
-- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
+- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](../SIGGRAPH/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
 - [\[ICLR 2026\] CAD-Tokenizer: Modality-Specific Tokenization](../ICLR/cad_tokenize_towards_text_based_cad_prototyping_via_modality_specific.md)

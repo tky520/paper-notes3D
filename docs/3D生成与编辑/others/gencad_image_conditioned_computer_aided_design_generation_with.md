@@ -121,6 +121,6 @@ GenCAD 接收图像或草图输入，用自回归 Transformer 以类语言表示
 
 ## 相关论文
 - [\[ICCV 2021\] DeepCAD: A Deep Generative Network for CAD Models](../ICCV/deepcad_a_deep_generative_network_for_computer_aided_design_models.md)
-- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
+- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](../SIGGRAPH/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
 - [\[CVPR 2026\] CAD-Refiner: Unified Framework for CAD Generation and Editing](../CVPR/cad_refiner_a_unified_framework_for_cad_generation_and_iterative_editing.md)
 - [\[ICML 2026\] GIFT: Bootstrapping Image-to-CAD via Geometric Feedback](../ICML/gift_bootstrapping_image_to_cad_program_synthesis_via_geometric_feedback.md)

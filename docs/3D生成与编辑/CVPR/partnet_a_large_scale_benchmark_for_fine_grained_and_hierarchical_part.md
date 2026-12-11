@@ -116,5 +116,5 @@ Stanford、UCSD、SFU、Intel AI Lab 提出 PartNet——一致的大规模 3D �
 ## 相关论文
 - [\[CVPR 2019\] ABC: A Big CAD Model Dataset](abc_a_big_cad_model_dataset_for_geometric_deep_learning.md)
 - [\[CVPR 2023\] Objaverse: A Universe of Annotated 3D Objects](objaverse_a_universe_of_annotated_3d_objects.md)
-- [\[TOG 2012\] Stress Relief: Improving Structural Strength](../others/stress_relief_improving_structural_strength_of_3d_printable_objects.md)
-- [\[TOG 2016\] Stochastic Structural Analysis for Context-Aware Design](../others/stochastic_structural_analysis_for_context_aware_design_and_fabrication.md)
+- [\[TOG 2012\] Stress Relief: Improving Structural Strength](../SIGGRAPH/stress_relief_improving_structural_strength_of_3d_printable_objects.md)
+- [\[TOG 2016\] Stochastic Structural Analysis for Context-Aware Design](../SIGGRAPH/stochastic_structural_analysis_for_context_aware_design_and_fabrication.md)

@@ -41,13 +41,14 @@ hide:
 
 ### 🎨 [SIGGRAPH](3D生成与编辑/SIGGRAPH/index.md)
 
-<div class="conf-count">4 篇 · SIGGRAPH / Asia</div>
+<div class="conf-count">11 篇 · SIGGRAPH / Asia / ACM TOG</div>
 
 <div class="area-groups">
 <div class="area-group">
 <div class="area-group-label">2026</div>
 <div class="area-tags">
 <a class="area-tag" href="3D生成与编辑/SIGGRAPH/b_repler_language_guided_editing_of_cad_models.md">B-repLer</a>
+<a class="area-tag" href="3D生成与编辑/SIGGRAPH/field_optimization_for_scalable_and_distortion_aware_process_planning.md">Field Optimization for…</a>
 <a class="area-tag" href="3D生成与编辑/SIGGRAPH/multi_agent_cad_code_generation_cad_factory.md">Multi-Agent CAD Code…</a>
 </div>
 </div>
@@ -56,6 +57,37 @@ hide:
 <div class="area-tags">
 <a class="area-tag" href="3D生成与编辑/SIGGRAPH/autobrep_autoregressive_b_rep_generation_with_unified_topology_and.md">AutoBrep</a>
 <a class="area-tag" href="3D生成与编辑/SIGGRAPH/brepdiff_single_stage_b_rep_diffusion_model.md">BrepDiff</a>
+<a class="area-tag" href="3D生成与编辑/SIGGRAPH/hola_b_rep_generation_using_a_holistic_latent_representation.md">HoLa</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">2024</div>
+<div class="area-tags">
+<a class="area-tag" href="3D生成与编辑/SIGGRAPH/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md">BrepGen</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">2021</div>
+<div class="area-tags">
+<a class="area-tag" href="3D生成与编辑/SIGGRAPH/fusion_360_gallery_a_dataset_and_environment_for_programmatic_cad.md">Fusion 360 Gallery</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">2016</div>
+<div class="area-tags">
+<a class="area-tag" href="3D生成与编辑/SIGGRAPH/stochastic_structural_analysis_for_context_aware_design_and_fabrication.md">Stochastic Structural…</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">2013</div>
+<div class="area-tags">
+<a class="area-tag" href="3D生成与编辑/SIGGRAPH/worst_case_structural_analysis.md">Worst-case Structural…</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">2012</div>
+<div class="area-tags">
+<a class="area-tag" href="3D生成与编辑/SIGGRAPH/stress_relief_improving_structural_strength_of_3d_printable_objects.md">Stress Relief</a>
 </div>
 </div>
 </div>
@@ -275,7 +307,7 @@ hide:
 
 ### 📂 [others](3D生成与编辑/others/index.md)
 
-<div class="conf-count">37 篇 · arXiv / TOG / TMLR / 期刊等</div>
+<div class="conf-count">30 篇 · arXiv / TMLR / 期刊等</div>
 
 <div class="area-groups">
 <div class="area-group">
@@ -287,16 +319,16 @@ hide:
 <a class="area-tag" href="3D生成与编辑/others/autoregressive_generation_with_b_rep_holistic_token_sequence.md">AutoRegressive…</a>
 <a class="area-tag" href="3D生成与编辑/others/cad_designer_conceptual_cad_model_generation_with_a_general_purpose.md">CAD Designer</a>
 <a class="area-tag" href="3D生成与编辑/others/cadmium_fine_tuning_code_language_models_for_text_driven_sequential.md">CADmium</a>
-<a class="area-tag" href="3D生成与编辑/others/field_optimization_for_scalable_and_distortion_aware_process_planning.md">Field Optimization for…</a>
 <a class="area-tag" href="3D生成与编辑/others/instruct_particulate_scaling_feed_forward_3d_object_articulation_with.md">Instruct-Particulate</a>
 <a class="area-tag" href="3D生成与编辑/others/physcene3d_physically_consistent_interactive_3d_tabletop_scene.md">PhyScene3D</a>
 <a class="area-tag" href="3D生成与编辑/others/physforge_generating_physics_grounded_3d_assets_for_interactive.md">PhysForge</a>
 <a class="area-tag" href="3D生成与编辑/others/point_deeponet_predicting_nonlinear_fields_on_non_parametric.md">Point-DeepONet</a>
 <a class="area-tag" href="3D生成与编辑/others/rlcad_reinforcement_learning_training_gym_for_revolution_involved_cad.md">RLCAD</a>
+<a class="area-tag" href="3D生成与编辑/others/sketch2arti_sketch_based_articulation_modeling_of_cad_objects.md">Sketch2Arti</a>
 </div>
 </div>
 </div>
-<a class="area-more" href="3D生成与编辑/others/index.md">全部 37 篇 →</a>
+<a class="area-more" href="3D生成与编辑/others/index.md">全部 30 篇 →</a>
 
 </div>
 

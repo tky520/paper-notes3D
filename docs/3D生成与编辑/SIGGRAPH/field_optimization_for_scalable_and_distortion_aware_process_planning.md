@@ -108,5 +108,5 @@ tags:
 ## 相关论文
 - [\[ACM TOG 2012\] Stress Relief: Improving Structural Strength of 3D Printable Objects](stress_relief_improving_structural_strength_of_3d_printable_objects.md)
 - [\[ACM TOG 2013\] Worst-case Structural Analysis](worst_case_structural_analysis.md)
-- [\[SCF 2025\] MechStyle: FEA-Augmented Stylization](mechstyle_augmenting_generative_ai_with_mechanical_simulation_to.md)
+- [\[SCF 2025\] MechStyle: FEA-Augmented Stylization](../others/mechstyle_augmenting_generative_ai_with_mechanical_simulation_to.md)
 - [\[ACM TOG 2016\] Stochastic Structural Analysis for Context-Aware Design and Fabrication](stochastic_structural_analysis_for_context_aware_design_and_fabrication.md)

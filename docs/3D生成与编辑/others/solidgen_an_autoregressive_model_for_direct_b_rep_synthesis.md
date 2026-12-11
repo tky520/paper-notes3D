@@ -124,7 +124,7 @@ SolidGen 用 Transformer + 两级指针网络，逐步增量式构建 B-rep：�
 - 对我的价值: ⭐⭐⭐⭐⭐ 直接 B-rep + 拓扑有效性 + 倒角圆角，直击我的 FEA 链路
 
 ## 相关论文
-- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
+- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](../SIGGRAPH/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
 - [\[CVPR 2019\] ABC: A Big CAD Model Dataset](../CVPR/abc_a_big_cad_model_dataset_for_geometric_deep_learning.md)
 - [\[ICCV 2021\] DeepCAD: A Deep Generative Network for CAD Models](../ICCV/deepcad_a_deep_generative_network_for_computer_aided_design_models.md)
 - [\[ECCV 2026\] Pointer-CAD v2: Dimension-Aware Parametric Precision](../ECCV/pointer_cad_v2_plan_then_construct_cad_generation_with_dimension_aware.md)

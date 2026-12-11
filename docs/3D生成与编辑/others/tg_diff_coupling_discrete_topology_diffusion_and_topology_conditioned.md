@@ -117,5 +117,5 @@ TG-Diff 的洞察：能否用更简洁的"面中心"拓扑表示（只关心面�
 ## 相关论文
 - [\[arXiv 2025\] DTGBrepGen: Decoupling Topology and Geometry](dtgbrepgen_a_novel_b_rep_generative_model_through_decoupling_topology.md)
 - [\[TMLR 2023\] SolidGen: Direct B-rep Synthesis](solidgen_an_autoregressive_model_for_direct_b_rep_synthesis.md)
-- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
+- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](../SIGGRAPH/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
 - [\[SIGGRAPH 2025\] BrepDiff: Single-Stage B-rep Diffusion Model](../SIGGRAPH/brepdiff_single_stage_b_rep_diffusion_model.md)

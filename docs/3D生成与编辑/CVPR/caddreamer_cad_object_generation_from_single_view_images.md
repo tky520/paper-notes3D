@@ -106,6 +106,6 @@ CADDreamer 聚焦从单图重建 CAD 对象：需要扩散模型理解高层结�
 
 ## 相关论文
 - [\[CVPR 2025\] CADCrafter: CAD from Unconstrained Images](cadcrafter_generating_computer_aided_design_models_from_unconstrained.md)
-- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](../others/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
+- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](../SIGGRAPH/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
 - [\[arXiv 2024\] Unique3D: High-Quality Efficient 3D Mesh Generation](../others/unique3d_high_quality_and_efficient_3d_mesh_generation_from_a_single.md)
 - [\[ICML 2026\] GIFT: Bootstrapping Image-to-CAD via Geometric Feedback](../ICML/gift_bootstrapping_image_to_cad_program_synthesis_via_geometric_feedback.md)

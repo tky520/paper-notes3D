@@ -120,7 +120,7 @@ B-rep → 3D 图表示 → 加噪 → GAT 扩散去噪 → 解码为新 3D 图 �
 - 对我的价值: ⭐⭐⭐⭐ 复杂模型 + 轻量本地训练 + 图结构，契合我的硬件与家具研究
 
 ## 相关论文
-- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](../others/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
+- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](../SIGGRAPH/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
 - [\[TMLR 2023\] SolidGen: Direct B-rep Synthesis](../others/solidgen_an_autoregressive_model_for_direct_b_rep_synthesis.md)
 - [\[arXiv 2025\] DTGBrepGen: Decoupling Topology and Geometry](../others/dtgbrepgen_a_novel_b_rep_generative_model_through_decoupling_topology.md)
 - [\[CVPR 2025\] CADCrafter: CAD from Unconstrained Images](cadcrafter_generating_computer_aided_design_models_from_unconstrained.md)

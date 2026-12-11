@@ -116,7 +116,7 @@ DTGBrepGen 想解耦拓扑与几何，分别用最适合的方法处理，同时
 - 对我的价值: ⭐⭐⭐⭐⭐ 家具专项 + B-spline 精确几何 + 解耦思路，直击我的 DSO-v2 家具研究
 
 ## 相关论文
-- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
+- [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](../SIGGRAPH/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
 - [\[TMLR 2023\] SolidGen: Direct B-rep Synthesis](solidgen_an_autoregressive_model_for_direct_b_rep_synthesis.md)
 - [\[TOG 2025\] BrepGPT: Autoregressive B-rep Generation with Voronoi Half-Patch](brepgpt_autoregressive_b_rep_generation_with_voronoi_half_patch.md)
 - [\[arXiv 2025\] BR-DF: B-Rep Distance Functions](b_rep_distance_functions_br_df_how_to_represent_a_b_rep_model_by.md)

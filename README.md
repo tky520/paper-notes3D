@@ -3,7 +3,7 @@
 **5 分钟读懂一篇论文，一个仓库读懂 3D 生成与编辑。**
 
 - 📖 **91** 篇论文解读（B-rep / CAD 生成、仿真反馈对齐、结构强度优化、关节化建模）
-- 🏛️ 覆盖 SIGGRAPH · CVPR · AAAI · ICLR · ICML · NeurIPS · ICCV · ECCV，以及 arXiv / ACM TOG / TMLR / 期刊
+- 🏛️ 覆盖 SIGGRAPH · CVPR · AAAI · ICLR · ICML · NeurIPS · ICCV · ECCV，以及 arXiv / TMLR / 期刊
 - 🔬 每篇含：一句话总结 · 背景与动机 · 核心问题 · 方法详解 · 实验关键数据 · 与相关工作对比 · 局限与展望
 - 🔄 持续更新中
 
@@ -15,7 +15,7 @@
 
 | 会议 | 来源 | 篇数 | 索引 |
 |---|---|---|---|
-| 🎨 SIGGRAPH | SIGGRAPH / SIGGRAPH Asia | 4 | [SIGGRAPH/index.md →](docs/3D生成与编辑/SIGGRAPH/index.md) |
+| 🎨 SIGGRAPH | SIGGRAPH / SIGGRAPH Asia / ACM TOG | 11 | [SIGGRAPH/index.md →](docs/3D生成与编辑/SIGGRAPH/index.md) |
 | 📷 CVPR | CVPR | 21 | [CVPR/index.md →](docs/3D生成与编辑/CVPR/index.md) |
 | 🤖 AAAI | AAAI | 3 | [AAAI/index.md →](docs/3D生成与编辑/AAAI/index.md) |
 | 🔬 ICLR | ICLR | 5 | [ICLR/index.md →](docs/3D生成与编辑/ICLR/index.md) |
@@ -23,7 +23,7 @@
 | 🧠 NEURIPS | NeurIPS | 9 | [NEURIPS/index.md →](docs/3D生成与编辑/NEURIPS/index.md) |
 | 📹 ICCV | ICCV | 6 | [ICCV/index.md →](docs/3D生成与编辑/ICCV/index.md) |
 | 👁️ ECCV | ECCV | 1 | [ECCV/index.md →](docs/3D生成与编辑/ECCV/index.md) |
-| 📂 others | arXiv / ACM TOG / TMLR / 期刊 / 专题会议 | 37 | [others/index.md →](docs/3D生成与编辑/others/index.md) |
+| 📂 others | arXiv / TMLR / 期刊 / 专题会议 | 30 | [others/index.md →](docs/3D生成与编辑/others/index.md) |
 
 ## 🗂️ 研究领域
 
@@ -49,7 +49,7 @@ docs/
     ├── NEURIPS/
     ├── ICCV/
     ├── ECCV/
-    └── others/                           # arXiv / ACM TOG / TMLR / 期刊 / 专题会议
+    └── others/                           # arXiv / TMLR / 期刊 / 专题会议
 scripts/
 └── build.py                              # 由解读笔记一键生成 docs/ 与索引
 ```

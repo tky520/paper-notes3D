@@ -114,5 +114,5 @@ TU Berlin、NYU、Skoltech 等联合发布 ABC-Dataset——一个包含**超过
 
 ## 相关论文
 - [\[ICCV 2021\] DeepCAD: A Deep Generative Network for Computer-Aided Design Models](../ICCV/deepcad_a_deep_generative_network_for_computer_aided_design_models.md)
-- [\[CVPR 2019\] Fusion 360 Gallery: 程序化 CAD 数据集](../others/fusion_360_gallery_a_dataset_and_environment_for_programmatic_cad.md)
+- [\[CVPR 2019\] Fusion 360 Gallery: 程序化 CAD 数据集](../SIGGRAPH/fusion_360_gallery_a_dataset_and_environment_for_programmatic_cad.md)
 - [\[TMLR 2026\] CADmium: 微调代码 LLM 做序列 CAD 生成](../others/cadmium_fine_tuning_code_language_models_for_text_driven_sequential.md)

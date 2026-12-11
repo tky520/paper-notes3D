@@ -31,15 +31,15 @@ CONF_EMOJI = {
     "NEURIPS": "🧠", "ICCV": "📹", "ECCV": "👁️", "others": "📂",
 }
 CONF_SHORT = {
-    "SIGGRAPH": "SIGGRAPH / Asia", "CVPR": "CVPR", "AAAI": "AAAI", "ICLR": "ICLR",
+    "SIGGRAPH": "SIGGRAPH / Asia / ACM TOG", "CVPR": "CVPR", "AAAI": "AAAI", "ICLR": "ICLR",
     "ICML": "ICML", "NEURIPS": "NeurIPS", "ICCV": "ICCV", "ECCV": "ECCV",
-    "others": "arXiv / TOG / TMLR / 期刊等",
+    "others": "arXiv / TMLR / 期刊等",
 }
 CONF_DESC = {
-    "SIGGRAPH": "SIGGRAPH / SIGGRAPH Asia",
+    "SIGGRAPH": "SIGGRAPH / SIGGRAPH Asia / ACM TOG",
     "CVPR": "CVPR", "AAAI": "AAAI", "ICLR": "ICLR", "ICML": "ICML",
     "NEURIPS": "NeurIPS", "ICCV": "ICCV", "ECCV": "ECCV",
-    "others": "arXiv / ACM TOG / TMLR / 期刊 / 专题会议",
+    "others": "arXiv / TMLR / 期刊 / 专题会议",
 }
 
 # 文件名中的会议前缀（长的排前面，避免 "ACM TOG" 被截成 "ACM"）
@@ -50,9 +50,9 @@ VENUE_PREFIXES = [
     "计算机辅助设计与图形学学报",
 ]
 VENUE_DISPLAY = {"siggraph": "SIGGRAPH", "arxiv": "arXiv", "NIPS": "NeurIPS", "TOG": "ACM TOG"}
-VENUE_DISPLAY = {"siggraph": "SIGGRAPH", "arxiv": "arXiv", "NIPS": "NeurIPS", "TOG": "ACM TOG"}
 VENUE_TO_CONF = {
     "SIGGRAPH Asia": "SIGGRAPH", "SIGGRAPH": "SIGGRAPH", "siggraph": "SIGGRAPH",
+    "ACM TOG": "SIGGRAPH", "TOG": "SIGGRAPH",
     "CVPR": "CVPR", "NeurIPS": "NEURIPS", "NIPS": "NEURIPS",
     "ICCV": "ICCV", "ICLR": "ICLR", "ICML": "ICML", "AAAI": "AAAI", "ECCV": "ECCV",
 }
