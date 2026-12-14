@@ -192,6 +192,31 @@ def bullets_of(content, maxn=5, limit=46):
     return out
 
 
+def limits_of(body, maxn=2, limit=42):
+    """存在的问题：取「局限与展望」的前 maxn 条要点，拼成一行。"""
+    sec = strip_noise(section(body, "局限与展望"))
+    if not sec:
+        return "—"
+    items = []
+    for line in sec.split("\n"):
+        line = line.strip()
+        m = re.match(r"^[-*]\s+(.*)$", line) or re.match(r"^\d+[.)]\s+(.*)$", line)
+        if not m:
+            continue
+        item = re.sub(r"^\*\*(.+?)\*\*[:：]?\s*", r"\1：", m.group(1).strip())
+        item = clip(item, limit).rstrip("。；，、 ")
+        if item:
+            items.append(item)
+        if len(items) >= maxn:
+            break
+    if not items:
+        # 兜底：章节是纯段落，取首句
+        para = re.sub(r"\s+", " ", sec).strip()
+        if para:
+            items = [clip(para.split("。")[0], limit).rstrip("。；，、 ")]
+    return "；".join(items).replace("|", "\\|") if items else "—"
+
+
 def method_of(body, limit=300, with_keys=True):
     """解决方法：取「方法详解」的首段流程（+ 关键设计要点）。"""
     sec = strip_noise(section(body, "方法详解"))
@@ -535,7 +560,7 @@ def main():
         "title: >-",
         "  按研究问题聚类（%d 篇 / %d 个问题簇）" % (total, len(CLUSTERS)),
         "description: >-",
-        "  把 %d 篇论文按「解决什么问题」重新归类成 %d 个问题簇，每簇给出问题定义、演进脉络与逐篇解决思路，"
+        "  把 %d 篇论文按「解决什么问题」重新归类成 %d 个问题簇，每簇给出问题定义、演进脉络、逐篇解决思路与存在的问题，"
         "便于按问题而不是按会议检索。" % (total, len(CLUSTERS)),
         "tags:",
         '  - "%s"' % TOPIC,
@@ -547,7 +572,7 @@ def main():
         "# 🧩 按研究问题聚类",
         "",
         "把 **%d** 篇笔记按「解决什么问题」重新归类，共 **%d** 个问题簇；"
-        "每簇给出问题定义、演进小结和逐篇解决思路（按年份排序）。" % (total, len(CLUSTERS)),
+        "每簇给出问题定义、演进小结、逐篇解决思路与存在的问题（按年份排序）。" % (total, len(CLUSTERS)),
         "",
         "## 目录",
         "",
@@ -566,13 +591,14 @@ def main():
         lines.append("")
         lines.append("**演进**：%s" % c["summary"])
         lines.append("")
-        lines.append("| 论文 | 会议 | 解决思路 |")
-        lines.append("|---|---|---|")
+        lines.append("| 论文 | 会议 | 解决思路 | 存在的问题 |")
+        lines.append("|---|---|---|---|")
         for n in items:
             short = clip(one_liner(n["body"], n["desc"]), 130)
             short = re.sub(r"\s+-\s+", "；", short).replace("|", "\\|")
-            lines.append("| [%s](%s/%s.md) | %s | %s |"
-                         % (n["h1"].replace("|", "\\|"), n["conf"], n["slug"], n["venue_tag"], short))
+            limits = limits_of(n["body"])
+            lines.append("| [%s](%s/%s.md) | %s | %s | %s |"
+                         % (n["h1"].replace("|", "\\|"), n["conf"], n["slug"], n["venue_tag"], short, limits))
         lines.append("")
     write(os.path.join(TOPIC_DIR, "问题聚类.md"), "\n".join(lines).rstrip() + "\n")
 
