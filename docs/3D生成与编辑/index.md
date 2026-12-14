@@ -1,24 +1,24 @@
 ---
 title: >-
-  3D生成与编辑 · 96 篇论文解读
+  3D生成与编辑 · 97 篇论文解读
 description: >-
-  96 篇论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，聚焦 3D 生成与编辑。
+  97 篇论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，聚焦 3D 生成与编辑。
 tags:
   - "3D生成与编辑"
   - "论文解读"
   - "论文笔记"
-item_total: 96
+item_total: 97
 ---
 
 # 🧊 3D生成与编辑
 
-**96** 篇论文解读 · 按会议分类
+**97** 篇论文解读 · 按会议分类
 
 ## 📊 会议分布
 
 | 会议 | 来源 | 篇数 | 索引 |
 |---|---|---|---|
-| 🎨 SIGGRAPH | SIGGRAPH / SIGGRAPH Asia / ACM TOG | 16 | [SIGGRAPH/index.md](SIGGRAPH/index.md) |
+| 🎨 SIGGRAPH | SIGGRAPH / SIGGRAPH Asia / ACM TOG | 17 | [SIGGRAPH/index.md](SIGGRAPH/index.md) |
 | 📷 CVPR | CVPR | 21 | [CVPR/index.md](CVPR/index.md) |
 | 🤖 AAAI | AAAI | 3 | [AAAI/index.md](AAAI/index.md) |
 | 🔬 ICLR | ICLR | 5 | [ICLR/index.md](ICLR/index.md) |
@@ -30,7 +30,7 @@ item_total: 96
 
 ## 📂 全部论文
 
-### 🎨 SIGGRAPH（16）
+### 🎨 SIGGRAPH（17）
 
 - [Autoregressive B-Rep Shape Generation with Parametric Surfaces (ParaCAD)](SIGGRAPH/autoregressive_b_rep_shape_generation_with_parametric_surfaces_paracad.md) · SIGGRAPH 2026
 - [B-repLer: Language-guided Editing of CAD Models](SIGGRAPH/b_repler_language_guided_editing_of_cad_models.md) · SIGGRAPH 2026
@@ -43,6 +43,7 @@ item_total: 96
 - [AutoBrep: Autoregressive B-Rep Generation with Unified Topology and Geometry](SIGGRAPH/autobrep_autoregressive_b_rep_generation_with_unified_topology_and.md) · SIGGRAPH Asia 2025
 - [BrepDiff: Single-Stage B-rep Diffusion Model](SIGGRAPH/brepdiff_single_stage_b_rep_diffusion_model.md) · SIGGRAPH 2025
 - [HoLa: B-Rep Generation using a Holistic Latent Representation](SIGGRAPH/hola_b_rep_generation_using_a_holistic_latent_representation.md) · ACM TOG 2025
+- [Stitch-A-Shape: Bottom-up Learning for B-Rep Generation](SIGGRAPH/stitch_a_shape_bottom_up_learning_for_b_rep_generation.md) · SIGGRAPH 2025
 - [BrepGen: A B-rep Generative Diffusion Model with Structured Latent Geometry](SIGGRAPH/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md) · ACM TOG 2024
 - [Fusion 360 Gallery: A Dataset and Environment for Programmatic CAD Construction from Human Design Sequences](SIGGRAPH/fusion_360_gallery_a_dataset_and_environment_for_programmatic_cad.md) · ACM TOG 2021
 - [Stochastic Structural Analysis for Context-Aware Design and Fabrication](SIGGRAPH/stochastic_structural_analysis_for_context_aware_design_and_fabrication.md) · ACM TOG 2016

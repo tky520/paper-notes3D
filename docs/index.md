@@ -1,8 +1,8 @@
 ---
 title: >-
-  96 篇 3D 生成与编辑顶会论文解读 · 每篇 5 分钟读懂核心思想
+  97 篇 3D 生成与编辑顶会论文解读 · 每篇 5 分钟读懂核心思想
 description: >-
-  96 篇 3D 生成与编辑方向论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，每篇含一句话总结、背景动机、方法详解、实验数据、亮点洞察与局限性分析。
+  97 篇 3D 生成与编辑方向论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，每篇含一句话总结、背景动机、方法详解、实验数据、亮点洞察与局限性分析。
 tags:
   - "3D 生成"
   - "3D 编辑"
@@ -24,7 +24,7 @@ hide:
 <p class="hero-subtitle">B-rep / CAD 生成 · 仿真反馈对齐 · 结构强度优化 · 关节化建模<br>覆盖 SIGGRAPH · CVPR · AAAI · ICLR · ICML · NeurIPS · ICCV · ECCV 等会议<br>持续更新中</p>
 
 <div class="hero-stats">
-<div class="stat"><span class="stat-number">96</span><span class="stat-label">篇笔记</span></div>
+<div class="stat"><span class="stat-number">97</span><span class="stat-label">篇笔记</span></div>
 <div class="stat"><span class="stat-number">8</span><span class="stat-label">个会议</span></div>
 <div class="stat"><span class="stat-number">2012–2026</span><span class="stat-label">年跨度</span></div>
 </div>
@@ -41,7 +41,7 @@ hide:
 
 ### 🎨 [SIGGRAPH](3D生成与编辑/SIGGRAPH/index.md)
 
-<div class="conf-count">16 篇 · SIGGRAPH / Asia / ACM TOG</div>
+<div class="conf-count">17 篇 · SIGGRAPH / Asia / ACM TOG</div>
 
 <div class="area-groups" markdown>
 <div class="area-group" markdown>
@@ -63,16 +63,11 @@ hide:
 [AutoBrep](3D生成与编辑/SIGGRAPH/autobrep_autoregressive_b_rep_generation_with_unified_topology_and.md){ .area-tag }
 [BrepDiff](3D生成与编辑/SIGGRAPH/brepdiff_single_stage_b_rep_diffusion_model.md){ .area-tag }
 [HoLa](3D生成与编辑/SIGGRAPH/hola_b_rep_generation_using_a_holistic_latent_representation.md){ .area-tag }
-</div>
-</div>
-<div class="area-group" markdown>
-<div class="area-group-label">2024</div>
-<div class="area-tags" markdown>
-[BrepGen](3D生成与编辑/SIGGRAPH/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md){ .area-tag }
+[Stitch-A-Shape](3D生成与编辑/SIGGRAPH/stitch_a_shape_bottom_up_learning_for_b_rep_generation.md){ .area-tag }
 </div>
 </div>
 </div>
-[全部 16 篇 →](3D生成与编辑/SIGGRAPH/index.md){ .area-more }
+[全部 17 篇 →](3D生成与编辑/SIGGRAPH/index.md){ .area-more }
 
 </div>
 

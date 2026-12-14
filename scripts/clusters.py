@@ -19,7 +19,7 @@ CLUSTERS = [
                    "DualBrep 双场连续表示（SDF+UDF 共享潜在 + Flow Matching，可微、免序列误差累积）、"
                    "ParaCAD 原生参数曲面 token + 全局求交（保 CAD 语义与可编辑性）、"
                    "Flatten the Complex 把层级拍平为无序 k-cell 粒子 + Rectified Flow（支持推理时扩展）、"
-                   "BrepForge 分解「高熵线框自回归 + 边界条件几何精修」。"
+                   "BrepForge 分解「高熵线框自回归 + 边界条件几何精修」、Stitch-A-Shape 自底向上「缝合」并显式分离拓扑/几何模块（前馈判别器替代级联扩散，快约 775×）。"
                    "共识是表示从「分层多结构」收敛到「单一 token / 单一潜在」、拓扑有效性从后处理搬进训练目标，"
                    "而 2026 的新分支是让表示保留原生 CAD 语义或可微性，为「生成即可用 / 可对齐」铺路。"
                    "遗留问题是几乎都在 DeepCAD/ABC 上比，自由曲面、真实工业件与跨数据集泛化仍是空白。",
@@ -27,7 +27,7 @@ CLUSTERS = [
                    "b_rep_distance_functions", "brepgiff_", "autobrep_", "brepvgae_", "hifi_brep_",
                    "autoregressive_generation_with_b_rep", "tg_diff_",
                    "dualbrep_", "autoregressive_b_rep_shape_generation_with_parametric_surfaces_paracad",
-                   "flatten_the_complex_", "brepforge_"],
+                   "flatten_the_complex_", "brepforge_", "stitch_a_shape_"],
     },
     {
         "title": "文本 / 多模态 → 参数化 CAD 序列：如何让模型听懂设计意图",

@@ -1,8 +1,8 @@
 ---
 title: >-
-  3D生成与编辑 · SIGGRAPH 论文汇总 · 16 篇论文解读
+  3D生成与编辑 · SIGGRAPH 论文汇总 · 17 篇论文解读
 description: >-
-  16 篇 SIGGRAPH（SIGGRAPH / SIGGRAPH Asia / ACM TOG）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
+  17 篇 SIGGRAPH（SIGGRAPH / SIGGRAPH Asia / ACM TOG）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
 tags:
   - "SIGGRAPH"
   - "3D生成与编辑"
@@ -31,6 +31,8 @@ item_list:
     t: "BrepDiff: Single-Stage B-rep Diffusion Model"
   - u: "hola_b_rep_generation_using_a_holistic_latent_representation/"
     t: "HoLa: B-Rep Generation using a Holistic Latent Representation"
+  - u: "stitch_a_shape_bottom_up_learning_for_b_rep_generation/"
+    t: "Stitch-A-Shape: Bottom-up Learning for B-Rep Generation"
   - u: "brepgen_a_b_rep_generative_diffusion_model_with_structured_latent/"
     t: "BrepGen: A B-rep Generative Diffusion Model with Structured Latent Geometry"
   - u: "fusion_360_gallery_a_dataset_and_environment_for_programmatic_cad/"
@@ -41,12 +43,12 @@ item_list:
     t: "Worst-case Structural Analysis"
   - u: "stress_relief_improving_structural_strength_of_3d_printable_objects/"
     t: "Stress Relief: Improving Structural Strength of 3D Printable Objects"
-item_total: 16
+item_total: 17
 ---
 
 # 🎨 SIGGRAPH
 
-**3D生成与编辑** · **16** 篇论文解读 · SIGGRAPH / SIGGRAPH Asia / ACM TOG
+**3D生成与编辑** · **17** 篇论文解读 · SIGGRAPH / SIGGRAPH Asia / ACM TOG
 
 📌 **同领域跨会议浏览：** [📷 CVPR (21)](../CVPR/index.md) · [🤖 AAAI (3)](../AAAI/index.md) · [🔬 ICLR (5)](../ICLR/index.md) · [🧪 ICML (5)](../ICML/index.md) · [🧠 NeurIPS (11)](../NeurIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (1)](../ECCV/index.md) · [📂 others (28)](../others/index.md)
 
@@ -75,6 +77,8 @@ item_total: 16
 **[BrepDiff: Single-Stage B-rep Diffusion Model](brepdiff_single_stage_b_rep_diffusion_model.md)** : 首尔大学与 MIT 提出 BrepDiff——针对多阶段级联 B-rep 生成方法因阶段间非确定性依赖而无法融入用户编辑的问题，提出**单阶段扩散模型**：用 masked UV grid 表示（面上结构化点采样）作为 diffusion transformer 输入，引入异步位移噪声调度（asynchronous shifted noise schedule）改善训练信号；显式表示让用户能直观理解并自由设计曲面几何而不受拓扑有效性约束，连通性从面布局推导、后处理成有效实体；质量对标级联 SOTA，同时解锁形状补全、合并、插值等强大编辑能力，推理比 BRepGen 快一个量级（PNDM 8.28s vs 29.32s）。
 
 **[HoLa: B-Rep Generation using a Holistic Latent Representation](hola_b_rep_generation_using_a_holistic_latent_representation.md)** : 提出 HoLa——针对 B-Rep 异质图元（面/曲线/顶点）缺乏统一表示、导致生成模型需多步管线（SolidGen 逐步指针选择、BRepGen 拓扑与几何分离）的难题，把 B-Rep 编码为**单一连续整体潜在向量（holistic latent）**，用神经求交模块统一学习几何与拓扑；在 DeepCAD 上成功率 82.68%（BRepGen 47.74%、DeepCAD 50.82%），Val/LFD/Cov/MMD/JSD 全面更优；还可用于点云到 B-Rep 重建，几何/拓扑指标超越 HPNet/SEDNet + Point2CAD。
+
+**[Stitch-A-Shape: Bottom-up Learning for B-Rep Generation](stitch_a_shape_bottom_up_learning_for_b_rep_generation.md)** : 中科院自动化所（BrepGPT 同组）提出 Stitch-A-Shape——**首个显式分离拓扑模块与几何模块、直接联合建模二者的 B-rep 生成框架**：用自底向上「缝合」（stitching）表示模仿 B-Rep 原生数据结构，从顶点→曲线→边界环→面逐步装配；几何模块决定顶点/曲线/曲面控制点的空间配置，拓扑模块建立连接关系并识别外环/内环。不同于「只学其一、后处理恢复另一个」的既有方法，它能处理拓扑/几何歧义、开放曲面与复合实体。DeepCAD 上 COV **77.12%**（BrepGen 73.87）、MMD 1.00、Valid 64.9%，单样本生成 **0.021s vs BrepGen 16.27s（约 775×）**；ABC 上 COV 69.00 vs 57.92，还支持类条件生成与 B-Rep 自动补全。
 
 ## 2024
 

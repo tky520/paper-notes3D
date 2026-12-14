@@ -2,7 +2,7 @@
 
 **5 分钟读懂一篇论文，一个仓库读懂 3D 生成与编辑。**
 
-- 📖 **96** 篇论文解读（B-rep / CAD 生成、仿真反馈对齐、结构强度优化、关节化建模）
+- 📖 **97** 篇论文解读（B-rep / CAD 生成、仿真反馈对齐、结构强度优化、关节化建模）
 - 🏛️ 覆盖 SIGGRAPH · CVPR · AAAI · ICLR · ICML · NeurIPS · ICCV · ECCV，以及 arXiv / TMLR / 期刊
 - 🔬 每篇含：一句话总结 · 背景与动机 · 核心问题 · 方法详解 · 实验关键数据 · 与相关工作对比 · 局限与展望
 - 🔄 持续更新中
@@ -15,7 +15,7 @@
 
 | 会议 | 来源 | 篇数 | 索引 |
 |---|---|---|---|
-| 🎨 SIGGRAPH | SIGGRAPH / SIGGRAPH Asia / ACM TOG | 16 | [SIGGRAPH/index.md →](docs/3D生成与编辑/SIGGRAPH/index.md) |
+| 🎨 SIGGRAPH | SIGGRAPH / SIGGRAPH Asia / ACM TOG | 17 | [SIGGRAPH/index.md →](docs/3D生成与编辑/SIGGRAPH/index.md) |
 | 📷 CVPR | CVPR | 21 | [CVPR/index.md →](docs/3D生成与编辑/CVPR/index.md) |
 | 🤖 AAAI | AAAI | 3 | [AAAI/index.md →](docs/3D生成与编辑/AAAI/index.md) |
 | 🔬 ICLR | ICLR | 5 | [ICLR/index.md →](docs/3D生成与编辑/ICLR/index.md) |
@@ -29,7 +29,7 @@
 
 | 文件夹 | 领域 | 笔记数 |
 |---|---|---|
-| `3D生成与编辑/` | 🧊  3D 生成与编辑 | 96 |
+| `3D生成与编辑/` | 🧊  3D 生成与编辑 | 97 |
 
 ## 📂 目录结构
 
@@ -89,7 +89,7 @@ python scripts/build.py    # 重新生成 docs/ 与全部索引，并自动重�
 
 ## 🔄 更新日志
 
-- **v1.0.0**（2026-12-11）：首批 91 篇（ima 知识库导出去重）+ 2026-12 新增 5 篇 SIGGRAPH 2026 B-rep/CAD 生成论文解读，共 96 篇，覆盖 9 个会议/来源分类
+- **v1.0.0**（2026-12-11）：首批 91 篇（ima 知识库导出去重）+ 2026-12 新增 5 篇 SIGGRAPH 2026 B-rep/CAD 生成论文解读，共 97 篇，覆盖 9 个会议/来源分类
 
 ## 📄 License
 
