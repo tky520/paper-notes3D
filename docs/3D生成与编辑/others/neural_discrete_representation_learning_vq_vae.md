@@ -89,11 +89,8 @@ VQ-VAE 通过两处关键改动把 VAE 改造成**离散表示学习器**：①�
 - **后续影响**：dVAE（DALL-E 的 image token）、VQ-GAN（加对抗/感知损失提升重建）、TRELLIS（3D 结构化 latent）都是这条线的延伸。
 
 ## 与我的研究方向的关联
-- **TRELLIS/CAD tokenizer 的理论基础**：我用的 TRELLIS 图生 3D 依赖结构化 3D latent（SLat），其离散化思想溯源到 VQ-VAE——理解 VQ 机制有助于我理解 3D token 的信息瓶颈与量化误差来源。
-- **CAD 命令序列 tokenization**：我关注的 CAD tokenizer/自回归 CAD 生成（本库多篇）本质是把 CAD 操作离散成 token——VQ-VAE 的码本设计、commitment loss、后验坍缩防治直接适用。
-- **离散 reward/偏好建模**：DPO/DRO 处理离散偏好信号；VQ 的离散表示思路对"把连续结构强度离散成等级 token"有启发。
-- **表示-先验解耦 → 我的 pipeline**：VQ-VAE 把"学表示"和"学分布"分开；我的结构生成也可先学紧凑结构表示（离散化几何/拓扑），再在此之上做 DPO 对齐——比直接在高维几何上对齐更稳定。
-- **数据增强视角**：VQ 的量化本质是信息瓶颈下的特征选择——对我理解"哪些几何特征是结构关键的、哪些是噪声"有方法论价值（对应高维数据降维/离散化增强）。
+
+VQ-VAE 的离散表示是 CAD/B-rep token 化的基础——BrepGPT、BrepARG、CAD-Tokenizer 都用它把几何压成离散码。对 CAD 生成，理解它的向量量化如何避免后验坍缩、产出紧凑离散 latent，是我设计 CAD 图元 token 的底层依据；它决定了「CAD 序列」能不能被自回归模型高效建模。
 
 ## 评分
 - 新颖性: ⭐⭐⭐⭐⭐ 离散 VAE + 可学习先验，开创 token 化生成路线

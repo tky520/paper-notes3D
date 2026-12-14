@@ -99,10 +99,8 @@ AutoBrep 想用一个统一 token 化 + 单一自回归 Transformer，像 GPT �
 - **vs BrepGPT（同为自回归+VQ-VAE）**：AutoBrep 用 FSQ + BFS 序列 + 统一 token，支持自动补全。
 
 ## 与我的研究方向的关联
-- **B-Rep 自动补全 → 家具局部设计**：AutoBrep 的补全能力（从部分面补全其余）可用于家具"给定桌面、自动生成支撑结构"——对接我的家具结构设计与迭代优化场景。
-- **统一 token 表示 → 家具数据结构**：把几何+拓扑统一为 token 序列，对我处理 DSO-V2 家具 CAD 数据有借鉴——统一表示简化 pipeline。
-- **FSQ 量化方案**：我若用 VQ-VAE 类方法编码家具几何，FSQ 优于 VQ 的实证（RMSE 0.075 vs 0.473）值得采用。
-- **Valid 率与可网格化**：70.8% 有效率提醒我在接入 FEA 前仍需筛选；但推理快（0.46s）利于大规模候选生成再筛选。
+
+AutoBrep 的「单一 Transformer 统一生成几何与拓扑」是 B-rep 生成收敛趋势的代表：把几何图元编码成潜在 token、拓扑关系编码成引用 token，用 next-token prediction 一次生成。对我做 CAD 生成，它展示了「统一 token 化」如何简化多阶段管线、降低误差累积；其推理速度与有效性，是我评估自回归 vs 扩散两条 B-rep 路线时的重要参照。
 
 ## 评分
 - 新颖性: ⭐⭐⭐⭐⭐ 统一 token 化 + BFS 逆序自回归 B-Rep 生成 + 原生补全

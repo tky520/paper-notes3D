@@ -95,10 +95,8 @@ VQ-VAE 学习离散表示（codebook size 1024–8192，多 quantizer 提升重�
 - **vs CAD-Tokenizer（同为 VQ-VAE token 化）**：CAD-Tokenizer 用于命令序列，BrepGPT 用于 B-rep VHP——同一范式不同表示。
 
 ## 与我的研究方向的关联
-- **高 COV + 低 JSD → 家具 B-rep 生成质量**：BrepGPT 在分布覆盖与拟合上全面领先，可用于我生成多样化家具 B-rep——COV 79.32% 意味着生成的家具形状覆盖更全。
-- **紧凑 token 表示 → 数据 pipeline**：VHP + VQ-VAE 的紧凑编码对我处理 DSO-V2 家具 B-rep 数据有借鉴——更紧凑的表示利于大规模训练与存储。
-- **单阶段避免误差累积**：我的家具"生成→网格→FEA"链路也应尽量避免多阶段误差累积——BrepGPT 的单阶段哲学有启发。
-- **Valid 率与可网格化**：83.9% 有效率仍需筛选，提醒我在家具生成后必须做有效性/水密性检查才能进 FEA。
+
+BrepGPT 用 Voronoi Half-Patch 把 B-rep 拆成统一局部单元、在单一格式里统一几何与拓扑，避开了多结构层级与误差累积。对 CAD 生成，它代表「单阶段自回归」这条提效路线；VHP 这种「把异质图元拍平成一类可学习单元」的表示思想，和后来 Flatten the Complex 的 k-cell 粒子异曲同工，是我思考 B-rep 表示设计时的关键脉络。
 
 ## 评分
 - 新颖性: ⭐⭐⭐⭐⭐ Voronoi Half-Patch 统一表示 + 单阶段自回归 B-rep 生成

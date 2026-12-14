@@ -97,11 +97,8 @@ $$\mathcal{L}_{DPO} = -\mathbb{E}_{(x,y_w,y_l)}\left[\log \sigma\left(\beta \log
 - **vs DRO（DSO 提出）**：DPO 需成对偏好；DRO 用单个奖励分数（无需配对），DSO 实验显示 DRO 更优（99.0% vs 95.1%）且省一半训练步数——当奖励分数易得时（如 FEA 分数），DRO 更合适。
 
 ## 与我的研究方向的关联（DSO-v2 专项）
-- **DSO 的 $L_{DPO}$ 就是这篇**：DSO 把"稳定 vs 不稳定的 3D 物体"作为偏好对，用 DPO 微调 TRELLIS——我完全可以在家具上做"结构强度高 vs 低的家具对"的 DPO。
-- **DPO vs DRO 的选择**：我的 FEA 能给出连续的结构强度分数（如安全系数），因此 **DRO（单分数、无需配对）可能比 DPO 更省数据、更高效**——这是 DSO 论文已验证的结论（DRO 99% vs DPO 95.1%），我应优先实现 DRO，DPO 作为对照。
-- **偏好对构造**：若坚持 DPO，可用 FEA 分数排序家具候选，top/bottom 组成偏好对——关键是分数要可靠（这正是我 Point-DeepONet / 精确 FEA 打分 pipeline 的用途）。
-- **β 与 KL 约束**：家具生成不能偏离原生成器太远（否则失去外观质量），DPO 的 $\beta$ 与 $\pi_{ref}$ 正则正好控制这一点——DSO 用 β=500。
-- **理论迁移到 3D**：DPO 的闭式解推导基于语言模型的自回归概率；迁移到 diffusion/flow 模型（TRELLIS 是 rectified flow）需要相应调整——DSO/Circular-DPO 已做了适配，是我实现的直接参考。
+
+DPO 把偏好对齐化简成二元分类损失，是 CAD 生成偏好对齐的基础（如 CADCrafter 用它保证几何有效）。对 CAD 生成，理解它无需奖励模型/RL 就能对齐的特性，让我能把「哪些 CAD 生成结果更好」的偏好信号高效注入生成器；它是我做 CAD 生成对齐的核心工具之一。
 
 ## 评分
 - 新颖性: ⭐⭐⭐⭐⭐ 奖励-策略对偶，把 RLHF 简化为分类，范式级贡献

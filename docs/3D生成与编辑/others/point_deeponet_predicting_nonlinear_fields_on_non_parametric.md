@@ -118,13 +118,8 @@ Point-DeepONet 把 **PointNet 嵌入 DeepONet 算子学习框架**：用 PointNe
 - **vs 直接 FEA**：精度略低但快 400 倍——适合需要大量评估的场景（优化、DPO 打分）。
 
 ## 与我的研究方向的关联（重点）
-- **直接解决我的 FEA 吞吐瓶颈**：我当前用 CalculiX 逐样本打分（每次约分钟级，fem_vertices_max=1500 限制），DPO 数据 pipeline 需要大量样本打分——Point-DeepONet 的"一次性训练 + 3 秒/样本"是我需要的加速器。
-- **PointNet 接我的家具 mesh/点云**：我的家具生成输出可转点云直接喂 Point-DeepONet，免手动参数化——与 fTetWild 网格化流程可并行：代理做快速粗筛，CalculiX 做少量精确验证。
-- **与 AeroAgent 的"预算感知闭环"组合**：先用 Point-DeepONet 代理给全部候选打分，只对 top-K 跑完整 CalculiX——两者结合可把 DSO-v2 数据 pipeline 提速数十倍。
-- **SIREN + element-wise 融合的实现细节**：我要训练家具结构场代理时，直接采用 SIREN 激活 + 几何-载荷 element-wise 融合，这是论文验证过的最优配置。
-- **位移场/应力场双输出**：我的结构强度 reward 不只可用单一标量（最大位移），还可用全场应力分布——与 MechStyle 的逐顶点应力 mask 结合，做更精细的结构对齐。
-- **von Mises 应力作为对齐信号**：DPO/DRO 的 reward 可定义为"代理预测的 von Mises 应力超限区域体积"——比单一最大应力更鲁棒，且代理可秒级给出全场。
-- **摊销决策**：论文证明"大量重复评估"才划算——我的 DPO 数据若只打一次分则不必训代理；但若需多轮迭代/超参搜索，训代理绝对值得。
+
+Point-DeepONet 用 PointNet 编码免参数化点云几何、预测位移与应力场。对 CAD 生成与编辑，它是「几何→物理场快速预测」的代理模型——可用来快速评价生成 CAD 的力学性能而不跑昂贵的有限元仿真；理解它的算子学习框架，对我把工程评价高效嵌入 CAD 生成循环很有参考。
 
 ## 评分
 - 新颖性: ⭐⭐⭐⭐⭐ PointNet+DeepONet 解决非参数几何+变载荷的算子学习，工程价值高

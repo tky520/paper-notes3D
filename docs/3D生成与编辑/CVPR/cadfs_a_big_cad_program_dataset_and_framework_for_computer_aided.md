@@ -78,9 +78,8 @@ Applied AI Institute 与 KAUST 等提出 CADFS——以数据为中心的框架�
 - **vs CAD-Coder(CadQuery)**：都用脚本语言，CADFS 用 FeatureScript + 45万数据 + 15操作。
 
 ## 与我的研究方向的关联
-- 丰富操作（倒角/圆角影响应力集中）的 CAD 生成，对我的家具结构设计与 FEA 分析直接相关——能生成更真实、工程上更合理的家具零件。
-- "以数据为中心 + 表示决定表达力"的思路，对我改进 DSO-V2 家具数据集的表示与规模有借鉴。
-- FeatureScript 可执行程序便于参数化修改后接入结构仿真。
+
+CADFS 直接解决 CAD 生成的数据瓶颈：45 万真实 CAD 模型 + 15 种建模操作的干净可执行 FeatureScript 程序与多模态标注。对「让 LLM 生成复杂、可执行 CAD 设计历史」这条线，它提供了从数据到框架的一整套基础设施——我若要把 CAD 生成从简单 sketch-extrude 扩展到含倒角、阵列等复杂操作，CADFS 的数据规模与标注质量是重要参照。
 
 ## 评分
 - 新颖性: ⭐⭐⭐⭐⭐ 首个大规模多操作 FeatureScript CAD 数据集
