@@ -2,7 +2,7 @@
 """按「解决什么问题」给论文聚类。
 
 papers 里写的是笔记 slug 的**前缀**（保证唯一即可），build.py 会解析成完整 slug，
-并校验 91 篇每篇恰好归入一个簇（漏掉或重复都会直接报错）。
+并校验全部论文每篇恰好归入一个簇（漏掉或重复都会直接报错）。
 """
 
 CLUSTERS = [
@@ -15,12 +15,14 @@ CLUSTERS = [
                    "BrepGPT 的 Voronoi 半面片、BrepDiff 单阶段扩散、AutoBrep 统一 token）→ "
                    "2026 年卷有效率与速度（BrepARG 整体 token 序列 Valid 87.6%、TG-Diff 拓扑有效率 99.8%、"
                    "HiFi-BRep 把有效性约束做成可微目标、BrepVGAE 统一图自编码、BR-DF 用距离函数做到 100% 成功率、"
-                   "BrepGiff 用 GAT 扩散生成 >100 面的复杂件）。共识是表示从「分层多结构」收敛到「单一 token / 单一潜在」，"
-                   "SIGGRAPH 2026 这批进一步分化表示路线：DualBrep 双场连续表示（SDF+UDF 共享潜在 + Flow Matching）、"
-                   "ParaCAD 原生参数曲面 token + 全局求交、Flatten the Complex 把层级拍平为无序 k-cell 粒子 + "
-                   "Rectified Flow（支持推理时扩展）、BrepForge 分解「高熵线框自回归 + 边界条件几何精修」。"
-                   "拓扑有效性从后处理搬进训练目标；遗留问题是几乎都在 DeepCAD/ABC 上比，"
-                   "自由曲面、真实工业件与跨数据集泛化仍是空白。",
+                   "BrepGiff 用 GAT 扩散生成 >100 面的复杂件）。SIGGRAPH 2026 这批则把表示路线进一步分化："
+                   "DualBrep 双场连续表示（SDF+UDF 共享潜在 + Flow Matching，可微、免序列误差累积）、"
+                   "ParaCAD 原生参数曲面 token + 全局求交（保 CAD 语义与可编辑性）、"
+                   "Flatten the Complex 把层级拍平为无序 k-cell 粒子 + Rectified Flow（支持推理时扩展）、"
+                   "BrepForge 分解「高熵线框自回归 + 边界条件几何精修」。"
+                   "共识是表示从「分层多结构」收敛到「单一 token / 单一潜在」、拓扑有效性从后处理搬进训练目标，"
+                   "而 2026 的新分支是让表示保留原生 CAD 语义或可微性，为「生成即可用 / 可对齐」铺路。"
+                   "遗留问题是几乎都在 DeepCAD/ABC 上比，自由曲面、真实工业件与跨数据集泛化仍是空白。",
         "papers": ["solidgen_", "brepgen_", "hola_", "brepgpt_", "brepdiff_", "dtgbrepgen_",
                    "b_rep_distance_functions", "brepgiff_", "autobrep_", "brepvgae_", "hifi_brep_",
                    "autoregressive_generation_with_b_rep", "tg_diff_",
@@ -34,8 +36,10 @@ CLUSTERS = [
                    "2025 年全面 LLM 化：CAD-Llama（SPCC 表示 + 指令微调）、CADFusion（视觉反馈与序列学习交替训练）、"
                    "CAD-GPT（3D 空间推理机制）、GenCAD（对比学习 + 扩散先验）→ 2026 年下沉到表示与分词底层"
                    "（CAD-Tokenizer 图元级 token）、代码 LLM 微调（CADmium）、多模态统一输入（FreeCAD）、"
-                   "数据规模化（CADFS 45 万 FeatureScript）。遗留问题是语义对齐仍依赖合成标注，"
-                   "「为什么这么设计」的设计意图几乎没人建模。",
+                   "数据规模化（CADFS 45 万 FeatureScript）；SIGGRAPH 2026 的 Img2CADSeq 把「图像→CAD」做成"
+                   "三级层次码本（轮廓优先于细节）+ 点云桥 + InfoNCE 跨模态对齐 + VQ-Diffusion，"
+                   "直接输出工业标准 STEP，并放出 CAD-220K 与真实打印件数据集 PrintCAD。"
+                   "遗留问题是语义对齐仍依赖合成标注，「为什么这么设计」的设计意图几乎没人建模。",
         "papers": ["deepcad_", "text2cad_", "cad_llama_", "text_to_cad_generation_through",
                    "cad_gpt_", "gencad_", "cad_tokenize", "cadmium_", "freecad_", "cadfs_", "img2cadseq_"],
     },
