@@ -2,9 +2,9 @@
 title: >-
   [论文解读] Articraft: An Agentic System for Scalable Articulated 3D Asset Generation
 description: >-
-  [arXiv 2026][Agentic铰接生成][剑桥+牛津] 把铰接 3D 资产生成规约为"写程序"：Articraft agent 用领域专用 SDK（定义部件/组合几何/指定关节/写测试）+ harness（受限工作区、验证资产、返回结构化反馈）让现成 LLM 无需重训即可生成高质量铰接资产，超越专用生成器与通用编码 agent，构建 245 类、1万+ 资产的 Articraft-10K 数据集。
+  [NeurIPS 2026][Agentic铰接生成][剑桥+牛津] 把铰接 3D 资产生成规约为"写程序"：Articraft agent 用领域专用 SDK（定义部件/组合几何/指定关节/写测试）+ harness（受限工作区、验证资产、返回结构化反馈）让现成 LLM 无需重训即可生成高质量铰接资产，超越专用生成器与通用编码 agent，构建 245 类、1万+ 资产的 Articraft-10K 数据集。
 tags:
-  - "arXiv 2026"
+  - "NeurIPS 2026"
   - "3D生成与编辑"
   - "Agentic系统"
   - "铰接物体"
@@ -15,7 +15,7 @@ tags:
 ---
 # Articraft: An Agentic System for Scalable Articulated 3D Asset Generation
 
-**会议**: arXiv 2026
+**会议**: NeurIPS 2026
 **arXiv**: [2605.15187](https://arxiv.org/abs/2605.15187)
 **代码**: [articraft3d.github.io](https://articraft3d.github.io/)
 **领域**: 铰接资产生成 / Agentic AI

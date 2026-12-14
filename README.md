@@ -20,10 +20,10 @@
 | 🤖 AAAI | AAAI | 3 | [AAAI/index.md →](docs/3D生成与编辑/AAAI/index.md) |
 | 🔬 ICLR | ICLR | 5 | [ICLR/index.md →](docs/3D生成与编辑/ICLR/index.md) |
 | 🧪 ICML | ICML | 5 | [ICML/index.md →](docs/3D生成与编辑/ICML/index.md) |
-| 🧠 NeurIPS | NeurIPS | 9 | [NeurIPS/index.md →](docs/3D生成与编辑/NeurIPS/index.md) |
+| 🧠 NeurIPS | NeurIPS | 11 | [NeurIPS/index.md →](docs/3D生成与编辑/NeurIPS/index.md) |
 | 📹 ICCV | ICCV | 6 | [ICCV/index.md →](docs/3D生成与编辑/ICCV/index.md) |
 | 👁️ ECCV | ECCV | 1 | [ECCV/index.md →](docs/3D生成与编辑/ECCV/index.md) |
-| 📂 others | arXiv / TMLR / 期刊 / 专题会议 | 30 | [others/index.md →](docs/3D生成与编辑/others/index.md) |
+| 📂 others | arXiv / TMLR / 期刊 / 专题会议 | 28 | [others/index.md →](docs/3D生成与编辑/others/index.md) |
 
 ## 🗂️ 研究领域
 

@@ -119,7 +119,7 @@ Particulate 是**首个前馈式 3D 关节化模型**：核心 Part Articulation
 - 对我的价值: ⭐⭐⭐⭐ 前馈化范式与"下游模块"定位，对 FEA 代理与 DSO-v2 架构有借鉴
 
 ## 相关论文
-- [\[arXiv 2026\] Instruct-Particulate: Scaling Articulation with Kinematic Control（续作）](../others/instruct_particulate_scaling_feed_forward_3d_object_articulation_with.md)
+- [\[NeurIPS 2026\] Instruct-Particulate: Scaling Articulation with Kinematic Control（续作）](../NeurIPS/instruct_particulate_scaling_feed_forward_3d_object_articulation_with.md)
 - [\[ICCV 2025\] DSO: Aligning 3D Generators with Simulation Feedback（同团队）](../ICCV/dso_aligning_3d_generators_with_simulation_feedback_for_physical.md)
 - [\[ACM TOG 2026\] Sketch2Arti: Sketch-based Articulation Modeling](../others/sketch2arti_sketch_based_articulation_modeling_of_cad_objects.md)
 - [\[Neural Networks 2026\] Point-DeepONet: FEA 代理模型](../others/point_deeponet_predicting_nonlinear_fields_on_non_parametric.md)

@@ -1,14 +1,18 @@
 ---
 title: >-
-  3D生成与编辑 · NeurIPS 论文汇总 · 9 篇论文解读
+  3D生成与编辑 · NeurIPS 论文汇总 · 11 篇论文解读
 description: >-
-  9 篇 NeurIPS（NeurIPS）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
+  11 篇 NeurIPS（NeurIPS）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
 tags:
   - "NeurIPS"
   - "3D生成与编辑"
   - "论文解读"
   - "论文笔记"
 item_list:
+  - u: "articraft_an_agentic_system_for_scalable_articulated_3d_asset_generation/"
+    t: "Articraft: An Agentic System for Scalable Articulated 3D Asset Generation"
+  - u: "instruct_particulate_scaling_feed_forward_3d_object_articulation_with/"
+    t: "Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control"
   - u: "cad_coder_text_to_cad_generation_with_chain_of_thought_and_geometric/"
     t: "CAD-Coder: Text-to-CAD Generation with Chain-of-Thought and Geometric Reward"
   - u: "geocad_local_geometry_controllable_cad_generation_with_large_language/"
@@ -27,14 +31,20 @@ item_list:
     t: "Direct Preference Optimization: Your Language Model is Secretly a Reward Model"
   - u: "attention_is_all_you_need/"
     t: "Attention Is All You Need"
-item_total: 9
+item_total: 11
 ---
 
 # 🧠 NeurIPS
 
-**3D生成与编辑** · **9** 篇论文解读 · NeurIPS
+**3D生成与编辑** · **11** 篇论文解读 · NeurIPS
 
-📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (11)](../SIGGRAPH/index.md) · [📷 CVPR (21)](../CVPR/index.md) · [🤖 AAAI (3)](../AAAI/index.md) · [🔬 ICLR (5)](../ICLR/index.md) · [🧪 ICML (5)](../ICML/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (1)](../ECCV/index.md) · [📂 others (30)](../others/index.md)
+📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (11)](../SIGGRAPH/index.md) · [📷 CVPR (21)](../CVPR/index.md) · [🤖 AAAI (3)](../AAAI/index.md) · [🔬 ICLR (5)](../ICLR/index.md) · [🧪 ICML (5)](../ICML/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (1)](../ECCV/index.md) · [📂 others (28)](../others/index.md)
+
+## 2026
+
+**[Articraft: An Agentic System for Scalable Articulated 3D Asset Generation](articraft_an_agentic_system_for_scalable_articulated_3d_asset_generation.md)** : 剑桥与牛津提出 Articraft——把铰接 3D 资产生成规约为"写程序构建它"：设计领域专用 SDK（定义部件、组合几何、指定关节、写测试验证）+ agent harness（受限工作区、验证资产、返回结构化反馈），让现成 LLM 无需重训、凭代码能力与日常物体结构先验自动生成高质量铰接资产，超越专用生成器与通用编码 agent，并构建 245 类、1 万+ 资产的 Articraft-10K 数据集。
+
+**[Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control](instruct_particulate_scaling_feed_forward_3d_object_articulation_with.md)** : Instruct-Particulate 把"从 3D mesh 恢复关节结构"这一数据稀缺任务，转化为**以运动学规格说明为条件**的前馈预测问题：输入 mesh + 规格（部件描述、连接关系、关节类型、可选点提示），输出部件分割与关节运动参数；测试时规格可由 VLM 自动生成，从而对任意 mesh 可用。为规模化训练，作者构建了 **15 万+ 异构数据集**（VLM 伪标注 27k 合成物体 + 120k 通用部件分解资产 + agent 生成 10k 关节资产），显著提升了跨类别与对 AI 生成 mesh 的泛化。
 
 ## 2025
 

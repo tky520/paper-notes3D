@@ -101,7 +101,7 @@ Sketch2Arti 是**首个基于草图的 CAD 物体关节化建模系统**：观�
 - 对我的价值: ⭐⭐⭐⭐⭐ 草图意图接口与内部补全，对家具结构交互设计与补全有直接启发
 
 ## 相关论文
-- [\[arXiv 2026\] Instruct-Particulate: Scaling Articulation with Kinematic Control](instruct_particulate_scaling_feed_forward_3d_object_articulation_with.md)
+- [\[NeurIPS 2026\] Instruct-Particulate: Scaling Articulation with Kinematic Control](../NeurIPS/instruct_particulate_scaling_feed_forward_3d_object_articulation_with.md)
 - [\[arXiv 2026\] PhysX-3D: Physical-Grounded 3D Asset Generation](../NeurIPS/physx_3d_physical_grounded_3d_asset_generation.md)
 - [\[arXiv 2026\] PhysForge: Physics-Grounded 3D Assets](physforge_generating_physics_grounded_3d_assets_for_interactive.md)
 - [\[CVPR 2019\] PartNet: A Large-scale Benchmark for Part-level 3D Understanding](../CVPR/partnet_a_large_scale_benchmark_for_fine_grained_and_hierarchical_part.md)

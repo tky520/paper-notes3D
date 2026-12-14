@@ -87,5 +87,5 @@ tags:
 - 对我的价值: ⭐⭐⭐⭐⭐ 装配关系预测对家具装配设计强启发
 
 ## 相关论文
-- [\[arXiv 2026\] Articraft: Agentic System for Articulated 3D Assets](articraft_an_agentic_system_for_scalable_articulated_3d_asset_generation.md)
+- [\[arXiv 2026\] Articraft: Agentic System for Articulated 3D Assets](../NeurIPS/articraft_an_agentic_system_for_scalable_articulated_3d_asset_generation.md)
 - [\[ICLR 2025\] Articulate-Anything: Automatic Modeling of Articulated Objects](../ICLR/articulate_anything_automatic_modeling_of_articulated_objects_via_a.md)

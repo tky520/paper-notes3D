@@ -23,10 +23,10 @@ item_total: 91
 | 🤖 AAAI | AAAI | 3 | [AAAI/index.md](AAAI/index.md) |
 | 🔬 ICLR | ICLR | 5 | [ICLR/index.md](ICLR/index.md) |
 | 🧪 ICML | ICML | 5 | [ICML/index.md](ICML/index.md) |
-| 🧠 NeurIPS | NeurIPS | 9 | [NeurIPS/index.md](NeurIPS/index.md) |
+| 🧠 NeurIPS | NeurIPS | 11 | [NeurIPS/index.md](NeurIPS/index.md) |
 | 📹 ICCV | ICCV | 6 | [ICCV/index.md](ICCV/index.md) |
 | 👁️ ECCV | ECCV | 1 | [ECCV/index.md](ECCV/index.md) |
-| 📂 others | arXiv / TMLR / 期刊 / 专题会议 | 30 | [others/index.md](others/index.md) |
+| 📂 others | arXiv / TMLR / 期刊 / 专题会议 | 28 | [others/index.md](others/index.md) |
 
 ## 📂 全部论文
 
@@ -90,8 +90,10 @@ item_total: 91
 - [Text-to-CAD Generation Through Infusing Visual Feedback in Large Language Models (CADFusion)](ICML/text_to_cad_generation_through_infusing_visual_feedback_in_large.md) · ICML 2025
 - [Learning Transferable Visual Models From Natural Language Supervision (CLIP)](ICML/learning_transferable_visual_models_from_natural_language_supervision.md) · ICML 2021
 
-### 🧠 NeurIPS（9）
+### 🧠 NeurIPS（11）
 
+- [Articraft: An Agentic System for Scalable Articulated 3D Asset Generation](NeurIPS/articraft_an_agentic_system_for_scalable_articulated_3d_asset_generation.md) · NeurIPS 2026
+- [Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control](NeurIPS/instruct_particulate_scaling_feed_forward_3d_object_articulation_with.md) · NeurIPS 2026
 - [CAD-Coder: Text-to-CAD Generation with Chain-of-Thought and Geometric Reward](NeurIPS/cad_coder_text_to_cad_generation_with_chain_of_thought_and_geometric.md) · NeurIPS 2025
 - [GeoCAD: Local Geometry-Controllable CAD Generation with Large Language Models](NeurIPS/geocad_local_geometry_controllable_cad_generation_with_large_language.md) · NeurIPS 2025
 - [PartCAD: Learning CAD Modeling Sequences via Projection and Part Awareness (from Point Clouds)](NeurIPS/partcad_learning_cad_modeling_sequences_via_projection_and_part.md) · NeurIPS 2025
@@ -115,15 +117,13 @@ item_total: 91
 
 - [Pointer-CAD v2: Plan-Then-Construct CAD Generation with Dimension-Aware Parametric Precision](ECCV/pointer_cad_v2_plan_then_construct_cad_generation_with_dimension_aware.md) · ECCV 2026
 
-### 📂 others（30）
+### 📂 others（28）
 
 - [Agentic AI for Conversational Aerodynamic Analysis and Optimization of Airfoils and Wings](others/agentic_ai_for_conversational_aerodynamic_analysis_and_optimization_of.md) · AIAA SciTech 2026
 - [ArtiCAD: Articulated CAD Assembly Design via Multi-Agent Code Generation](others/articad_articulated_cad_assembly_design_via_multi_agent_code_generation.md) · arXiv 2026
-- [Articraft: An Agentic System for Scalable Articulated 3D Asset Generation](others/articraft_an_agentic_system_for_scalable_articulated_3d_asset_generation.md) · arXiv 2026
 - [AutoRegressive Generation with B-rep Holistic Token Sequence Representation (BrepARG)](others/autoregressive_generation_with_b_rep_holistic_token_sequence.md) · arXiv 2026
 - [CAD Designer: Conceptual CAD Model Generation with a General-Purpose Agent](others/cad_designer_conceptual_cad_model_generation_with_a_general_purpose.md) · CAD 2026
 - [CADmium: Fine-Tuning Code Language Models for Text-Driven Sequential CAD Design](others/cadmium_fine_tuning_code_language_models_for_text_driven_sequential.md) · TMLR 2026
-- [Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control](others/instruct_particulate_scaling_feed_forward_3d_object_articulation_with.md) · arXiv 2026
 - [PhyScene3D: Physically Consistent Interactive 3D Tabletop Scene Generation](others/physcene3d_physically_consistent_interactive_3d_tabletop_scene.md) · arXiv 2026
 - [PhysForge: Generating Physics-Grounded 3D Assets for Interactive Virtual World](others/physforge_generating_physics_grounded_3d_assets_for_interactive.md) · arXiv 2026
 - [Point-DeepONet: Predicting Nonlinear Fields on Non-Parametric Geometries under Variable Load Conditions](others/point_deeponet_predicting_nonlinear_fields_on_non_parametric.md) · Neural Networks 2026

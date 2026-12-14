@@ -218,9 +218,16 @@ hide:
 
 ### 🧠 [NeurIPS](3D生成与编辑/NeurIPS/index.md)
 
-<div class="conf-count">9 篇 · NeurIPS</div>
+<div class="conf-count">11 篇 · NeurIPS</div>
 
 <div class="area-groups" markdown>
+<div class="area-group" markdown>
+<div class="area-group-label">2026</div>
+<div class="area-tags" markdown>
+[Articraft](3D生成与编辑/NeurIPS/articraft_an_agentic_system_for_scalable_articulated_3d_asset_generation.md){ .area-tag }
+[Instruct-Particulate](3D生成与编辑/NeurIPS/instruct_particulate_scaling_feed_forward_3d_object_articulation_with.md){ .area-tag }
+</div>
+</div>
 <div class="area-group" markdown>
 <div class="area-group-label">2025</div>
 <div class="area-tags" markdown>
@@ -307,7 +314,7 @@ hide:
 
 ### 📂 [others](3D生成与编辑/others/index.md)
 
-<div class="conf-count">30 篇 · arXiv / TMLR / 期刊等</div>
+<div class="conf-count">28 篇 · arXiv / TMLR / 期刊等</div>
 
 <div class="area-groups" markdown>
 <div class="area-group" markdown>
@@ -315,20 +322,20 @@ hide:
 <div class="area-tags" markdown>
 [Agentic AI for…](3D生成与编辑/others/agentic_ai_for_conversational_aerodynamic_analysis_and_optimization_of.md){ .area-tag }
 [ArtiCAD](3D生成与编辑/others/articad_articulated_cad_assembly_design_via_multi_agent_code_generation.md){ .area-tag }
-[Articraft](3D生成与编辑/others/articraft_an_agentic_system_for_scalable_articulated_3d_asset_generation.md){ .area-tag }
 [AutoRegressive…](3D生成与编辑/others/autoregressive_generation_with_b_rep_holistic_token_sequence.md){ .area-tag }
 [CAD Designer](3D生成与编辑/others/cad_designer_conceptual_cad_model_generation_with_a_general_purpose.md){ .area-tag }
 [CADmium](3D生成与编辑/others/cadmium_fine_tuning_code_language_models_for_text_driven_sequential.md){ .area-tag }
-[Instruct-Particulate](3D生成与编辑/others/instruct_particulate_scaling_feed_forward_3d_object_articulation_with.md){ .area-tag }
 [PhyScene3D](3D生成与编辑/others/physcene3d_physically_consistent_interactive_3d_tabletop_scene.md){ .area-tag }
 [PhysForge](3D生成与编辑/others/physforge_generating_physics_grounded_3d_assets_for_interactive.md){ .area-tag }
 [Point-DeepONet](3D生成与编辑/others/point_deeponet_predicting_nonlinear_fields_on_non_parametric.md){ .area-tag }
 [RLCAD](3D生成与编辑/others/rlcad_reinforcement_learning_training_gym_for_revolution_involved_cad.md){ .area-tag }
 [Sketch2Arti](3D生成与编辑/others/sketch2arti_sketch_based_articulation_modeling_of_cad_objects.md){ .area-tag }
+[TG-Diff](3D生成与编辑/others/tg_diff_coupling_discrete_topology_diffusion_and_topology_conditioned.md){ .area-tag }
+[Text-Image Conditioned…](3D生成与编辑/others/text_image_conditioned_3d_generation_tigon.md){ .area-tag }
 </div>
 </div>
 </div>
-[全部 30 篇 →](3D生成与编辑/others/index.md){ .area-more }
+[全部 28 篇 →](3D生成与编辑/others/index.md){ .area-more }
 
 </div>
 

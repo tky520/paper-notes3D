@@ -1,8 +1,8 @@
 ---
 title: >-
-  3D生成与编辑 · others 论文汇总 · 30 篇论文解读
+  3D生成与编辑 · others 论文汇总 · 28 篇论文解读
 description: >-
-  30 篇 others（arXiv / TMLR / 期刊 / 专题会议）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
+  28 篇 others（arXiv / TMLR / 期刊 / 专题会议）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
 tags:
   - "others"
   - "3D生成与编辑"
@@ -13,16 +13,12 @@ item_list:
     t: "Agentic AI for Conversational Aerodynamic Analysis and Optimization of Airfoils and Wings"
   - u: "articad_articulated_cad_assembly_design_via_multi_agent_code_generation/"
     t: "ArtiCAD: Articulated CAD Assembly Design via Multi-Agent Code Generation"
-  - u: "articraft_an_agentic_system_for_scalable_articulated_3d_asset_generation/"
-    t: "Articraft: An Agentic System for Scalable Articulated 3D Asset Generation"
   - u: "autoregressive_generation_with_b_rep_holistic_token_sequence/"
     t: "AutoRegressive Generation with B-rep Holistic Token Sequence Representation (BrepARG)"
   - u: "cad_designer_conceptual_cad_model_generation_with_a_general_purpose/"
     t: "CAD Designer: Conceptual CAD Model Generation with a General-Purpose Agent"
   - u: "cadmium_fine_tuning_code_language_models_for_text_driven_sequential/"
     t: "CADmium: Fine-Tuning Code Language Models for Text-Driven Sequential CAD Design"
-  - u: "instruct_particulate_scaling_feed_forward_3d_object_articulation_with/"
-    t: "Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control"
   - u: "physcene3d_physically_consistent_interactive_3d_tabletop_scene/"
     t: "PhyScene3D: Physically Consistent Interactive 3D Tabletop Scene Generation"
   - u: "physforge_generating_physics_grounded_3d_assets_for_interactive/"
@@ -69,14 +65,14 @@ item_list:
     t: "SolidGen: An Autoregressive Model for Direct B-rep Synthesis"
   - u: "neural_discrete_representation_learning_vq_vae/"
     t: "Neural Discrete Representation Learning (VQ-VAE)"
-item_total: 30
+item_total: 28
 ---
 
 # 📂 others
 
-**3D生成与编辑** · **30** 篇论文解读 · arXiv / TMLR / 期刊 / 专题会议
+**3D生成与编辑** · **28** 篇论文解读 · arXiv / TMLR / 期刊 / 专题会议
 
-📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (11)](../SIGGRAPH/index.md) · [📷 CVPR (21)](../CVPR/index.md) · [🤖 AAAI (3)](../AAAI/index.md) · [🔬 ICLR (5)](../ICLR/index.md) · [🧪 ICML (5)](../ICML/index.md) · [🧠 NeurIPS (9)](../NeurIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (1)](../ECCV/index.md)
+📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (11)](../SIGGRAPH/index.md) · [📷 CVPR (21)](../CVPR/index.md) · [🤖 AAAI (3)](../AAAI/index.md) · [🔬 ICLR (5)](../ICLR/index.md) · [🧪 ICML (5)](../ICML/index.md) · [🧠 NeurIPS (11)](../NeurIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (1)](../ECCV/index.md)
 
 ## ACM MM
 
@@ -114,11 +110,7 @@ item_total: 30
 
 **[ArtiCAD: Articulated CAD Assembly Design via Multi-Agent Code Generation](articad_articulated_cad_assembly_design_via_multi_agent_code_generation.md)** : 北航提出 ArtiCAD——首个无需训练的多 Agent 系统，从文本/图像直接生成可编辑的铰接 CAD 装配体：把复杂任务分给 Design、Generation、Assembly、Review 四个专门 Agent，关键洞察是在**设计阶段而非装配阶段**预测装配关系（用 Connector 显式定义连接点与关节参数），从而绕开当前 LLM/VLM 有限的空间推理能力；配合生成/装配阶段的验证、跨阶段回滚机制、自进化经验库，在三个数据集上验证有效，并可用于需求驱动概念设计、物理原型、URDF 导出具身 AI 资产。
 
-**[Articraft: An Agentic System for Scalable Articulated 3D Asset Generation](articraft_an_agentic_system_for_scalable_articulated_3d_asset_generation.md)** : 剑桥与牛津提出 Articraft——把铰接 3D 资产生成规约为"写程序构建它"：设计领域专用 SDK（定义部件、组合几何、指定关节、写测试验证）+ agent harness（受限工作区、验证资产、返回结构化反馈），让现成 LLM 无需重训、凭代码能力与日常物体结构先验自动生成高质量铰接资产，超越专用生成器与通用编码 agent，并构建 245 类、1 万+ 资产的 Articraft-10K 数据集。
-
 **[AutoRegressive Generation with B-rep Holistic Token Sequence Representation (BrepARG)](autoregressive_generation_with_b_rep_holistic_token_sequence.md)** : 西北工业大学与 NUS 提出 BrepARG——**首个**把 B-rep 几何与拓扑编码为**整体 token 序列**、用自回归架构生成的方法：3 类 token（几何 token 由 VQ-VAE 编码 UV 采样、位置 token 由均匀标量量化编码包围盒、面索引 token 显式表拓扑），层级化构建序列（几何块→块排序→整体序列）后用 decoder-only Transformer + causal masking 做 next-token prediction；DeepCAD 上 COV 75.45%、MMD 0.89、Valid 87.60% 全面 SOTA，推理仅 1.5s（BRepGen 8.4s），验证了整体 token 序列表示 B-rep 的可行性。
-
-**[Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control](instruct_particulate_scaling_feed_forward_3d_object_articulation_with.md)** : Instruct-Particulate 把"从 3D mesh 恢复关节结构"这一数据稀缺任务，转化为**以运动学规格说明为条件**的前馈预测问题：输入 mesh + 规格（部件描述、连接关系、关节类型、可选点提示），输出部件分割与关节运动参数；测试时规格可由 VLM 自动生成，从而对任意 mesh 可用。为规模化训练，作者构建了 **15 万+ 异构数据集**（VLM 伪标注 27k 合成物体 + 120k 通用部件分解资产 + agent 生成 10k 关节资产），显著提升了跨类别与对 AI 生成 mesh 的泛化。
 
 **[PhyScene3D: Physically Consistent Interactive 3D Tabletop Scene Generation](physcene3d_physically_consistent_interactive_3d_tabletop_scene.md)** : PhyScene3D 把物理一致的桌面场景生成重构为**"人类式构建过程"（Human-Mimetic Constructive Process）**：用**认知拓扑推理链（CTRC）**做锚点条件的顺序放置（3D AABB 强结构归纳偏置），用**物理感知去噪对齐（PADA）**结合可微分 SDF 与测试时优化把生成场景投影到物理可行流形。质量通过率（τ=7）46.5%（GPT-4o 27.6%），场景级碰撞率 41.6%（参考数据 81.5%，**降 40%**），机器人任务成功率 IID 场景 50.4%（MesaTask 4.6%）。
 

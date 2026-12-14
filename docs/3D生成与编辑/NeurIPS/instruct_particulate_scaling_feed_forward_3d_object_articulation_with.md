@@ -2,9 +2,9 @@
 title: >-
   [论文解读] Instruct-Particulate: 用运动学控制扩展前馈 3D 物体关节化
 description: >-
-  [arXiv 2026][Oxford/Cambridge/NTU][DSO 同组] 针对关节化 3D 重建受限于标注数据稀缺的问题，提出以"运动学规格说明"(部件描述+连接关系+关节类型+可选点提示)为条件的模型：从静态 mesh 预测部件分割与关节参数，测试时规格由 VLM 自动生成，可应用于任意 mesh；构建 15 万+ 异构关节化数据集（VLM 伪标注 27k + 通用部件 120k + agent 生成 10k）。在完整设定下 Part Match 97.3%、Rest-Pose mIoU 0.799、Joint Axis Error 9.5°（Particulate 89.9%/0.576/20.9°），且泛化到 AI 生成 mesh 与真实图像。
+  [NeurIPS 2026][Oxford/Cambridge/NTU][DSO 同组] 针对关节化 3D 重建受限于标注数据稀缺的问题，提出以"运动学规格说明"(部件描述+连接关系+关节类型+可选点提示)为条件的模型：从静态 mesh 预测部件分割与关节参数，测试时规格由 VLM 自动生成，可应用于任意 mesh；构建 15 万+ 异构关节化数据集（VLM 伪标注 27k + 通用部件 120k + agent 生成 10k）。在完整设定下 Part Match 97.3%、Rest-Pose mIoU 0.799、Joint Axis Error 9.5°（Particulate 89.9%/0.576/20.9°），且泛化到 AI 生成 mesh 与真实图像。
 tags:
-  - "arXiv 2026"
+  - "NeurIPS 2026"
   - "3D生成与编辑"
   - "关节化3D"
   - "articulation"
@@ -16,6 +16,7 @@ tags:
 ---
 # Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control
 
+**会议**: NeurIPS 2026
 **arXiv**: [2606.14699](https://arxiv.org/abs/2606.14699) · 项目页: instruct-particulate.github.io
 **作者**: Ruining Li, Yuxin Yao, Matt Zhou, Chuanxia Zheng, Christian Rupprecht, Joan Lasenby, Shangzhe Wu, Andrea Vedaldi（Oxford / Cambridge / NTU）
 **领域**: 3D 关节化 / 运动学理解 / 数据引擎 / VLM 伪标注
@@ -134,11 +135,11 @@ Instruct-Particulate 把"从 3D mesh 恢复关节结构"这一数据稀缺任务
 ## 评分
 - 新颖性: ⭐⭐⭐⭐⭐ 运动学规格条件化 + VLM 数据引擎，解决关节化数据瓶颈
 - 实验充分度: ⭐⭐⭐⭐⭐ 多基线 + 数据消融 + 推理条件消融 + 真实图像演示
-- 写作质量: ⭐⭐⭐⭐ arXiv 2026，同 DSO 团队的清晰风格
+- 写作质量: ⭐⭐⭐⭐ NeurIPS 2026，同 DSO 团队的清晰风格
 - 对我的价值: ⭐⭐⭐⭐⭐ 规格化控制 + VLM 伪标注，对家具结构生成与数据 pipeline 有直接借鉴
 
 ## 相关论文
 - [\[ICCV 2025\] DSO: Aligning 3D Generators with Simulation Feedback（同团队）](../ICCV/dso_aligning_3d_generators_with_simulation_feedback_for_physical.md)
-- [\[NeurIPS 2025\] PhysX-3D: Physical-Grounded 3D Asset Generation](../NeurIPS/physx_3d_physical_grounded_3d_asset_generation.md)
+- [\[NeurIPS 2025\] PhysX-3D: Physical-Grounded 3D Asset Generation](physx_3d_physical_grounded_3d_asset_generation.md)
 - [\[CVPR 2019\] PartNet: A Large-scale Benchmark for Part-level 3D Understanding](../CVPR/partnet_a_large_scale_benchmark_for_fine_grained_and_hierarchical_part.md)
 - [\[CVPR 2025\] TRELLIS: Structured 3D Latents](../CVPR/structured_3d_latents_for_scalable_and_versatile_3d_generation_trellis.md)
