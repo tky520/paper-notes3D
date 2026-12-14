@@ -1,18 +1,28 @@
 ---
 title: >-
-  3D生成与编辑 · SIGGRAPH 论文汇总 · 11 篇论文解读
+  3D生成与编辑 · SIGGRAPH 论文汇总 · 16 篇论文解读
 description: >-
-  11 篇 SIGGRAPH（SIGGRAPH / SIGGRAPH Asia / ACM TOG）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
+  16 篇 SIGGRAPH（SIGGRAPH / SIGGRAPH Asia / ACM TOG）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
 tags:
   - "SIGGRAPH"
   - "3D生成与编辑"
   - "论文解读"
   - "论文笔记"
 item_list:
+  - u: "autoregressive_b_rep_shape_generation_with_parametric_surfaces_paracad/"
+    t: "Autoregressive B-Rep Shape Generation with Parametric Surfaces (ParaCAD)"
   - u: "b_repler_language_guided_editing_of_cad_models/"
     t: "B-repLer: Language-guided Editing of CAD Models"
+  - u: "brepforge_factorized_b_rep_synthesis_via_wireframe_composition_and/"
+    t: "BrepForge: Factorized B-rep Synthesis via Wireframe Composition and Boundary-Conditioned Surface Instantiation"
+  - u: "dualbrep_a_dual_field_continuous_representation_for_b_rep_modelling/"
+    t: "DualBrep: A Dual-Field Continuous Representation for B-rep Modelling"
   - u: "field_optimization_for_scalable_and_distortion_aware_process_planning/"
     t: "Field Optimization for Scalable and Distortion-Aware Process Planning in Hybrid Additive-Subtractive Manufacturing"
+  - u: "flatten_the_complex_joint_b_rep_generation_via_compositional_k_cell/"
+    t: "Flatten The Complex: Joint B-Rep Generation via Compositional k-Cell Particles"
+  - u: "img2cadseq_image_to_cad_generation_via_sequence_based_diffusion/"
+    t: "Img2CADSeq: Image-to-CAD Generation via Sequence-Based Diffusion"
   - u: "multi_agent_cad_code_generation_cad_factory/"
     t: "Multi-Agent CAD Code Generation (CAD-Factory)"
   - u: "autobrep_autoregressive_b_rep_generation_with_unified_topology_and/"
@@ -31,20 +41,30 @@ item_list:
     t: "Worst-case Structural Analysis"
   - u: "stress_relief_improving_structural_strength_of_3d_printable_objects/"
     t: "Stress Relief: Improving Structural Strength of 3D Printable Objects"
-item_total: 11
+item_total: 16
 ---
 
 # 🎨 SIGGRAPH
 
-**3D生成与编辑** · **11** 篇论文解读 · SIGGRAPH / SIGGRAPH Asia / ACM TOG
+**3D生成与编辑** · **16** 篇论文解读 · SIGGRAPH / SIGGRAPH Asia / ACM TOG
 
 📌 **同领域跨会议浏览：** [📷 CVPR (21)](../CVPR/index.md) · [🤖 AAAI (3)](../AAAI/index.md) · [🔬 ICLR (5)](../ICLR/index.md) · [🧪 ICML (5)](../ICML/index.md) · [🧠 NeurIPS (11)](../NeurIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (1)](../ECCV/index.md) · [📂 others (28)](../others/index.md)
 
 ## 2026
 
+**[Autoregressive B-Rep Shape Generation with Parametric Surfaces (ParaCAD)](autoregressive_b_rep_shape_generation_with_parametric_surfaces_paracad.md)** : 针对既有 B-rep 生成方法依赖均匀采样点/网格表示、牺牲原生曲面类型与参数的问题，ParaCAD 提出**以曲面为中心（surface-centric）的自回归框架**直接操作原生参数曲面：每个面用固定 13-token 块显式编码其**精确曲面类型（平面/圆柱/圆锥/球/环/自由曲面）+ 连续参数 + 约束 UV 域**，先自回归生成这些参数曲面，再通过**全局曲面求交**恢复边与顶点、拼成有效 B-rep。点云条件下语义保真 F1 达 **0.784**（NVDNet 0.502、Point2CAD 0.125），六类曲面 F1 全面领先，保留 CAD 语义与下游可编辑性。
+
 **[B-repLer: Language-guided Editing of CAD Models](b_repler_language_guided_editing_of_cad_models.md)** : UCL 与 Adobe Research 等提出 B-repLer——首个**无需构造历史、直接在 B-Rep（边界表示）潜在空间**做生成式 CAD 编辑的框架：把高级自然语言指令（如"加个轴承座""修改顶面用于安装"）映射到 B-Rep 几何的细粒度修改，能处理从简单棱柱到 B-Spline 自由曲面的广泛几何，支持多重编辑且保持未改动区域的身份；为支撑研究，提出首个大规模配对数据集 **BrepEDIT-240K**，用现有 CAD 工具 + mLLM 自动生成/校验/规模化，完全不依赖外部标注。人类偏好 61.6%（CAD-Editor 仅 38.4%），可编辑性 D-CLIP 0.34 领先。
 
+**[BrepForge: Factorized B-rep Synthesis via Wireframe Composition and Boundary-Conditioned Surface Instantiation](brepforge_factorized_b_rep_synthesis_via_wireframe_composition_and.md)** : 中科大 GCL 提出 BrepForge，基于 B-rep 的一个根本不对称——**线框组合涉及高熵结构决策、内部曲面几何主要受其边界环约束**——把 B-rep 合成分解为两阶段：① **面感知自回归模型**把线框序列化为显式编码 V-E-F 层级连通的结构化序列，产出拓扑完整骨架；② **边界条件曲面实例化**用从边界导出的**免学习几何先验**填充精确曲面几何，把复杂合成转为结构化精修。B-rep 生成 COV 72.65%、MMD 1.24、JSD 0.92、Valid 70.9%、CC 47.2，全面超 BrepGen/DTGBrepGen/BrepDiff；线框生成 COV 76.27% 也领先。
+
+**[DualBrep: A Dual-Field Continuous Representation for B-rep Modelling](dualbrep_a_dual_field_continuous_representation_for_b_rep_modelling.md)** : Autodesk AI Lab 提出 DualBrep——把 B-rep 这个「连续参数曲面 + 离散拓扑图」的异构结构，重写成两个空间对齐的**连续标量场**：**SDF** 编码整体形状几何、**UDF**（通过曲面元素的广义 Voronoi 划分 GVD）隐式编码拓扑分割；两场压进**同一个潜在空间**后，用 Flow Matching 从单个 code 联合采样几何与拓扑，避开自回归 B-rep 预测器的误差累积；最后用**可学习 rebuilder** 从连续场直接抽出含棱柱与自由曲面的解析 B-rep（含面-边邻接、裁剪曲线）。点云→B-rep 逆向工程 validity **76.34%**（HoLa 73.98%、NVDNet 12%），还支持单图/点云条件直接生成水密 B-rep。
+
 **[Field Optimization for Scalable and Distortion-Aware Process Planning in Hybrid Additive-Subtractive Manufacturing](field_optimization_for_scalable_and_distortion_aware_process_planning.md)** : 曼彻斯特大学 Charlie Wang 组把**增材—减材混合制造（HM）工艺规划**从离散体素表述改为**连续场优化**：制造状态用连续场表示，规划问题变成数值优化，从而自然扩展到大模型与精细特征、生成更平滑的刀具运动，并在优化目标中显式加入中间结构变形（distortion）约束。GE-Bracket 上**制造时间估计降低 68.3%**，支撑率、跳跃次数（#Jumps）全面优于体素法（如 GE-Bracket #Jumps 4,934 vs 53,959），几何近似误差更小且保留小特征，计算时间与低分辨率体素法相当。
+
+**[Flatten The Complex: Joint B-Rep Generation via Compositional k-Cell Particles](flatten_the_complex_joint_b_rep_generation_via_compositional_k_cell.md)** : 针对 B-rep 作为几何胞腔复形「拓扑与几何在不同阶 k-cell（顶点/边/面）间纠缠」的难题，提出把层级复形**拍平为无序粒子集**的新范式：每个拓扑实体编码为粒子组合，**相邻单元在界面共享相同潜在**以促进沿共享边界的几何耦合，从而解耦刚性层级、统一点/边/面，具备全局上下文地**联合生成拓扑与几何**；用组合式单元 VAE（CC-VAE）+ Rectified Flow 生成，支持无条件、单图/点云条件重建、局部修补，还能直接合成线框等非流形结构。ABC 上 validity **66.50%**（BrepGen 40.32%、DTGBrepGen 62.14%），且推理时增加粒子数可免重训提升有效性（scaling law）。
+
+**[Img2CADSeq: Image-to-CAD Generation via Sequence-Based Diffusion](img2cadseq_image_to_cad_generation_via_sequence_based_diffusion.md)** : 针对单视图图像重建高质量 B-rep 的三大难题（拓扑约束复杂、操作序列冗长、2D 图像与 3D CAD 的模态鸿沟），清华提出 Img2CADSeq 多阶段流水线：把 CAD 操作序列编码进**三级层次码本**（Extrude-Block 全局语义 / Sketch-Patch 拓扑布局 / Curve-Cluster 局部曲线，遵循「轮廓优于细节」并用局部坐标保平移不变性），用**由粗到细点云作中间表示**（Dens3R + PEFT + 不确定性感知 DGCNN），以 InfoNCE 对比学习对齐点云与 CAD 序列嵌入，再让 VQ-Diffusion 生成结构化序列、解码为可直接用于商业软件的**标准 STEP 文件**。图像条件 CD 1.21×10⁻²、HF 2.2%、Seg Acc 97.2%（CADDreamer 1.36/2.4/96.1%）；无条件 MMD 0.958、COV 80.17% 全面领先；配套 CAD-220K 与 PrintCAD 数据集。
 
 **[Multi-Agent CAD Code Generation (CAD-Factory)](multi_agent_cad_code_generation_cad_factory.md)** : 北京理工大学与南洋理工大学提出 CAD-Factory——把现有 LLM-based CAD 方法"把建模当扁平文本生成"的做法，重构为**结构化程序合成**：核心贡献是一个新的问题建模 + 可学习的层次化 CAD 程序表示（把结构拓扑与参数实例化解耦），并采用 manager-programmer-reviewer 多智能体架构（规划 agent 推断程序层次、编码 agent 初始化符号与数值参数、评估模块强制结构有效性与几何可行性）；支持直接程序合成、语言引导编辑、无条件/多样设计探索。ACC_ast 82.81、F1 76.06、MCD 2.90、JSD 1.18，全面超越通用 LLM（GPT-4/Claude-4）与任务专用方法（Text2CAD/CADFusion）。
 

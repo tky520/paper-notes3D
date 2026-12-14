@@ -16,11 +16,16 @@ CLUSTERS = [
                    "2026 年卷有效率与速度（BrepARG 整体 token 序列 Valid 87.6%、TG-Diff 拓扑有效率 99.8%、"
                    "HiFi-BRep 把有效性约束做成可微目标、BrepVGAE 统一图自编码、BR-DF 用距离函数做到 100% 成功率、"
                    "BrepGiff 用 GAT 扩散生成 >100 面的复杂件）。共识是表示从「分层多结构」收敛到「单一 token / 单一潜在」，"
+                   "SIGGRAPH 2026 这批进一步分化表示路线：DualBrep 双场连续表示（SDF+UDF 共享潜在 + Flow Matching）、"
+                   "ParaCAD 原生参数曲面 token + 全局求交、Flatten the Complex 把层级拍平为无序 k-cell 粒子 + "
+                   "Rectified Flow（支持推理时扩展）、BrepForge 分解「高熵线框自回归 + 边界条件几何精修」。"
                    "拓扑有效性从后处理搬进训练目标；遗留问题是几乎都在 DeepCAD/ABC 上比，"
                    "自由曲面、真实工业件与跨数据集泛化仍是空白。",
         "papers": ["solidgen_", "brepgen_", "hola_", "brepgpt_", "brepdiff_", "dtgbrepgen_",
                    "b_rep_distance_functions", "brepgiff_", "autobrep_", "brepvgae_", "hifi_brep_",
-                   "autoregressive_generation_with_b_rep", "tg_diff_"],
+                   "autoregressive_generation_with_b_rep", "tg_diff_",
+                   "dualbrep_", "autoregressive_b_rep_shape_generation_with_parametric_surfaces_paracad",
+                   "flatten_the_complex_", "brepforge_"],
     },
     {
         "title": "文本 / 多模态 → 参数化 CAD 序列：如何让模型听懂设计意图",
@@ -32,7 +37,7 @@ CLUSTERS = [
                    "数据规模化（CADFS 45 万 FeatureScript）。遗留问题是语义对齐仍依赖合成标注，"
                    "「为什么这么设计」的设计意图几乎没人建模。",
         "papers": ["deepcad_", "text2cad_", "cad_llama_", "text_to_cad_generation_through",
-                   "cad_gpt_", "gencad_", "cad_tokenize", "cadmium_", "freecad_", "cadfs_"],
+                   "cad_gpt_", "gencad_", "cad_tokenize", "cadmium_", "freecad_", "cadfs_", "img2cadseq_"],
     },
     {
         "title": "让 LLM 写出能跑、几何正确的 CAD 代码",

@@ -1,8 +1,8 @@
 ---
 title: >-
-  91 篇 3D 生成与编辑顶会论文解读 · 每篇 5 分钟读懂核心思想
+  96 篇 3D 生成与编辑顶会论文解读 · 每篇 5 分钟读懂核心思想
 description: >-
-  91 篇 3D 生成与编辑方向论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，每篇含一句话总结、背景动机、方法详解、实验数据、亮点洞察与局限性分析。
+  96 篇 3D 生成与编辑方向论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，每篇含一句话总结、背景动机、方法详解、实验数据、亮点洞察与局限性分析。
 tags:
   - "3D 生成"
   - "3D 编辑"
@@ -24,7 +24,7 @@ hide:
 <p class="hero-subtitle">B-rep / CAD 生成 · 仿真反馈对齐 · 结构强度优化 · 关节化建模<br>覆盖 SIGGRAPH · CVPR · AAAI · ICLR · ICML · NeurIPS · ICCV · ECCV 等会议<br>持续更新中</p>
 
 <div class="hero-stats">
-<div class="stat"><span class="stat-number">91</span><span class="stat-label">篇笔记</span></div>
+<div class="stat"><span class="stat-number">96</span><span class="stat-label">篇笔记</span></div>
 <div class="stat"><span class="stat-number">8</span><span class="stat-label">个会议</span></div>
 <div class="stat"><span class="stat-number">2012–2026</span><span class="stat-label">年跨度</span></div>
 </div>
@@ -41,14 +41,19 @@ hide:
 
 ### 🎨 [SIGGRAPH](3D生成与编辑/SIGGRAPH/index.md)
 
-<div class="conf-count">11 篇 · SIGGRAPH / Asia / ACM TOG</div>
+<div class="conf-count">16 篇 · SIGGRAPH / Asia / ACM TOG</div>
 
 <div class="area-groups" markdown>
 <div class="area-group" markdown>
 <div class="area-group-label">2026</div>
 <div class="area-tags" markdown>
+[Autoregressive B-Rep…](3D生成与编辑/SIGGRAPH/autoregressive_b_rep_shape_generation_with_parametric_surfaces_paracad.md){ .area-tag }
 [B-repLer](3D生成与编辑/SIGGRAPH/b_repler_language_guided_editing_of_cad_models.md){ .area-tag }
+[BrepForge](3D生成与编辑/SIGGRAPH/brepforge_factorized_b_rep_synthesis_via_wireframe_composition_and.md){ .area-tag }
+[DualBrep](3D生成与编辑/SIGGRAPH/dualbrep_a_dual_field_continuous_representation_for_b_rep_modelling.md){ .area-tag }
 [Field Optimization for…](3D生成与编辑/SIGGRAPH/field_optimization_for_scalable_and_distortion_aware_process_planning.md){ .area-tag }
+[Flatten The Complex](3D生成与编辑/SIGGRAPH/flatten_the_complex_joint_b_rep_generation_via_compositional_k_cell.md){ .area-tag }
+[Img2CADSeq](3D生成与编辑/SIGGRAPH/img2cadseq_image_to_cad_generation_via_sequence_based_diffusion.md){ .area-tag }
 [Multi-Agent CAD Code…](3D生成与编辑/SIGGRAPH/multi_agent_cad_code_generation_cad_factory.md){ .area-tag }
 </div>
 </div>
@@ -66,31 +71,8 @@ hide:
 [BrepGen](3D生成与编辑/SIGGRAPH/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md){ .area-tag }
 </div>
 </div>
-<div class="area-group" markdown>
-<div class="area-group-label">2021</div>
-<div class="area-tags" markdown>
-[Fusion 360 Gallery](3D生成与编辑/SIGGRAPH/fusion_360_gallery_a_dataset_and_environment_for_programmatic_cad.md){ .area-tag }
 </div>
-</div>
-<div class="area-group" markdown>
-<div class="area-group-label">2016</div>
-<div class="area-tags" markdown>
-[Stochastic Structural…](3D生成与编辑/SIGGRAPH/stochastic_structural_analysis_for_context_aware_design_and_fabrication.md){ .area-tag }
-</div>
-</div>
-<div class="area-group" markdown>
-<div class="area-group-label">2013</div>
-<div class="area-tags" markdown>
-[Worst-case Structural…](3D生成与编辑/SIGGRAPH/worst_case_structural_analysis.md){ .area-tag }
-</div>
-</div>
-<div class="area-group" markdown>
-<div class="area-group-label">2012</div>
-<div class="area-tags" markdown>
-[Stress Relief](3D生成与编辑/SIGGRAPH/stress_relief_improving_structural_strength_of_3d_printable_objects.md){ .area-tag }
-</div>
-</div>
-</div>
+[全部 16 篇 →](3D生成与编辑/SIGGRAPH/index.md){ .area-more }
 
 </div>
 

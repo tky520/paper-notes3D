@@ -1,24 +1,24 @@
 ---
 title: >-
-  3D生成与编辑 · 91 篇论文解读
+  3D生成与编辑 · 96 篇论文解读
 description: >-
-  91 篇论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，聚焦 3D 生成与编辑。
+  96 篇论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，聚焦 3D 生成与编辑。
 tags:
   - "3D生成与编辑"
   - "论文解读"
   - "论文笔记"
-item_total: 91
+item_total: 96
 ---
 
 # 🧊 3D生成与编辑
 
-**91** 篇论文解读 · 按会议分类
+**96** 篇论文解读 · 按会议分类
 
 ## 📊 会议分布
 
 | 会议 | 来源 | 篇数 | 索引 |
 |---|---|---|---|
-| 🎨 SIGGRAPH | SIGGRAPH / SIGGRAPH Asia / ACM TOG | 11 | [SIGGRAPH/index.md](SIGGRAPH/index.md) |
+| 🎨 SIGGRAPH | SIGGRAPH / SIGGRAPH Asia / ACM TOG | 16 | [SIGGRAPH/index.md](SIGGRAPH/index.md) |
 | 📷 CVPR | CVPR | 21 | [CVPR/index.md](CVPR/index.md) |
 | 🤖 AAAI | AAAI | 3 | [AAAI/index.md](AAAI/index.md) |
 | 🔬 ICLR | ICLR | 5 | [ICLR/index.md](ICLR/index.md) |
@@ -30,10 +30,15 @@ item_total: 91
 
 ## 📂 全部论文
 
-### 🎨 SIGGRAPH（11）
+### 🎨 SIGGRAPH（16）
 
+- [Autoregressive B-Rep Shape Generation with Parametric Surfaces (ParaCAD)](SIGGRAPH/autoregressive_b_rep_shape_generation_with_parametric_surfaces_paracad.md) · SIGGRAPH 2026
 - [B-repLer: Language-guided Editing of CAD Models](SIGGRAPH/b_repler_language_guided_editing_of_cad_models.md) · SIGGRAPH 2026
+- [BrepForge: Factorized B-rep Synthesis via Wireframe Composition and Boundary-Conditioned Surface Instantiation](SIGGRAPH/brepforge_factorized_b_rep_synthesis_via_wireframe_composition_and.md) · SIGGRAPH 2026
+- [DualBrep: A Dual-Field Continuous Representation for B-rep Modelling](SIGGRAPH/dualbrep_a_dual_field_continuous_representation_for_b_rep_modelling.md) · SIGGRAPH 2026
 - [Field Optimization for Scalable and Distortion-Aware Process Planning in Hybrid Additive-Subtractive Manufacturing](SIGGRAPH/field_optimization_for_scalable_and_distortion_aware_process_planning.md) · ACM TOG 2026
+- [Flatten The Complex: Joint B-Rep Generation via Compositional k-Cell Particles](SIGGRAPH/flatten_the_complex_joint_b_rep_generation_via_compositional_k_cell.md) · SIGGRAPH 2026
+- [Img2CADSeq: Image-to-CAD Generation via Sequence-Based Diffusion](SIGGRAPH/img2cadseq_image_to_cad_generation_via_sequence_based_diffusion.md) · SIGGRAPH 2026
 - [Multi-Agent CAD Code Generation (CAD-Factory)](SIGGRAPH/multi_agent_cad_code_generation_cad_factory.md) · SIGGRAPH 2026
 - [AutoBrep: Autoregressive B-Rep Generation with Unified Topology and Geometry](SIGGRAPH/autobrep_autoregressive_b_rep_generation_with_unified_topology_and.md) · SIGGRAPH Asia 2025
 - [BrepDiff: Single-Stage B-rep Diffusion Model](SIGGRAPH/brepdiff_single_stage_b_rep_diffusion_model.md) · SIGGRAPH 2025
