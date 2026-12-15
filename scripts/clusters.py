@@ -46,7 +46,15 @@ CLUSTERS = [
     },
     {
         "title": "让 LLM 写出能跑、几何正确的 CAD 代码",
-        "problem": "【共同前提】用 LLM 写 CadQuery/FeatureScript，图的是它的**预训练先验**——在海量代码上见过 Python 语法、CAD 库 API 与几何常识，这是从零训练的专用模型拿不到的。【确切缺口】先验强在语法、弱在几何：CAD-Coder 已能做到 **100% 语法合法率**（写对 Python 不是问题），但 FutureCAD 的 SFT 基线 **IR 仍有 42.67%**、同类 CADFusion/CAD-LLaMA 高达 46–50%——近一半程序能跑通语法却生成不出有效实体，卡点是**几何语义而非代码语法**：模型不会选对几何实体（FutureCAD 靠 BReGround 把「主体法兰与点之间的过渡区边」这类自然语言 grounding 到 B-rep 图元，IR 才降到 1.01%），也算不准精确参数。所以这条线真正在解的是：**如何在不重训大模型的前提下，用执行/几何反馈把「会写 Python」变成「写出的程序几何正确」**。",
+                "problem": "【共同前提】用 LLM 写 CadQuery/FeatureScript，图的是它的**预训练先验**——在海量代码上见过 Python 语法、CAD 库 API 与几何常识，这是从零训练的专用模型拿不到的。"
+                   "【确切缺口一：先验强在语法、弱在几何】CAD-Coder 已能做到 **100% 语法合法率**（写对 Python 不是问题），但 FutureCAD 的 SFT 基线 **IR 仍有 42.67%**、"
+                   "同类 CADFusion/CAD-LLaMA 高达 46–50%——近一半程序能跑通语法却生成不出有效实体，卡点是**几何语义而非代码语法**：模型不会选对几何实体（FutureCAD 靠 BReGround 把「主体法兰与点之间的过渡区边」这类自然语言 grounding 到 B-rep 图元，"
+                   "IR 才降到 1.01%），也算不准精确参数。【确切缺口二：系统性忽略 CAD 的细腻度特征】即便程序能跑、实体有效，产出也常是「形状对但细节丢」——模型退守到 sketch+extrude 这类基本操作，"
+                   "倒角、圆角、放样、扫掠、抽壳、自由曲面这些体现工程细腻度的特征被整体略过。三层成因：① **数据层**——带序列的数据集操作范围本就有限（DeepCAD 178K、Fusion 360 Gallery 8.6K、"
+                   "CAD-Recode ~1M 都主要 sketch+extrude，缺倒角/圆角/布尔等真实设计词汇，Zero-to-CAD 正是为补这个缺口）；② **载体层**——参数化序列**在表示上就表达不了**依赖 B-rep 图元的高级操作（图元不在设计历史里，"
+                   "FutureCAD 指出真实 CAD 系统里这类操作要从瞬时 B-rep 中显式选图元）；③ **度量层**——IoU/CD 对细节不敏感（Pointer-CAD v2 指出 IoU 是钝感指标，"
+                   "TraceCAD 也发现图像输入 IoU 更高而 CD/HD 更差，说明轮廓与局部细节未必同时改善），于是丢细节的产出照样拿高分，问题长期被掩盖。所以这条线真正在解的是：**如何用执行/几何反馈把「会写 Python」变成「写出的程序几何正确」，"
+                   "并让产出保有真实工程设计的细腻度而非退化为基本操作拼装**。",
         "summary": "共同解法是「执行—验证—反馈」闭环：CAD-Assistant（工具增强 VLM + FreeCAD 解释器迭代）、"
                    "Seek-CAD（DeepSeek-R1 的 CoT + 渲染图视觉反馈自精化）、CAD-Coder（SFT + GRPO 几何奖励）、"
                    "ReCAD（RL 让模型涌现阵列/镜像等复杂操作）、FutureCAD（用自然语言 grounding 到 B-Rep 图元，"
