@@ -27,7 +27,8 @@ CLUSTERS = [
                    "b_rep_distance_functions", "brepgiff_", "autobrep_", "brepvgae_", "hifi_brep_",
                    "autoregressive_generation_with_b_rep", "tg_diff_",
                    "dualbrep_", "autoregressive_b_rep_shape_generation_with_parametric_surfaces_paracad",
-                   "flatten_the_complex_", "brepforge_", "stitch_a_shape_"],
+                   "flatten_the_complex_", "brepforge_", "stitch_a_shape_",
+                   "pp_brep_", "brepllm_"],
     },
     {
         "title": "文本 / 多模态 → 参数化 CAD 序列：如何让模型听懂设计意图",
@@ -41,7 +42,8 @@ CLUSTERS = [
                    "直接输出工业标准 STEP，并放出 CAD-220K 与真实打印件数据集 PrintCAD。"
                    "遗留问题是语义对齐仍依赖合成标注，「为什么这么设计」的设计意图几乎没人建模。",
         "papers": ["deepcad_", "text2cad_", "cad_llama_", "text_to_cad_generation_through",
-                   "cad_gpt_", "gencad_", "cad_tokenize", "cadmium_", "freecad_", "cadfs_", "img2cadseq_"],
+                   "cad_gpt_", "gencad_", "cad_tokenize", "cadmium_", "freecad_", "cadfs_", "img2cadseq_",
+                   "learning_hierarchical_and_geometry_aware", "plan_then_act_"],
     },
     {
         "title": "让 LLM 写出能跑、几何正确的 CAD 代码",
@@ -56,7 +58,7 @@ CLUSTERS = [
                    "共识是奖励从「像不像 GT」转向「可执行 + 几何有效」，训练数据从人工标注转向 agent 自合成。",
         "papers": ["cad_coder_text_to_cad", "cad_assistant_", "seek_cad_", "recad_", "nurbgen_",
                    "towards_high_fidelity_cad_generation", "cad_designer_", "multi_agent_cad_code",
-                   "rlcad_", "gift_", "zero_to_cad_"],
+                   "rlcad_", "gift_", "zero_to_cad_", "tracecad_", "multimat_"],
     },
     {
         "title": "CAD 编辑：如何只改该改的地方",
@@ -78,7 +80,7 @@ CLUSTERS = [
                    "PartCAD（点云 → 部件感知潜表示 + 非自回归解码）、"
                    "CAD-Recode（点云 → 可执行 CadQuery 代码）、CAD-Coder（ASME 版，图像 → CadQuery，100% 语法合法）。"
                    "两个共同难点：合成数据与真实图像的域差距、参数解码成实体的不可微性。",
-        "papers": ["cadcrafter_", "caddreamer_", "partcad_", "cad_recode_",
+        "papers": ["cadcrafter_", "caddreamer_", "partcad_", "cad_recode_", "brepgaussian_",
                    "cad_coder_an_open_source"],
     },
     {
@@ -91,7 +93,7 @@ CLUSTERS = [
                    "共识是「2D 扩散先验 → 原生 3D 结构化潜在」，生成已进入基础模型阶段；"
                    "瓶颈从「质量」转到「可用性」——这正是物理那条线的起点。",
         "papers": ["richdreamer_", "instantmesh_", "unique3d_", "structured_3d_latents",
-                   "hunyuan3d_", "kiss3dgen_", "native_and_compact_structured_latents",
+                   "hunyuan3d_", "kiss3dgen_", "native_and_compact_structured_latents", "sketchfacegs_",
                    "text_image_conditioned"],
     },
     {

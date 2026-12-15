@@ -1,8 +1,8 @@
 ---
 title: >-
-  97 篇 3D 生成与编辑顶会论文解读 · 每篇 5 分钟读懂核心思想
+  105 篇 3D 生成与编辑顶会论文解读 · 每篇 5 分钟读懂核心思想
 description: >-
-  97 篇 3D 生成与编辑方向论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，每篇含一句话总结、背景动机、方法详解、实验数据、亮点洞察与局限性分析。
+  105 篇 3D 生成与编辑方向论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，每篇含一句话总结、背景动机、方法详解、实验数据、亮点洞察与局限性分析。
 tags:
   - "3D 生成"
   - "3D 编辑"
@@ -24,9 +24,9 @@ hide:
 <p class="hero-subtitle">B-rep / CAD 生成 · 仿真反馈对齐 · 结构强度优化 · 关节化建模<br>覆盖 SIGGRAPH · CVPR · AAAI · ICLR · ICML · NeurIPS · ICCV · ECCV 等会议<br>持续更新中</p>
 
 <div class="hero-stats">
-<div class="stat"><span class="stat-number">97</span><span class="stat-label">篇笔记</span></div>
+<div class="stat"><span class="stat-number">105</span><span class="stat-label">篇笔记</span></div>
 <div class="stat"><span class="stat-number">8</span><span class="stat-label">个会议</span></div>
-<div class="stat"><span class="stat-number">2012–2026</span><span class="stat-label">年跨度</span></div>
+<div class="stat"><span class="stat-number">2012–2027</span><span class="stat-label">年跨度</span></div>
 </div>
 
 <a class="github-link" href="https://github.com/tky520/paper-notes3D">GitHub 仓库 →</a>
@@ -75,13 +75,14 @@ hide:
 
 ### 📷 [CVPR](3D生成与编辑/CVPR/index.md)
 
-<div class="conf-count">21 篇 · CVPR</div>
+<div class="conf-count">24 篇 · CVPR</div>
 
 <div class="area-groups" markdown>
 <div class="area-group" markdown>
 <div class="area-group-label">2026</div>
 <div class="area-tags" markdown>
 [AeroAgent](3D生成与编辑/CVPR/aeroagent_a_vision_physics_decision_framework_for_aerodynamic_vehicle.md){ .area-tag }
+[BRepGaussian](3D生成与编辑/CVPR/brepgaussian_cad_reconstruction_from_multi_view_images_with_gaussian.md){ .area-tag }
 [BrepVGAE](3D生成与编辑/CVPR/brepvgae_variational_graph_autoencoder_with_unified_latent.md){ .area-tag }
 [CAD-Refiner](3D生成与编辑/CVPR/cad_refiner_a_unified_framework_for_cad_generation_and_iterative_editing.md){ .area-tag }
 [CADFS](3D生成与编辑/CVPR/cadfs_a_big_cad_program_dataset_and_framework_for_computer_aided.md){ .area-tag }
@@ -90,18 +91,12 @@ hide:
 [LAM](3D生成与编辑/CVPR/lam_language_articulated_object_modelers.md){ .area-tag }
 [Native and Compact…](3D生成与编辑/CVPR/native_and_compact_structured_latents_for_3d_generation_trellis_2.md){ .area-tag }
 [PARSE](3D生成与编辑/CVPR/parse_part_aware_relational_spatial_modeling.md){ .area-tag }
+[PP-Brep](3D生成与编辑/CVPR/pp_brep_few_shot_b_rep_classification_with_hybrid_graph_representation.md){ .area-tag }
 [Particulate](3D生成与编辑/CVPR/particulate_feed_forward_3d_object_articulation.md){ .area-tag }
-[Pointer-CAD](3D生成与编辑/CVPR/pointer_cad_unifying_b_rep_and_command_sequences_via_pointer_based.md){ .area-tag }
-</div>
-</div>
-<div class="area-group" markdown>
-<div class="area-group-label">2025</div>
-<div class="area-tags" markdown>
-[BrepGiff](3D生成与编辑/CVPR/brepgiff_lightweight_generation_of_complex_b_rep_with_3d_gat_diffusion.md){ .area-tag }
 </div>
 </div>
 </div>
-[全部 21 篇 →](3D生成与编辑/CVPR/index.md){ .area-more }
+[全部 24 篇 →](3D生成与编辑/CVPR/index.md){ .area-more }
 
 </div>
 
@@ -109,9 +104,15 @@ hide:
 
 ### 🤖 [AAAI](3D生成与编辑/AAAI/index.md)
 
-<div class="conf-count">3 篇 · AAAI</div>
+<div class="conf-count">4 篇 · AAAI</div>
 
 <div class="area-groups" markdown>
+<div class="area-group" markdown>
+<div class="area-group-label">2027</div>
+<div class="area-tags" markdown>
+[TraceCAD](3D生成与编辑/AAAI/tracecad_trace_guided_repair_for_agentic_cad_generation.md){ .area-tag }
+</div>
+</div>
 <div class="area-group" markdown>
 <div class="area-group-label">2026</div>
 <div class="area-tags" markdown>
@@ -133,13 +134,16 @@ hide:
 
 ### 🔬 [ICLR](3D生成与编辑/ICLR/index.md)
 
-<div class="conf-count">5 篇 · ICLR</div>
+<div class="conf-count">8 篇 · ICLR</div>
 
 <div class="area-groups" markdown>
 <div class="area-group" markdown>
 <div class="area-group-label">2026</div>
 <div class="area-tags" markdown>
 [CAD-Tokenize](3D生成与编辑/ICLR/cad_tokenize_towards_text_based_cad_prototyping_via_modality_specific.md){ .area-tag }
+[Learning Hierarchical…](3D生成与编辑/ICLR/learning_hierarchical_and_geometry_aware_graph_representations_for.md){ .area-tag }
+[MultiMat](3D生成与编辑/ICLR/multimat_multimodal_program_synthesis_for_procedural_materials_using.md){ .area-tag }
+[Plan then Act](3D生成与编辑/ICLR/plan_then_act_bi_level_cad_command_sequence_generation.md){ .area-tag }
 [Seek-CAD](3D生成与编辑/ICLR/seek_cad_a_self_refined_generative_modeling_for_3d_parametric_cad.md){ .area-tag }
 </div>
 </div>
@@ -274,12 +278,13 @@ hide:
 
 ### 👁️ [ECCV](3D生成与编辑/ECCV/index.md)
 
-<div class="conf-count">1 篇 · ECCV</div>
+<div class="conf-count">2 篇 · ECCV</div>
 
 <div class="area-groups" markdown>
 <div class="area-group" markdown>
 <div class="area-group-label">2026</div>
 <div class="area-tags" markdown>
+[BrepLLM](3D生成与编辑/ECCV/brepllm_enabling_large_language_models_to_understand_boundary.md){ .area-tag }
 [Pointer-CAD v2](3D生成与编辑/ECCV/pointer_cad_v2_plan_then_construct_cad_generation_with_dimension_aware.md){ .area-tag }
 </div>
 </div>

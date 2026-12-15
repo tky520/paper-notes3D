@@ -1,31 +1,31 @@
 ---
 title: >-
-  3D生成与编辑 · 97 篇论文解读
+  3D生成与编辑 · 105 篇论文解读
 description: >-
-  97 篇论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，聚焦 3D 生成与编辑。
+  105 篇论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，聚焦 3D 生成与编辑。
 tags:
   - "3D生成与编辑"
   - "论文解读"
   - "论文笔记"
-item_total: 97
+item_total: 105
 ---
 
 # 🧊 3D生成与编辑
 
-**97** 篇论文解读 · 按会议分类
+**105** 篇论文解读 · 按会议分类
 
 ## 📊 会议分布
 
 | 会议 | 来源 | 篇数 | 索引 |
 |---|---|---|---|
 | 🎨 SIGGRAPH | SIGGRAPH / SIGGRAPH Asia / ACM TOG | 17 | [SIGGRAPH/index.md](SIGGRAPH/index.md) |
-| 📷 CVPR | CVPR | 21 | [CVPR/index.md](CVPR/index.md) |
-| 🤖 AAAI | AAAI | 3 | [AAAI/index.md](AAAI/index.md) |
-| 🔬 ICLR | ICLR | 5 | [ICLR/index.md](ICLR/index.md) |
+| 📷 CVPR | CVPR | 24 | [CVPR/index.md](CVPR/index.md) |
+| 🤖 AAAI | AAAI | 4 | [AAAI/index.md](AAAI/index.md) |
+| 🔬 ICLR | ICLR | 8 | [ICLR/index.md](ICLR/index.md) |
 | 🧪 ICML | ICML | 5 | [ICML/index.md](ICML/index.md) |
 | 🧠 NeurIPS | NeurIPS | 11 | [NeurIPS/index.md](NeurIPS/index.md) |
 | 📹 ICCV | ICCV | 6 | [ICCV/index.md](ICCV/index.md) |
-| 👁️ ECCV | ECCV | 1 | [ECCV/index.md](ECCV/index.md) |
+| 👁️ ECCV | ECCV | 2 | [ECCV/index.md](ECCV/index.md) |
 | 📂 others | arXiv / TMLR / 期刊 / 专题会议 | 28 | [others/index.md](others/index.md) |
 
 ## 📂 全部论文
@@ -50,9 +50,10 @@ item_total: 97
 - [Worst-case Structural Analysis](SIGGRAPH/worst_case_structural_analysis.md) · ACM TOG 2013
 - [Stress Relief: Improving Structural Strength of 3D Printable Objects](SIGGRAPH/stress_relief_improving_structural_strength_of_3d_printable_objects.md) · ACM TOG 2012
 
-### 📷 CVPR（21）
+### 📷 CVPR（24）
 
 - [AeroAgent: A Vision-Physics-Decision Framework for Aerodynamic Vehicle Design](CVPR/aeroagent_a_vision_physics_decision_framework_for_aerodynamic_vehicle.md) · CVPR 2026
+- [BRepGaussian: CAD Reconstruction from Multi-View Images with Gaussian Splatting](CVPR/brepgaussian_cad_reconstruction_from_multi_view_images_with_gaussian.md) · CVPR 2026
 - [BrepVGAE: Variational Graph Autoencoder with Unified Latent Representation for B-rep](CVPR/brepvgae_variational_graph_autoencoder_with_unified_latent.md) · CVPR 2026
 - [CAD-Refiner: A Unified Framework for CAD Generation and Iterative Editing](CVPR/cad_refiner_a_unified_framework_for_cad_generation_and_iterative_editing.md) · CVPR 2026
 - [CADFS: A Big CAD Program Dataset and Framework for Computer-Aided Design with Large Language Models](CVPR/cadfs_a_big_cad_program_dataset_and_framework_for_computer_aided.md) · CVPR 2026
@@ -61,8 +62,10 @@ item_total: 97
 - [LAM: Language Articulated Object Modelers](CVPR/lam_language_articulated_object_modelers.md) · CVPR 2026
 - [Native and Compact Structured Latents for 3D Generation (TRELLIS 2)](CVPR/native_and_compact_structured_latents_for_3d_generation_trellis_2.md) · CVPR 2026
 - [PARSE: Part-Aware Relational Spatial Modeling](CVPR/parse_part_aware_relational_spatial_modeling.md) · CVPR 2026
+- [PP-Brep: Few-Shot B-rep Classification with Hybrid Graph Representation](CVPR/pp_brep_few_shot_b_rep_classification_with_hybrid_graph_representation.md) · CVPR 2026
 - [Particulate: Feed-Forward 3D Object Articulation](CVPR/particulate_feed_forward_3d_object_articulation.md) · CVPR 2026
 - [Pointer-CAD: Unifying B-Rep and Command Sequences via Pointer-based Edges & Faces Selection](CVPR/pointer_cad_unifying_b_rep_and_command_sequences_via_pointer_based.md) · CVPR 2026
+- [SketchFaceGS: Real-Time Sketch-Driven Face Editing and Generation with Gaussian Splatting](CVPR/sketchfacegs_real_time_sketch_driven_face_editing_and_generation_with.md) · CVPR 2026
 - [BrepGiff: Lightweight Generation of Complex B-rep with 3D GAT Diffusion](CVPR/brepgiff_lightweight_generation_of_complex_b_rep_with_3d_gat_diffusion.md) · CVPR 2025
 - [CAD-Llama: Leveraging Large Language Models for Computer-Aided Design Parametric 3D Model Generation](CVPR/cad_llama_leveraging_large_language_models_for_computer_aided_design.md) · CVPR 2025
 - [CADCrafter: Generating Computer-Aided Design Models from Unconstrained Images](CVPR/cadcrafter_generating_computer_aided_design_models_from_unconstrained.md) · CVPR 2025
@@ -74,15 +77,19 @@ item_total: 97
 - [ABC: A Big CAD Model Dataset For Geometric Deep Learning](CVPR/abc_a_big_cad_model_dataset_for_geometric_deep_learning.md) · CVPR 2019
 - [PartNet: A Large-scale Benchmark for Fine-grained and Hierarchical Part-level 3D Object Understanding](CVPR/partnet_a_large_scale_benchmark_for_fine_grained_and_hierarchical_part.md) · CVPR 2019
 
-### 🤖 AAAI（3）
+### 🤖 AAAI（4）
 
+- [TraceCAD: Trace-Guided Repair for Agentic CAD Generation](AAAI/tracecad_trace_guided_repair_for_agentic_cad_generation.md) · AAAI 2027
 - [NURBGen: High-Fidelity Text-to-CAD Generation through LLM-Driven NURBS Modeling](AAAI/nurbgen_high_fidelity_text_to_cad_generation_through_llm_driven_nurbs.md) · AAAI 2026
 - [ReCAD: Reinforcement Learning Enhanced Parametric CAD Model Generation with Vision-Language Models](AAAI/recad_reinforcement_learning_enhanced_parametric_cad_model_generation.md) · AAAI 2026
 - [CAD-GPT: Synthesising CAD Construction Sequence with Spatial Reasoning-Enhanced Multimodal LLMs](AAAI/cad_gpt_synthesising_cad_construction_sequence_with_spatial_reasoning.md) · AAAI 2025
 
-### 🔬 ICLR（5）
+### 🔬 ICLR（8）
 
 - [CAD-Tokenize: Towards Text-Based CAD Prototyping via Modality-Specific Tokenization](ICLR/cad_tokenize_towards_text_based_cad_prototyping_via_modality_specific.md) · ICLR 2026
+- [Learning Hierarchical and Geometry-Aware Graph Representations for Text-to-CAD](ICLR/learning_hierarchical_and_geometry_aware_graph_representations_for.md) · ICLR 2026
+- [MultiMat: Multimodal Program Synthesis for Procedural Materials using Large Multimodal Models](ICLR/multimat_multimodal_program_synthesis_for_procedural_materials_using.md) · ICLR 2026
+- [Plan then Act: Bi-level CAD Command Sequence Generation](ICLR/plan_then_act_bi_level_cad_command_sequence_generation.md) · ICLR 2026
 - [Seek-CAD: A Self-Refined Generative Modeling for 3D Parametric CAD Using Local Inference via DeepSeek](ICLR/seek_cad_a_self_refined_generative_modeling_for_3d_parametric_cad.md) · ICLR 2026
 - [Articulate-Anything: Automatic Modeling of Articulated Objects via a Vision-Language Foundation Model](ICLR/articulate_anything_automatic_modeling_of_articulated_objects_via_a.md) · ICLR 2025
 - [FlexCAD: Unified and Versatile Controllable CAD Generation with Fine-Tuned Large Language Models](ICLR/flexcad_unified_and_versatile_controllable_cad_generation_with_fine.md) · ICLR 2025
@@ -119,8 +126,9 @@ item_total: 97
 - [X-Mesh: Towards Fast and Accurate Text-driven 3D Stylization via Dynamic Textual Guidance](ICCV/x_mesh_towards_fast_and_accurate_text_driven_3d_stylization_via.md) · ICCV 2023
 - [DeepCAD: A Deep Generative Network for Computer-Aided Design Models](ICCV/deepcad_a_deep_generative_network_for_computer_aided_design_models.md) · ICCV 2021
 
-### 👁️ ECCV（1）
+### 👁️ ECCV（2）
 
+- [BrepLLM: Enabling Large Language Models to Understand Boundary Representations](ECCV/brepllm_enabling_large_language_models_to_understand_boundary.md) · ECCV 2026
 - [Pointer-CAD v2: Plan-Then-Construct CAD Generation with Dimension-Aware Parametric Precision](ECCV/pointer_cad_v2_plan_then_construct_cad_generation_with_dimension_aware.md) · ECCV 2026
 
 ### 📂 others（28）

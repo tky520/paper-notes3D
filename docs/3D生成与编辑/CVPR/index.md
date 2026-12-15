@@ -1,8 +1,8 @@
 ---
 title: >-
-  3D生成与编辑 · CVPR 论文汇总 · 21 篇论文解读
+  3D生成与编辑 · CVPR 论文汇总 · 24 篇论文解读
 description: >-
-  21 篇 CVPR（CVPR）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
+  24 篇 CVPR（CVPR）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
 tags:
   - "CVPR"
   - "3D生成与编辑"
@@ -11,6 +11,8 @@ tags:
 item_list:
   - u: "aeroagent_a_vision_physics_decision_framework_for_aerodynamic_vehicle/"
     t: "AeroAgent: A Vision-Physics-Decision Framework for Aerodynamic Vehicle Design"
+  - u: "brepgaussian_cad_reconstruction_from_multi_view_images_with_gaussian/"
+    t: "BRepGaussian: CAD Reconstruction from Multi-View Images with Gaussian Splatting"
   - u: "brepvgae_variational_graph_autoencoder_with_unified_latent/"
     t: "BrepVGAE: Variational Graph Autoencoder with Unified Latent Representation for B-rep"
   - u: "cad_refiner_a_unified_framework_for_cad_generation_and_iterative_editing/"
@@ -27,10 +29,14 @@ item_list:
     t: "Native and Compact Structured Latents for 3D Generation (TRELLIS 2)"
   - u: "parse_part_aware_relational_spatial_modeling/"
     t: "PARSE: Part-Aware Relational Spatial Modeling"
+  - u: "pp_brep_few_shot_b_rep_classification_with_hybrid_graph_representation/"
+    t: "PP-Brep: Few-Shot B-rep Classification with Hybrid Graph Representation"
   - u: "particulate_feed_forward_3d_object_articulation/"
     t: "Particulate: Feed-Forward 3D Object Articulation"
   - u: "pointer_cad_unifying_b_rep_and_command_sequences_via_pointer_based/"
     t: "Pointer-CAD: Unifying B-Rep and Command Sequences via Pointer-based Edges & Faces Selection"
+  - u: "sketchfacegs_real_time_sketch_driven_face_editing_and_generation_with/"
+    t: "SketchFaceGS: Real-Time Sketch-Driven Face Editing and Generation with Gaussian Splatting"
   - u: "brepgiff_lightweight_generation_of_complex_b_rep_with_3d_gat_diffusion/"
     t: "BrepGiff: Lightweight Generation of Complex B-rep with 3D GAT Diffusion"
   - u: "cad_llama_leveraging_large_language_models_for_computer_aided_design/"
@@ -51,18 +57,20 @@ item_list:
     t: "ABC: A Big CAD Model Dataset For Geometric Deep Learning"
   - u: "partnet_a_large_scale_benchmark_for_fine_grained_and_hierarchical_part/"
     t: "PartNet: A Large-scale Benchmark for Fine-grained and Hierarchical Part-level 3D Object Understanding"
-item_total: 21
+item_total: 24
 ---
 
 # 📷 CVPR
 
-**3D生成与编辑** · **21** 篇论文解读 · CVPR
+**3D生成与编辑** · **24** 篇论文解读 · CVPR
 
-📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (17)](../SIGGRAPH/index.md) · [🤖 AAAI (3)](../AAAI/index.md) · [🔬 ICLR (5)](../ICLR/index.md) · [🧪 ICML (5)](../ICML/index.md) · [🧠 NeurIPS (11)](../NeurIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (1)](../ECCV/index.md) · [📂 others (28)](../others/index.md)
+📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (17)](../SIGGRAPH/index.md) · [🤖 AAAI (4)](../AAAI/index.md) · [🔬 ICLR (8)](../ICLR/index.md) · [🧪 ICML (5)](../ICML/index.md) · [🧠 NeurIPS (11)](../NeurIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (2)](../ECCV/index.md) · [📂 others (28)](../others/index.md)
 
 ## 2026
 
 **[AeroAgent: A Vision-Physics-Decision Framework for Aerodynamic Vehicle Design](aeroagent_a_vision_physics_decision_framework_for_aerodynamic_vehicle.md)** : AeroAgent 针对"生成模型能快速画出惊艳车辆外形，但把它变成气动高效、合规的设计仍需数周高保真 CFD + 人工迭代"的痛点，提出**视觉-物理-决策三模块框架**：单一可编辑 3D 表面表示贯穿全流程；视觉模块从文本/真实图/图文/三视图生成标准化候选并支持图像级编辑；物理模块 **AeroFormer**（约 5 万 CFD 仿真训练的几何引导 Transformer，三任务头预测 Cd、压力场、速度场）做高速代理；决策模块把法规尺寸与美学约束编码为可行性检验，用原型先验与灵敏度引导自由形变编辑，跑**预算感知的 propose-evaluate-refine 循环**，只对最终 top-K 做高保真 CFD 确认。5 轮迭代平均降阻 2–12%，高保真 CFD 调用降 50–80%。
+
+**[BRepGaussian: CAD Reconstruction from Multi-View Images with Gaussian Splatting](brepgaussian_cad_reconstruction_from_multi_view_images_with_gaussian.md)** : BRepGaussian 首次实现了从多视图图像直接重建完整 B-rep CAD 模型，通过两阶段的 2D 高斯泼溅学习边缘和面片特征，再经参数化拟合生成水密的边界表示，无需点云监督。
 
 **[BrepVGAE: Variational Graph Autoencoder with Unified Latent Representation for B-rep](brepvgae_variational_graph_autoencoder_with_unified_latent.md)** : 西北工业大学与 NUS 提出 BrepVGAE——**首个能整体编解码 B-rep 的变分图自编码器框架**：针对面/边异质性导致传统图表示无法统一建模的问题，把面和边都表示为图节点（统一同构节点表示），用稀疏图自编码器把完整 B-rep 结构压成紧凑全局潜在向量，再用集合式解码器（双线性层重建拓扑 + 可学习 query/cross-attention 生成所有面边节点特征）从单一潜在向量解码，两阶段训练确保几何-拓扑耦合；COV 79.82%、Valid 72.6% 超 BRepGen，在重建精度、拓扑有效性、生成多样性上全面领先，还对 CAD 零件检索与特征识别有启示。
 
@@ -80,9 +88,13 @@ item_total: 21
 
 **[PARSE: Part-Aware Relational Spatial Modeling](parse_part_aware_relational_spatial_modeling.md)** : PARSE 针对"语言介词与物体级场景图太粗，无法指明**哪个部件**支撑/容纳/接触**哪个部件**"导致的布局歧义与物理不一致，提出**部件级**关系建模框架：用 **Part-centric Assembly Graph（PAG）** 编码特定部件间的几何关系，用 **Part-Aware Spatial Configuration Solver** 把关系转成几何约束，组装出无碰撞、物理有效的场景；并构建 **PARSE-10K**（1 万真实图像引导场景、全部件分割、密集接触图）。用它微调 Qwen3-VL 后，Visual Relation 97.4 / Part-level Contact 86.2（GPT-5 82.1/75.2）；作为结构先验注入生成模型，Contact Fidelity 45.0%（InstructScene 28.8%）。
 
+**[PP-Brep: Few-Shot B-rep Classification with Hybrid Graph Representation](pp_brep_few_shot_b_rep_classification_with_hybrid_graph_representation.md)** : 把 CAD 的 B-rep 模型拆成「局部拓扑图 + 全局平行图 + 区域关联超图」三层混合图，配一个层次化异构 GNN，再用 RL 自适应扰动的对比预训练学通用表征、用结构感知的图 prompt 做少样本微调，在 TraceParts-11 / FabWave-31 两个零件数据集上以 1/3/5-shot 显著超过通用图 prompt 方法。
+
 **[Particulate: Feed-Forward 3D Object Articulation](particulate_feed_forward_3d_object_articulation.md)** : Particulate 是**首个前馈式 3D 关节化模型**：核心 Part Articulation Transformer 从静态 3D mesh 一次前向推断全部关节的 3D 部件分割、运动学结构与运动约束，**秒级完成**（对比需要逐物体优化的 10 分钟级方法）；能处理 AI 生成资产，配合 image-to-3D 实现"单张（真实或合成）图像 → 关节化 3D 对象"；同时提出更有挑战的新 benchmark 与更贴合人类偏好的评测协议。Lightwheel gIoU 0.183（mIoU 0.430）、PartNet-Mobility gIoU 0.879（mIoU 0.883），全面超越 SINGAPO、Articulate AnyMesh 等。
 
 **[Pointer-CAD: Unifying B-Rep and Command Sequences via Pointer-based Edges & Faces Selection](pointer_cad_unifying_b_rep_and_command_sequences_via_pointer_based.md)** : 由 Transcengram、北航、港大、腾讯、DeepSeek、UC Berkeley 等联合提出 Pointer-CAD——针对命令序列表示"无法选择面/边→不支持倒角圆角等复杂编辑"与"连续变量离散化→拓扑错误"两大痛点，提出**基于指针的命令序列**：逐步生成时每步同时以文本描述和前序步骤生成的 B-Rep 为条件，当操作需要选择特定几何实体时，LLM 预测一个 Pointer 从候选集中选出特征最一致的实体，从而支持实体选择并降低量化误差；配套数据标注 pipeline 产出专家级自然语言描述、构建约 57.5 万 CAD 模型数据集。Arc F1 从基线 45 提到 95.14，分割误差 SegE 降到 0.11，显著优于通用大模型。
+
+**[SketchFaceGS: Real-Time Sketch-Driven Face Editing and Generation with Gaussian Splatting](sketchfacegs_real_time_sketch_driven_face_editing_and_generation_with.md)** : SketchFaceGS 用一个前馈、coarse-to-fine 架构，把单张手绘草图（加可选参考图）一次性映射成可实时渲染的逼真 3D 高斯人脸，并用 UV Mask Fusion + 逐层特征融合实现自由视角、免优化的局部实时编辑，在生成保真度（FID 92.65）和编辑延迟（~0.3s / 243 FPS）上都超过 SketchFaceNeRF。
 
 ## 2025
 

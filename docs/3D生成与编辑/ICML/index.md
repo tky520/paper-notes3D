@@ -26,7 +26,7 @@ item_total: 5
 
 **3D生成与编辑** · **5** 篇论文解读 · ICML
 
-📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (17)](../SIGGRAPH/index.md) · [📷 CVPR (21)](../CVPR/index.md) · [🤖 AAAI (3)](../AAAI/index.md) · [🔬 ICLR (5)](../ICLR/index.md) · [🧠 NeurIPS (11)](../NeurIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (1)](../ECCV/index.md) · [📂 others (28)](../others/index.md)
+📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (17)](../SIGGRAPH/index.md) · [📷 CVPR (24)](../CVPR/index.md) · [🤖 AAAI (4)](../AAAI/index.md) · [🔬 ICLR (8)](../ICLR/index.md) · [🧠 NeurIPS (11)](../NeurIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (2)](../ECCV/index.md) · [📂 others (28)](../others/index.md)
 
 ## 2026
 

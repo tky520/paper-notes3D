@@ -1,28 +1,34 @@
 ---
 title: >-
-  3D生成与编辑 · AAAI 论文汇总 · 3 篇论文解读
+  3D生成与编辑 · AAAI 论文汇总 · 4 篇论文解读
 description: >-
-  3 篇 AAAI（AAAI）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
+  4 篇 AAAI（AAAI）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
 tags:
   - "AAAI"
   - "3D生成与编辑"
   - "论文解读"
   - "论文笔记"
 item_list:
+  - u: "tracecad_trace_guided_repair_for_agentic_cad_generation/"
+    t: "TraceCAD: Trace-Guided Repair for Agentic CAD Generation"
   - u: "nurbgen_high_fidelity_text_to_cad_generation_through_llm_driven_nurbs/"
     t: "NURBGen: High-Fidelity Text-to-CAD Generation through LLM-Driven NURBS Modeling"
   - u: "recad_reinforcement_learning_enhanced_parametric_cad_model_generation/"
     t: "ReCAD: Reinforcement Learning Enhanced Parametric CAD Model Generation with Vision-Language Models"
   - u: "cad_gpt_synthesising_cad_construction_sequence_with_spatial_reasoning/"
     t: "CAD-GPT: Synthesising CAD Construction Sequence with Spatial Reasoning-Enhanced Multimodal LLMs"
-item_total: 3
+item_total: 4
 ---
 
 # 🤖 AAAI
 
-**3D生成与编辑** · **3** 篇论文解读 · AAAI
+**3D生成与编辑** · **4** 篇论文解读 · AAAI
 
-📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (17)](../SIGGRAPH/index.md) · [📷 CVPR (21)](../CVPR/index.md) · [🔬 ICLR (5)](../ICLR/index.md) · [🧪 ICML (5)](../ICML/index.md) · [🧠 NeurIPS (11)](../NeurIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (1)](../ECCV/index.md) · [📂 others (28)](../others/index.md)
+📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (17)](../SIGGRAPH/index.md) · [📷 CVPR (24)](../CVPR/index.md) · [🔬 ICLR (8)](../ICLR/index.md) · [🧪 ICML (5)](../ICML/index.md) · [🧠 NeurIPS (11)](../NeurIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (2)](../ECCV/index.md) · [📂 others (28)](../others/index.md)
+
+## 2027
+
+**[TraceCAD: Trace-Guided Repair for Agentic CAD Generation](tracecad_trace_guided_repair_for_agentic_cad_generation.md)** : TraceCAD 用持久执行轨迹定位可执行 CAD 程序的缺陷，在依赖区域内试补丁并验证几何保留，在 DeepCAD 派生的 1K 文本测试集上把 IoU 从最强对比基线的 0.3610 提高到 0.3837。
 
 ## 2026
 

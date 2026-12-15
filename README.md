@@ -2,7 +2,7 @@
 
 **5 分钟读懂一篇论文，一个仓库读懂 3D 生成与编辑。**
 
-- 📖 **97** 篇论文解读（B-rep / CAD 生成、仿真反馈对齐、结构强度优化、关节化建模）
+- 📖 **105** 篇论文解读（B-rep / CAD 生成、仿真反馈对齐、结构强度优化、关节化建模）
 - 🏛️ 覆盖 SIGGRAPH · CVPR · AAAI · ICLR · ICML · NeurIPS · ICCV · ECCV，以及 arXiv / TMLR / 期刊
 - 🔬 每篇含：一句话总结 · 背景与动机 · 核心问题 · 方法详解 · 实验关键数据 · 与相关工作对比 · 局限与展望
 - 🔄 持续更新中
@@ -16,20 +16,20 @@
 | 会议 | 来源 | 篇数 | 索引 |
 |---|---|---|---|
 | 🎨 SIGGRAPH | SIGGRAPH / SIGGRAPH Asia / ACM TOG | 17 | [SIGGRAPH/index.md →](docs/3D生成与编辑/SIGGRAPH/index.md) |
-| 📷 CVPR | CVPR | 21 | [CVPR/index.md →](docs/3D生成与编辑/CVPR/index.md) |
-| 🤖 AAAI | AAAI | 3 | [AAAI/index.md →](docs/3D生成与编辑/AAAI/index.md) |
-| 🔬 ICLR | ICLR | 5 | [ICLR/index.md →](docs/3D生成与编辑/ICLR/index.md) |
+| 📷 CVPR | CVPR | 24 | [CVPR/index.md →](docs/3D生成与编辑/CVPR/index.md) |
+| 🤖 AAAI | AAAI | 4 | [AAAI/index.md →](docs/3D生成与编辑/AAAI/index.md) |
+| 🔬 ICLR | ICLR | 8 | [ICLR/index.md →](docs/3D生成与编辑/ICLR/index.md) |
 | 🧪 ICML | ICML | 5 | [ICML/index.md →](docs/3D生成与编辑/ICML/index.md) |
 | 🧠 NeurIPS | NeurIPS | 11 | [NeurIPS/index.md →](docs/3D生成与编辑/NeurIPS/index.md) |
 | 📹 ICCV | ICCV | 6 | [ICCV/index.md →](docs/3D生成与编辑/ICCV/index.md) |
-| 👁️ ECCV | ECCV | 1 | [ECCV/index.md →](docs/3D生成与编辑/ECCV/index.md) |
+| 👁️ ECCV | ECCV | 2 | [ECCV/index.md →](docs/3D生成与编辑/ECCV/index.md) |
 | 📂 others | arXiv / TMLR / 期刊 / 专题会议 | 28 | [others/index.md →](docs/3D生成与编辑/others/index.md) |
 
 ## 🗂️ 研究领域
 
 | 文件夹 | 领域 | 笔记数 |
 |---|---|---|
-| `3D生成与编辑/` | 🧊  3D 生成与编辑 | 97 |
+| `3D生成与编辑/` | 🧊  3D 生成与编辑 | 105 |
 
 ## 📂 目录结构
 
@@ -89,7 +89,7 @@ python scripts/build.py    # 重新生成 docs/ 与全部索引，并自动重�
 
 ## 🔄 更新日志
 
-- **v1.0.0**（2026-12-11）：首批 91 篇（ima 知识库导出去重）+ 2026-12 新增 5 篇 SIGGRAPH 2026 B-rep/CAD 生成论文解读，共 97 篇，覆盖 9 个会议/来源分类
+- **v1.0.0**（2026-12-11）：首批 91 篇（ima 知识库导出去重）+ 2026-12 新增 5 篇 SIGGRAPH 2026 B-rep/CAD 生成论文解读，共 105 篇，覆盖 9 个会议/来源分类
 
 ## 📄 License
 
