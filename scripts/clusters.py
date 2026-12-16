@@ -39,7 +39,7 @@ CLUSTERS = [
         "limitation": "数据集稀缺、命令类型/参数种类有限，表达能力受限于预设操作集",
         "limitation_label": "存在的不足",
         "papers": ["deepcad_", "text2cad_", "cad_llama_", "text_to_cad_generation_through",
-                   "cad_gpt_", "gencad_", "cad_tokenize", "cadmium_", "freecad_", "cadfs_",
+                   "cad_gpt_", "gencad_", "cad_tokenize", "cadmium_", "freecad_",
                    "learning_hierarchical_and_geometry_aware", "plan_then_act_", "pointer_cad_v2",
                    "pointer_cad_unifying", "fusion_360_gallery"],
     },
@@ -55,7 +55,7 @@ CLUSTERS = [
         "limitation_label": "存在的不足",
         "papers": ["cad_coder_text_to_cad", "cad_assistant_", "seek_cad_", "recad_", "nurbgen_",
                    "towards_high_fidelity_cad_generation", "cad_designer_", "multi_agent_cad_code",
-                   "rlcad_", "gift_", "zero_to_cad_", "tracecad_", "multimat_"],
+                   "rlcad_", "gift_", "zero_to_cad_", "tracecad_", "multimat_", "cadfs_"],
     },
     {
         "title": "CAD 编辑：如何只改该改的地方",
