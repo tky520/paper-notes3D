@@ -73,19 +73,6 @@ CLUSTERS = [
                    "cad_coder_an_open_source"],
     },
     {
-        "title": "3D 资产（mesh / 纹理）生成：如何又快又好看",
-        "problem": "【共同前提】**借 2D 先验**——3D 训练数据稀缺，但 2D 图像/视频数据海量，2D 扩散模型里已有几何与外观的强先验，不必从零学 3D。【确切缺口】2D 先验是**视角无关、缺乏 3D 一致性**的：同一物体不同视角会各自「合理」却互相矛盾。所以这条线在解：**如何把 2D 先验提升成 3D 一致的资产，而不依赖稀缺的 3D 训练数据**——共识路径是「2D 扩散先验 → 原生 3D 结构化潜在」。",
-        "summary": "RichDreamer（法线-深度扩散先验补几何细节）→ InstantMesh / Unique3D（多视图扩散 + 前馈重建，秒级出 mesh）→ "
-                   "TRELLIS（SLAT 统一结构化潜在，2B 参数，可解码成 NeRF/3DGS/mesh）→ "
-                   "Hunyuan3D 2.0（开源 DiT + 纹理合成）与 Kiss3DGen（复用 2D 扩散、不需要 3D 数据）→ "
-                   "TRELLIS 2（O-Voxel 场无关表示，4B 参数，1536³，约 1 分钟）与 TIGON（文本-图像双条件互补）。"
-                   "共识是「2D 扩散先验 → 原生 3D 结构化潜在」，生成已进入基础模型阶段；"
-                   "瓶颈从「质量」转到「可用性」——这正是物理那条线的起点。",
-        "papers": ["richdreamer_", "instantmesh_", "unique3d_", "structured_3d_latents",
-                   "hunyuan3d_", "kiss3dgen_", "native_and_compact_structured_latents", "sketchfacegs_",
-                   "text_image_conditioned"],
-    },
-    {
         "title": "物理可行性与可用性：让生成结果真的能用",
         "problem": "【共同前提】生成模型的训练目标（分布拟合 / 人类偏好）与物理现实根本不是一回事——「看起来像」不等于「能用、能动、能承重」。物理约束（接触、平衡、应力、运动学）是物体能否进入仿真、制造与真实交互的门槛。"
                    "【确切缺口】物理评估**不可微**：仿真器给的是标量分数或失败信号，梯度传不回生成器；且约束分散在四个层面——单物体稳定性、多物体接触、结构强度、运动学结构——"
@@ -104,6 +91,19 @@ CLUSTERS = [
                    "stress_relief_", "worst_case_structural", "stochastic_structural", "field_optimization_",
                    "articulate_anything_", "lam_", "particulate_", "instruct_particulate_",
                    "sketch2arti_", "articad_", "articraft_"],
+    },
+    {
+        "title": "3D 资产（mesh / 纹理）生成：如何又快又好看",
+        "problem": "【共同前提】**借 2D 先验**——3D 训练数据稀缺，但 2D 图像/视频数据海量，2D 扩散模型里已有几何与外观的强先验，不必从零学 3D。【确切缺口】2D 先验是**视角无关、缺乏 3D 一致性**的：同一物体不同视角会各自「合理」却互相矛盾。所以这条线在解：**如何把 2D 先验提升成 3D 一致的资产，而不依赖稀缺的 3D 训练数据**——共识路径是「2D 扩散先验 → 原生 3D 结构化潜在」。",
+        "summary": "RichDreamer（法线-深度扩散先验补几何细节）→ InstantMesh / Unique3D（多视图扩散 + 前馈重建，秒级出 mesh）→ "
+                   "TRELLIS（SLAT 统一结构化潜在，2B 参数，可解码成 NeRF/3DGS/mesh）→ "
+                   "Hunyuan3D 2.0（开源 DiT + 纹理合成）与 Kiss3DGen（复用 2D 扩散、不需要 3D 数据）→ "
+                   "TRELLIS 2（O-Voxel 场无关表示，4B 参数，1536³，约 1 分钟）与 TIGON（文本-图像双条件互补）。"
+                   "共识是「2D 扩散先验 → 原生 3D 结构化潜在」，生成已进入基础模型阶段；"
+                   "瓶颈从「质量」转到「可用性」——这正是物理那条线的起点。",
+        "papers": ["richdreamer_", "instantmesh_", "unique3d_", "structured_3d_latents",
+                   "hunyuan3d_", "kiss3dgen_", "native_and_compact_structured_latents", "sketchfacegs_",
+                   "text_image_conditioned"],
     },
 
     {
