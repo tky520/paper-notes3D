@@ -1,14 +1,16 @@
 ---
 title: >-
-  3D生成与编辑 · others 论文汇总 · 28 篇论文解读
+  3D生成与编辑 · others 论文汇总 · 29 篇论文解读
 description: >-
-  28 篇 others（arXiv / TMLR / 期刊 / 专题会议）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
+  29 篇 others（arXiv / TMLR / 期刊 / 专题会议）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
 tags:
   - "others"
   - "3D生成与编辑"
   - "论文解读"
   - "论文笔记"
 item_list:
+  - u: "ai_driven_generation_of_3d_cad_models_a_survey/"
+    t: "AI-Driven Generation of 3D CAD Models: A Survey"
   - u: "agentic_ai_for_conversational_aerodynamic_analysis_and_optimization_of/"
     t: "Agentic AI for Conversational Aerodynamic Analysis and Optimization of Airfoils and Wings"
   - u: "articad_articulated_cad_assembly_design_via_multi_agent_code_generation/"
@@ -65,12 +67,12 @@ item_list:
     t: "SolidGen: An Autoregressive Model for Direct B-rep Synthesis"
   - u: "neural_discrete_representation_learning_vq_vae/"
     t: "Neural Discrete Representation Learning (VQ-VAE)"
-item_total: 28
+item_total: 29
 ---
 
 # 📂 others
 
-**3D生成与编辑** · **28** 篇论文解读 · arXiv / TMLR / 期刊 / 专题会议
+**3D生成与编辑** · **29** 篇论文解读 · arXiv / TMLR / 期刊 / 专题会议
 
 📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (17)](../SIGGRAPH/index.md) · [📷 CVPR (24)](../CVPR/index.md) · [🤖 AAAI (4)](../AAAI/index.md) · [🔬 ICLR (8)](../ICLR/index.md) · [🧪 ICML (5)](../ICML/index.md) · [🧠 NeurIPS (11)](../NeurIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (2)](../ECCV/index.md)
 
@@ -143,6 +145,10 @@ item_total: 28
 **[Unique3D: High-Quality and Efficient 3D Mesh Generation from a Single Image](unique3d_high_quality_and_efficient_3d_mesh_generation_from_a_single.md)** : 清华大学与 AVAR Inc. 提出 Unique3D——兼顾高保真度、一致性与效率的单图生 3D 框架：用多视角扩散模型 + 配套法线扩散模型生成多视图图像及其法线图，多级放大策略逐步提升正交多视角分辨率，再用 ISOMER（即时一致网格重建）算法融合颜色与几何先验重建高质量 mesh；30 秒内从单张野外图像生成高保真、带纹理的多样化网格。PSNR 20.06、LPIPS 0.107、F-Score 0.6696 超越 InstantMesh/CRM/Wonder3D，用户研究 Overall Quality 9.02 全面领先。
 
 **[Neural Discrete Representation Learning (VQ-VAE)](neural_discrete_representation_learning_vq_vae.md)** : VQ-VAE 通过两处关键改动把 VAE 改造成**离散表示学习器**：①编码器输出**离散码**（而非连续向量）；②**先验可学习**（而非静态标准正态）。用向量量化（VQ）绕开了 VAE 中"强解码器导致 latent 被忽略"的**后验坍缩**问题。离散 latent 与自回归先验结合后，能高质量生成图像、视频、语音，并做说话人转换与无监督音素学习——证明离散表示既能保住重要特征，又天然适配离散推理/规划。
+
+## 其他
+
+**[AI-Driven Generation of 3D CAD Models: A Survey](ai_driven_generation_of_3d_cad_models_a_survey.md)** : 中科大团队在 CVM 2026 发表的系统综述，按 **CAD 表示 → 输入条件 → 学习模型 → LLM 辅助方法** 四个维度梳理 AI 驱动的 3D CAD 生成全景：从几何表示（点云/mesh/B-Rep）到过程化表示（CSG/命令序列/DSL 代码），从数据驱动方法（VAE/AR/扩散/RL）到 LLM 五大范式（数据构建、提示解析、代码生成、语言理解、多智能体协作），并覆盖装配预测、错误检测与修正、物理驱动仿真等扩展任务。综述归纳了六大挑战（数据稀缺、模型复杂度低、有效性差、缺几何约束、交互弱）与五大展望方向，是目前 AI×CAD 生成领域较完整的一张全景图。
 
 ## 计算机辅助设计与图形学学报
 

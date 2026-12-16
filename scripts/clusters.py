@@ -13,7 +13,7 @@ CLUSTERS = [
         "limitation": "现有综述多按方法/应用切分，缺从「问题出发」的梳理",
         "limitation_label": "存在的不足",
         "papers": ["advances_in_3d_generation", "large_language_models_for_computer_aided",
-                   "data_driven_intelligent_cad_survey"],
+                   "data_driven_intelligent_cad_survey", "ai_driven_generation_of_3d_cad_models_a_survey"],
     },
     {
         "title": "B-rep 直接生成：如何同时保证拓扑有效与几何精确",

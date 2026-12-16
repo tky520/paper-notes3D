@@ -1,18 +1,18 @@
 ---
 title: >-
-  3D生成与编辑 · 105 篇论文解读
+  3D生成与编辑 · 106 篇论文解读
 description: >-
-  105 篇论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，聚焦 3D 生成与编辑。
+  106 篇论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，聚焦 3D 生成与编辑。
 tags:
   - "3D生成与编辑"
   - "论文解读"
   - "论文笔记"
-item_total: 105
+item_total: 106
 ---
 
 # 🧊 3D生成与编辑
 
-**105** 篇论文解读 · 按会议分类
+**106** 篇论文解读 · 按会议分类
 
 ## 📊 会议分布
 
@@ -26,7 +26,7 @@ item_total: 105
 | 🧠 NeurIPS | NeurIPS | 11 | [NeurIPS/index.md](NeurIPS/index.md) |
 | 📹 ICCV | ICCV | 6 | [ICCV/index.md](ICCV/index.md) |
 | 👁️ ECCV | ECCV | 2 | [ECCV/index.md](ECCV/index.md) |
-| 📂 others | arXiv / TMLR / 期刊 / 专题会议 | 28 | [others/index.md](others/index.md) |
+| 📂 others | arXiv / TMLR / 期刊 / 专题会议 | 29 | [others/index.md](others/index.md) |
 
 ## 📂 全部论文
 
@@ -131,8 +131,9 @@ item_total: 105
 - [BrepLLM: Enabling Large Language Models to Understand Boundary Representations](ECCV/brepllm_enabling_large_language_models_to_understand_boundary.md) · ECCV 2026
 - [Pointer-CAD v2: Plan-Then-Construct CAD Generation with Dimension-Aware Parametric Precision](ECCV/pointer_cad_v2_plan_then_construct_cad_generation_with_dimension_aware.md) · ECCV 2026
 
-### 📂 others（28）
+### 📂 others（29）
 
+- [AI-Driven Generation of 3D CAD Models: A Survey](others/ai_driven_generation_of_3d_cad_models_a_survey.md) · 2026
 - [Agentic AI for Conversational Aerodynamic Analysis and Optimization of Airfoils and Wings](others/agentic_ai_for_conversational_aerodynamic_analysis_and_optimization_of.md) · AIAA SciTech 2026
 - [ArtiCAD: Articulated CAD Assembly Design via Multi-Agent Code Generation](others/articad_articulated_cad_assembly_design_via_multi_agent_code_generation.md) · arXiv 2026
 - [AutoRegressive Generation with B-rep Holistic Token Sequence Representation (BrepARG)](others/autoregressive_generation_with_b_rep_holistic_token_sequence.md) · arXiv 2026

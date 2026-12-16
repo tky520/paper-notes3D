@@ -1,8 +1,8 @@
 ---
 title: >-
-  105 篇 3D 生成与编辑顶会论文解读 · 每篇 5 分钟读懂核心思想
+  106 篇 3D 生成与编辑顶会论文解读 · 每篇 5 分钟读懂核心思想
 description: >-
-  105 篇 3D 生成与编辑方向论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，每篇含一句话总结、背景动机、方法详解、实验数据、亮点洞察与局限性分析。
+  106 篇 3D 生成与编辑方向论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，每篇含一句话总结、背景动机、方法详解、实验数据、亮点洞察与局限性分析。
 tags:
   - "3D 生成"
   - "3D 编辑"
@@ -24,7 +24,7 @@ hide:
 <p class="hero-subtitle">B-rep / CAD 生成 · 仿真反馈对齐 · 结构强度优化 · 关节化建模<br>覆盖 SIGGRAPH · CVPR · AAAI · ICLR · ICML · NeurIPS · ICCV · ECCV 等会议<br>持续更新中</p>
 
 <div class="hero-stats">
-<div class="stat"><span class="stat-number">105</span><span class="stat-label">篇笔记</span></div>
+<div class="stat"><span class="stat-number">106</span><span class="stat-label">篇笔记</span></div>
 <div class="stat"><span class="stat-number">8</span><span class="stat-label">个会议</span></div>
 <div class="stat"><span class="stat-number">2012–2027</span><span class="stat-label">年跨度</span></div>
 </div>
@@ -296,12 +296,13 @@ hide:
 
 ### 📂 [others](3D生成与编辑/others/index.md)
 
-<div class="conf-count">28 篇 · arXiv / TMLR / 期刊等</div>
+<div class="conf-count">29 篇 · arXiv / TMLR / 期刊等</div>
 
 <div class="area-groups" markdown>
 <div class="area-group" markdown>
 <div class="area-group-label">2026</div>
 <div class="area-tags" markdown>
+[AI-Driven Generation of…](3D生成与编辑/others/ai_driven_generation_of_3d_cad_models_a_survey.md){ .area-tag }
 [Agentic AI for…](3D生成与编辑/others/agentic_ai_for_conversational_aerodynamic_analysis_and_optimization_of.md){ .area-tag }
 [ArtiCAD](3D生成与编辑/others/articad_articulated_cad_assembly_design_via_multi_agent_code_generation.md){ .area-tag }
 [AutoRegressive…](3D生成与编辑/others/autoregressive_generation_with_b_rep_holistic_token_sequence.md){ .area-tag }
@@ -313,11 +314,10 @@ hide:
 [RLCAD](3D生成与编辑/others/rlcad_reinforcement_learning_training_gym_for_revolution_involved_cad.md){ .area-tag }
 [Sketch2Arti](3D生成与编辑/others/sketch2arti_sketch_based_articulation_modeling_of_cad_objects.md){ .area-tag }
 [TG-Diff](3D生成与编辑/others/tg_diff_coupling_discrete_topology_diffusion_and_topology_conditioned.md){ .area-tag }
-[Text-Image Conditioned…](3D生成与编辑/others/text_image_conditioned_3d_generation_tigon.md){ .area-tag }
 </div>
 </div>
 </div>
-[全部 28 篇 →](3D生成与编辑/others/index.md){ .area-more }
+[全部 29 篇 →](3D生成与编辑/others/index.md){ .area-more }
 
 </div>
 
