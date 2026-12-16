@@ -31,7 +31,7 @@ CLUSTERS = [
         "limitation_label": "存在的不足",
         "papers": ["deepcad_", "text2cad_", "cad_llama_", "text_to_cad_generation_through",
                    "cad_gpt_", "gencad_", "cad_tokenize", "cadmium_", "freecad_", "cadfs_", "img2cadseq_",
-                   "learning_hierarchical_and_geometry_aware", "plan_then_act_"],
+                   "learning_hierarchical_and_geometry_aware", "plan_then_act_", "pointer_cad_v2"],
     },
     {
         "title": "让 LLM 写出能跑、几何正确的 CAD 代码",
@@ -57,7 +57,7 @@ CLUSTERS = [
                    "三是**评价标准从形状相似推进到尺寸精确**：早期只求形似，近两年开始要求参数与尺寸的工程级精确，"
                    "并让生成与多轮编辑统一进同一框架。",
         "papers": ["flexcad_", "geocad_", "cad_editor_", "cad_refiner_", "pointer_cad_unifying",
-                   "pointer_cad_v2", "b_repler_"],
+                   "b_repler_"],
     },
     {
         "title": "逆向工程：照片 / 点云 → 可编辑 CAD",
