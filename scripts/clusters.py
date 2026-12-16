@@ -56,6 +56,8 @@ CLUSTERS = [
                    "保证未编辑部分身份不被破坏。"
                    "三是**评价标准从形状相似推进到尺寸精确**：早期只求形似，近两年开始要求参数与尺寸的工程级精确，"
                    "并让生成与多轮编辑统一进同一框架。",
+        "limitation": "停留在单零件且编辑类型受预设操作集/数据覆盖限制",
+        "limitation_label": "存在的不足",
         "papers": ["flexcad_", "geocad_", "cad_editor_", "cad_refiner_", "pointer_cad_unifying",
                    "b_repler_"],
     },
