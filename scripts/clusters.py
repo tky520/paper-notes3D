@@ -39,7 +39,7 @@ CLUSTERS = [
         "limitation": "数据集稀缺、命令类型/参数种类有限，表达能力受限于预设操作集",
         "limitation_label": "存在的不足",
         "papers": ["deepcad_", "text2cad_", "cad_llama_", "text_to_cad_generation_through",
-                   "cad_gpt_", "gencad_", "cad_tokenize", "cadmium_", "freecad_", "cadfs_", "img2cadseq_",
+                   "cad_gpt_", "gencad_", "cad_tokenize", "cadmium_", "freecad_", "cadfs_",
                    "learning_hierarchical_and_geometry_aware", "plan_then_act_", "pointer_cad_v2",
                    "pointer_cad_unifying", "fusion_360_gallery"],
     },
@@ -77,7 +77,7 @@ CLUSTERS = [
         "limitation": "真实数据缺 CAD 标注、合成到真实的域差距仍难跨；参数解码不可微，端到端优化受限",
         "limitation_label": "存在的不足",
         "papers": ["cadcrafter_", "caddreamer_", "partcad_", "cad_recode_", "brepgaussian_",
-                   "cad_coder_an_open_source"],
+                   "cad_coder_an_open_source", "img2cadseq_"],
     },
     {
         "title": "物理可行性与可用性：让生成结果真的能用",
