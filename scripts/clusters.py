@@ -18,7 +18,7 @@ CLUSTERS = [
                    "autoregressive_generation_with_b_rep", "tg_diff_",
                    "dualbrep_", "autoregressive_b_rep_shape_generation_with_parametric_surfaces_paracad",
                    "flatten_the_complex_", "brepforge_", "stitch_a_shape_",
-                   "pp_brep_", "brepllm_"],
+                   "pp_brep_", "brepllm_", "abc_"],
     },
     {
         "title": "文本 / 多模态 → 参数化 CAD 序列：如何让模型听懂设计意图",
@@ -32,7 +32,7 @@ CLUSTERS = [
         "papers": ["deepcad_", "text2cad_", "cad_llama_", "text_to_cad_generation_through",
                    "cad_gpt_", "gencad_", "cad_tokenize", "cadmium_", "freecad_", "cadfs_", "img2cadseq_",
                    "learning_hierarchical_and_geometry_aware", "plan_then_act_", "pointer_cad_v2",
-                   "pointer_cad_unifying"],
+                   "pointer_cad_unifying", "fusion_360_gallery"],
     },
     {
         "title": "让 LLM 写出能跑、几何正确的 CAD 代码",
@@ -80,7 +80,7 @@ CLUSTERS = [
                    "physcene3d_", "parse_",
                    "stress_relief_", "worst_case_structural", "stochastic_structural", "field_optimization_",
                    "articulate_anything_", "lam_", "particulate_", "instruct_particulate_",
-                   "sketch2arti_", "articad_", "articraft_"],
+                   "sketch2arti_", "articad_", "articraft_", "partnet_"],
     },
     {
         "title": "3D 资产（mesh / 纹理）生成：如何又快又好看",
@@ -90,7 +90,7 @@ CLUSTERS = [
         "limitation_label": "存在的不足",
         "papers": ["richdreamer_", "instantmesh_", "unique3d_", "structured_3d_latents",
                    "hunyuan3d_", "kiss3dgen_", "native_and_compact_structured_latents", "sketchfacegs_",
-                   "text_image_conditioned"],
+                   "text_image_conditioned", "objaverse_"],
     },
 
     {
@@ -103,14 +103,6 @@ CLUSTERS = [
     },
 
 
-    {
-        "title": "数据集与基础设施",
-        "problem": "为 CAD / 3D 生成提供大规模、带语义标注的数据底座。",
-        "summary": "趋势有三条。一是**从人工采集到程序化合成**：早期靠人工整理（ABC、PartNet、Fusion 360 Gallery、Objaverse），近两年转向用 agent 在 CAD 环境里自动合成可执行程序与标注。二是**从几何到设计意图**：从只给 B-rep / mesh，到补上真实人类设计序列与多层级文本描述。三是**规模与操作覆盖同步扩张**：数据量从万级到百万级，操作类型从 sketch+extrude 扩展到布尔/倒角/圆角/放样等真实设计词汇。",
-        "limitation": "现有数据集缺设计意图与构造历史；合成数据与真实分布存在域差距",
-        "limitation_label": "存在的不足",
-        "papers": ["abc_", "partnet_", "fusion_360_gallery", "objaverse_"],
-    },
     {
         "title": "通用基础方法（被上面各方向借用）",
         "problem": "为 3D / CAD 生成提供通用基础能力（序列建模、图文对齐、离散表示、微调与对齐）。",
