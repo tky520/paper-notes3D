@@ -7,6 +7,15 @@ papers 里写的是笔记 slug 的**前缀**（保证唯一即可），build.py 
 
 CLUSTERS = [
     {
+        "title": "综述",
+        "problem": "梳理领域脉络，回答哪些问题已解决、哪些仍是空白。",
+        "summary": "趋势有三条。一是**3D 生成综述**：按「表示 → 生成范式 → 数据集 → 应用 → 开放挑战」梳理。二是**LLM for CAD 综述**：归纳六大应用方向，并梳理评估、数据集与工业映射。三是**数据驱动的智能 CAD 综述**：从数据集、CAD 表示、正逆向工程切入，指出 CAD 与 CAE 协同优化是未来趋势。",
+        "limitation": "现有综述多按方法/应用切分，缺从「问题出发」的梳理",
+        "limitation_label": "存在的不足",
+        "papers": ["advances_in_3d_generation", "large_language_models_for_computer_aided",
+                   "data_driven_intelligent_cad_survey"],
+    },
+    {
         "title": "B-rep 直接生成：如何同时保证拓扑有效与几何精确",
         "problem": "让模型产出精确连续几何的同时满足离散拓扑约束。",
         "summary": "趋势有三条。一是**表示收敛**：从早期分层多结构转向统一表示（单一 token / 单一潜在 / 连续场），减少级联误差与训练推理失配；表示路线也随之分化——有的把离散拓扑写成可微的连续场，有的保留原生参数曲面以维持 CAD 语义与可编辑性。"
@@ -121,13 +130,5 @@ CLUSTERS = [
         "limitation_label": "存在的不足",
         "papers": ["circular_dpo_", "x_mesh_"],
     },
-    {
-        "title": "综述与地图",
-        "problem": "梳理领域脉络，回答哪些问题已解决、哪些仍是空白。",
-        "summary": "趋势有三条。一是**3D 生成综述**：按「表示 → 生成范式 → 数据集 → 应用 → 开放挑战」梳理。二是**LLM for CAD 综述**：归纳六大应用方向，并梳理评估、数据集与工业映射。三是**数据驱动的智能 CAD 综述**：从数据集、CAD 表示、正逆向工程切入，指出 CAD 与 CAE 协同优化是未来趋势。",
-        "limitation": "现有综述多按方法/应用切分，缺从「问题出发」的梳理",
-        "limitation_label": "存在的不足",
-        "papers": ["advances_in_3d_generation", "large_language_models_for_computer_aided",
-                   "data_driven_intelligent_cad_survey"],
-    },
+
 ]
