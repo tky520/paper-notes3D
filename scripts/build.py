@@ -587,7 +587,7 @@ def main():
                        key=lambda x: (int(x["year"] or 0), x["h1"]))
         lines.append("## %d. %s（%d 篇）" % (ci, c["title"], len(items)))
         lines.append("")
-        lines.append("**问题**：%s" % c["problem"])
+        lines.append("**聚焦的问题**：%s" % c["problem"])
         lines.append("")
         lines.append("**演进**：%s" % c["summary"])
         lines.append("")
