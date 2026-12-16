@@ -36,13 +36,11 @@ CLUSTERS = [
     {
         "title": "让 LLM 写出能跑、几何正确的 CAD 代码",
                 "problem": "使用python代码有效地表示复杂的CAD模型。",
-        "summary": "共同解法是「执行—验证—反馈」闭环：CAD-Assistant（工具增强 VLM + FreeCAD 解释器迭代）、"
-                   "Seek-CAD（DeepSeek-R1 的 CoT + 渲染图视觉反馈自精化）、CAD-Coder（SFT + GRPO 几何奖励）、"
-                   "ReCAD（RL 让模型涌现阵列/镜像等复杂操作）、FutureCAD（用自然语言 grounding 到 B-Rep 图元，"
-                   "解决倒角圆角选面问题）、GIFT（把几何反馈自举成训练数据，推理算力降 80%）、"
-                   "CAD-Factory（规划-编码-审查多智能体）、CAD Designer（对话澄清 + 知识库）、"
-                   "RLCAD（RL 训练 Gym）、NURBGen（NURBS 参数化）、Zero-to-CAD（agentic 合成百万级程序）。"
-                   "共识是奖励从「像不像 GT」转向「可执行 + 几何有效」，训练数据从人工标注转向 agent 自合成。",
+        "summary": "趋势有三条。一是**从「一次生成」转向「执行—验证—反馈」闭环**：模型写出的程序由 CAD 内核执行、用几何与视觉反馈发现错误再迭代修正，"
+                   "工具调用、自精化、多智能体分工（规划—编码—审查）都是这一思路的展开。"
+                   "二是**监督信号从「像不像参考形状」转向「可执行 + 几何有效 + 参数精确」**：引入强化学习做几何奖励优化，"
+                   "并让模型在生成时能引用 B-rep 图元（解决倒角圆角等需要选面选边的高级操作）。"
+                   "三是**数据从人工标注转向自动合成**：用 agent 在带反馈的 CAD 环境里自举出大规模可执行程序，替代稀缺的人工标注与构造历史数据。",
         "papers": ["cad_coder_text_to_cad", "cad_assistant_", "seek_cad_", "recad_", "nurbgen_",
                    "towards_high_fidelity_cad_generation", "cad_designer_", "multi_agent_cad_code",
                    "rlcad_", "gift_", "zero_to_cad_", "tracecad_", "multimat_"],
