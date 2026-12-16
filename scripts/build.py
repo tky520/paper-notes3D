@@ -591,6 +591,9 @@ def main():
         lines.append("")
         lines.append("**演进**：%s" % c["summary"])
         lines.append("")
+        if c.get("limitation"):
+            lines.append("**存在的问题**：%s" % c["limitation"])
+            lines.append("")
         lines.append("| 论文 | 会议 | 解决思路 | 存在的问题 |")
         lines.append("|---|---|---|---|")
         for n in items:

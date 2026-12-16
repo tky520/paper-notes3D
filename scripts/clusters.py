@@ -13,6 +13,7 @@ CLUSTERS = [
                    "二是**拓扑合法性的保证位置出现分化**：一派让表示本身保证有效，一派先生成几何再把拓扑交给后处理推导（换取几何自由与可编辑），一派把拓扑与几何解耦、各用最适合的方法——三条路各有代价，不少工作横跨两条。"
                    "三是**目标从「有效率」升级为「生成即可用」**：早期比拼有效率与速度，近两年更关注可微约束、原生 CAD 语义、推理时扩展与跨模态编辑，为后续对齐与下游可用性铺路。"
                    "遗留问题：几乎都在 DeepCAD/ABC 上比较，自由曲面、真实工业件与跨数据集泛化仍是空白。",
+        "limitation": "缺乏参数化构造历史（Construction History）和设计意图语义，导致无法像传统 CAD 建模那样进行基于特征、约束和参数的工程级编辑。",
         "papers": ["solidgen_", "brepgen_", "hola_", "brepgpt_", "brepdiff_", "dtgbrepgen_",
                    "b_rep_distance_functions", "brepgiff_", "autobrep_", "brepvgae_", "hifi_brep_",
                    "autoregressive_generation_with_b_rep", "tg_diff_",
