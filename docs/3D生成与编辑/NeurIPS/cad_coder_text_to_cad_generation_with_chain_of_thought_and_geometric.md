@@ -24,11 +24,13 @@ tags:
 ## 一句话总结
 北航团队把 text-to-CAD 重构为生成 CadQuery 脚本（Python 参数化 CAD 语言，可直接几何验证、词汇丰富、易与 LLM 结合），用两阶段管线——监督微调（SFT）+ GRPO 强化学习（CAD 专用奖励 = Chamfer 几何奖励 + 格式奖励）——并引入思维链规划，配套 110K 文本-CadQuery-3D 三元组 + 1.5K CoT 样本数据，推进 text-to-CAD SOTA。
 
-## 背景与动机
+## 研究背景与动机
+**领域现状与现有痛点**：
 把 CAD 表示为预定义命令序列、把 text-to-CAD 当机器翻译自回归预测 token 的做法有局限：命令序列的有效性难验证、操作种类有限（多限 sketch+extrude）、难解释难编辑。作者改用 CadQuery（Python 参数化 CAD 脚本）作目标表示：可执行的几何验证、丰富建模词汇、语义化函数式构造更易读、且能借 LLM 的代码生成能力。但难点在于 CadQuery 要求"语法正确 + 几何合理"双重约束，纯 SFT 无法保证几何正确。
 
-## 核心问题
+**核心问题与本文思路**：
 如何让 LLM 可靠生成既语法正确又几何精确、复杂多样的 CadQuery CAD 模型？
+
 
 ## 方法详解
 
@@ -57,11 +59,19 @@ SFT 打底 → GRPO 用可验证的几何/格式奖励强化，CoT 增强推理�
 
 大量实验显示生成多样、有效、复杂 CAD，达 SOTA。
 
-### 要点
+### 主实验
+
+（详见下方表格与数据。）
+
+### 消融实验
+
+（本地笔记未记录具体消融数据。）
+
+### 关键发现
 - GRPO + 可验证几何奖励是提升几何保真的关键。
 - CoT 规划提升复杂模型的推理与生成质量。
 
-## 亮点 / 我学到了什么
+## 亮点与洞察
 - **可验证奖励驱动的 RL**：Chamfer Distance 是可执行计算的客观奖励——这与我用 FEA 结构强度作奖励做 DPO/RL 的思路**完全同构**。
 - **CadQuery 代码作为表示**：兼顾可验证性 + LLM 代码先验，比专用 token 更优。
 - **GRPO 用于 CAD**：把大模型 RL（GRPO）引入 CAD 生成，是前沿范式。
@@ -72,7 +82,7 @@ SFT 打底 → GRPO 用可验证的几何/格式奖励强化，CoT 增强推理�
 - CoT 数据规模较小（1.5K）。
 - 复杂装配、自由曲面仍挑战。
 
-## 与相关工作的对比
+## 相关工作与启发
 - **vs CADFusion**：CADFusion 用视觉反馈交替训练，CAD-Coder 用 GRPO + Chamfer/格式奖励 + CoT，都属 RL/反馈范式但信号不同。
 - **vs CAD-Coder(MIT/ASME)**：同名不同工作，MIT 版是开源 VLM 微调，这版（北航）强调 GRPO+几何奖励+CoT。
 - **vs DPO 类**：都依赖可验证偏好/奖励信号。
@@ -85,7 +95,7 @@ SFT 打底 → GRPO 用可验证的几何/格式奖励强化，CoT 增强推理�
 - 新颖性: ⭐⭐⭐⭐⭐ GRPO+几何奖励+CoT 用于 text-to-CAD
 - 实验充分度: ⭐⭐⭐⭐ 大数据+SOTA对比
 - 写作质量: ⭐⭐⭐⭐ NeurIPS 标准
-- 对我的价值: ⭐⭐⭐⭐⭐ 可验证奖励RL与我的结构DPO直接同构
+- 价值: ⭐⭐⭐⭐⭐ 可验证奖励RL与我的结构DPO直接同构
 
 ## 相关论文
 - [\[ICML 2025\] CADFusion: Text-to-CAD via Visual Feedback](../ICML/text_to_cad_generation_through_infusing_visual_feedback_in_large.md)

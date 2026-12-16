@@ -25,13 +25,15 @@ tags:
 ## 一句话总结
 Simon Fraser University、Autodesk 与 Wayve 提出 BR-DF——一种全新的 B-Rep 几何表示：用**有符号距离函数（SDF）**编码 CAD 模型的表面网格几何，用**逐面无符号距离函数（UDF）**编码 B-Rep 的顶点、边、面及拓扑信息；扩展的 Marching Cubes 算法能**恒定地**（never fails）把 BR-DF 直接转换成水密 faceted B-Rep；利用其体积特性，用 3D U-Net 多分支潜在扩散联合生成 SDF 与逐面 UDF。在 DeepCAD/ABC 上生成质量对标 SOTA，同时达成前所未有的 **100% B-Rep 生成成功率**。
 
-## 背景与动机
+## 研究背景与动机
+**领域现状与现有痛点**：
 体积距离函数（SDF + Marching Cubes）是几何处理的基础，在深度学习时代仍是 3D 重建/生成的核心。CAD 实体建模要求水密性，SDF 天然保证水密表示——是表示 CAD B-Rep 的有吸引力选择。
 
 但现有 B-Rep 生成方法（自回归、树结构扩散）的成功率远非 100%（常在 40-70%），拓扑有效性是主要瓶颈。BR-DF 想利用 SDF 的"天然水密"特性 + UDF 编码拓扑，实现"从不失败"的 B-Rep 生成。
 
-## 核心问题
+**核心问题与本文思路**：
 如何用体积距离函数完整表示 B-Rep 的几何（面）与拓扑（顶点/边/面连接）？如何让生成模型可靠地产生 100% 有效的 B-Rep？
+
 
 ## 方法详解
 
@@ -49,7 +51,7 @@ Simon Fraser University、Autodesk 与 Wayve 提出 BR-DF——一种全新的 B
 3. **体积表示的生成便利**：作为体积网格上的标量函数集合，可直接用 3D U-Net 扩散生成——无需处理不规则图结构。
 4. **多分支潜在扩散**：3D U-Net backbone 联合生成 SDF 与逐面 UDF。
 
-### 训练/推理
+### 损失函数 / 训练策略
 在 DeepCAD/ABC 数据上训练；推理时生成 BR-DF → 扩展 Marching Cubes 转 faceted B-Rep → （可选）转精确 B-Rep。
 
 ## 实验关键数据
@@ -74,13 +76,21 @@ Simon Fraser University、Autodesk 与 Wayve 提出 BR-DF——一种全新的 B
 
 **bbox 消融**：Pred(COV 73.7/Valid 100) vs w/o bbox(COV 66.1) vs GT bbox(COV 75.8)——bbox 条件对生成质量重要。
 
-### 要点
+### 主实验
+
+（详见下方表格与数据。）
+
+### 消融实验
+
+（本地笔记未记录具体消融数据。）
+
+### 关键发现
 - **100% 有效率**：无论 DeepCAD/ABC，生成成功率恒定 100%——前所未有的可靠性。
 - 生成质量对标 SOTA：COV 73.7、MMD 1.09 与 BRepGen 相当（略低），但有效性碾压。
 - 重建 IR 0%、STR 100%，CD 更低——体积表示的重建极可靠。
 - bbox 条件影响明显（COV 73.7 vs 66.1）。
 
-## 亮点 / 我学到了什么
+## 亮点与洞察
 - **"用体积表示换拓扑可靠性"**：把不规则 B-Rep 转成规则体积网格上的标量场，换来"转换从不失败"——用表示的规整性换取生成的可靠性，是极务实的权衡。
 - **SDF 天然水密 = 工程可用性的免费保障**：SDF 的零等值面天然闭合，彻底解决 B-Rep 生成中最头疼的有效性/水密性问题——选对表示，难题自动消解。
 - **UDF 编码拓扑的巧思**：用逐面 UDF 的最小值共享关系定义面/边/顶点（2 个共享=边，3 个共享=顶点）——把拓扑关系转化为标量场的比较，非常优雅。
@@ -92,7 +102,7 @@ Simon Fraser University、Autodesk 与 Wayve 提出 BR-DF——一种全新的 B
 - COV/MMD 略逊 BRepGen，质量并非绝对最优——可靠性与质量的权衡。
 - 逐面 UDF 随面数 F 增长，大规模模型的内存/计算开销大。
 
-## 与相关工作的对比
+## 相关工作与启发
 - **vs BRepGen/SolidGen/DeepCAD**：BR-DF 有效性 100% 碾压（62.9/60.3/46.1），质量相当。
 - **vs HoLa（整体表示）**：HoLa Val 82.68%（DeepCAD），BR-DF 100%——体积表示在可靠性上更彻底。
 - **vs BrepGPT**：BrepGPT COV 79.32 更高但 Valid 83.9%，BR-DF 反之——质量 vs 可靠性的取舍。
@@ -105,7 +115,7 @@ BR-DF 用「SDF 编码几何 + 逐面 UDF 编码拓扑」表示 B-rep，还能�
 - 新颖性: ⭐⭐⭐⭐⭐ BR-DF 表示 + 从不失败的 Marching Cubes 转换 + 100% 成功率
 - 实验充分度: ⭐⭐⭐⭐ 生成 + 重建 + 消融 + 多数据集（质量指标略简）
 - 写作质量: ⭐⭐⭐⭐ arXiv 论文，表示阐述清晰
-- 对我的价值: ⭐⭐⭐⭐⭐ 100% 水密 + 体积表示 + FEA 亲和，直击我的可网格化链路
+- 价值: ⭐⭐⭐⭐⭐ 100% 水密 + 体积表示 + FEA 亲和，直击我的可网格化链路
 
 ## 相关论文
 - [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](../SIGGRAPH/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)

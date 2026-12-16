@@ -26,11 +26,13 @@ tags:
 ## 一句话总结
 Particulate 是**首个前馈式 3D 关节化模型**：核心 Part Articulation Transformer 从静态 3D mesh 一次前向推断全部关节的 3D 部件分割、运动学结构与运动约束，**秒级完成**（对比需要逐物体优化的 10 分钟级方法）；能处理 AI 生成资产，配合 image-to-3D 实现"单张（真实或合成）图像 → 关节化 3D 对象"；同时提出更有挑战的新 benchmark 与更贴合人类偏好的评测协议。Lightwheel gIoU 0.183（mIoU 0.430）、PartNet-Mobility gIoU 0.879（mIoU 0.883），全面超越 SINGAPO、Articulate AnyMesh 等。
 
-## 背景与动机
+## 研究背景与动机
+**领域现状与现有痛点**：
 多数物体不仅由形状定义，还由**运动/形变能力**定义（柜门与抽屉通过铰链/滑轨做旋转/平移）。人类能毫不费力理解关节结构，机器人操作与数字孪生也需要这种能力。问题设定：**从单个静态 3D mesh 估计关节化结构**。先前工作靠程序化生成（难扩展到长尾真实物体）或少量类别的学习方法（依赖已知运动学先验、靠部件检索拼装）。作者认为：既然 3D 生成模型已能产出高保真几何，那么专注"给已有 mesh 加关节"这一互补任务，就能借力生成器实现一站式关节化资产创建。
 
-## 核心问题
+**核心问题与本文思路**：
 如何从任意静态 3D mesh（含 AI 生成的），**单次前向、秒级**地推断完整关节化结构（部件分割 + 运动学结构 + 运动参数），并泛化到训练外类别？
+
 
 ## 方法详解
 
@@ -88,7 +90,7 @@ Particulate 是**首个前馈式 3D 关节化模型**：核心 Part Articulation
 
 > 完整数据（PM+GRS）+ 轴过参数化 + Part-Field 最强——数据多样性最关键。
 
-## 亮点 / 我学到了什么
+## 亮点与洞察
 - **"前馈化"是效率革命的通用套路**：把需要逐样本优化的任务（关节估计、FEA 反演）改为一次前向——与 DSO 把 test-time 优化改为训练对齐是同一思路。
 - **"给生成器做下游"的定位**：不重复造生成器，而是做生成器的互补模块——借力 3D 生成快速进步，站位聪明。
 - **点云作为通用接口**：类别无关、对任意 mesh 可用——表示选择决定泛化边界。
@@ -99,7 +101,7 @@ Particulate 是**首个前馈式 3D 关节化模型**：核心 Part Articulation
 - 依赖训练数据覆盖，长尾类别泛化受限（后续工作用 15 万异构数据缓解）。
 - 只做关节化分析，不涉及物理属性（后续 PhysX/PhysForge 补这一维度）。
 
-## 与相关工作的对比
+## 相关工作与启发
 - **vs 优化类方法（Kinematify/FreeAr3D，10–20 min）**：PART 秒级，快 60–120 倍。
 - **vs SINGAPO**：PART 在 Lightwheel/PartNet 上全面领先。
 - **vs Articulate AnyMesh**：同为 10 秒级，PART 精度更高。
@@ -113,7 +115,7 @@ Particulate 是首个前馈关节化模型，一次前向从静态 mesh 推断�
 - 新颖性: ⭐⭐⭐⭐⭐ 首个前馈式通用关节化模型，秒级推理
 - 实验充分度: ⭐⭐⭐⭐⭐ 多数据集 + 效率对比 + 消融 + 新 benchmark
 - 写作质量: ⭐⭐⭐⭐ CVPR 2026，同团队清晰风格
-- 对我的价值: ⭐⭐⭐⭐ 前馈化范式与"下游模块"定位，对 FEA 代理与 DSO-v2 架构有借鉴
+- 价值: ⭐⭐⭐⭐ 前馈化范式与"下游模块"定位，对 FEA 代理与 DSO-v2 架构有借鉴
 
 ## 相关论文
 - [\[NeurIPS 2026\] Instruct-Particulate: Scaling Articulation with Kinematic Control（续作）](../NeurIPS/instruct_particulate_scaling_feed_forward_3d_object_articulation_with.md)

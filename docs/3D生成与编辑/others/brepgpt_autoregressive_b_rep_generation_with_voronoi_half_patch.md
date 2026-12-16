@@ -26,13 +26,15 @@ tags:
 ## 一句话总结
 中科院自动化所与 KAUST 提出 BrepGPT——针对 B-rep 几何与拓扑紧耦合导致现有方法依赖级联多阶段网络（误差累积、计算低效）的问题，提出**单阶段自回归框架**：核心创新 Voronoi Half-Patch（VHP）表示，把 B-rep 分解为统一局部单元（把几何分配给最近的半边并采样其下一点），在单一格式中统一几何属性与拓扑关系（无需多结构层级的不同编码）；用双 VQ-VAE 把顶点拓扑与 VHP 编码为紧凑的顶点级 token，decoder-only Transformer 自回归预测并解码为完整 B-rep。DeepCAD 上 COV 79.32%、MMD 0.960、JSD 0.840 全面 SOTA，且支持类别/点云/文本/图像条件生成及补全、插值。
 
-## 背景与动机
+## 研究背景与动机
+**领域现状与现有痛点**：
 B-rep 是现代 CAD 的事实标准，但几何与拓扑元素的 intricate coupling 迫使现有生成方法依赖级联多阶段网络：SolidGen 按顶点→曲线→面逐步生成，BRepGen 先面后曲线再拓扑树——多阶段导致误差累积与计算低效。层级表示需要为不同结构级别设计多种不同编码，复杂且脆弱。
 
 BrepGPT 想用单一统一的局部单元格式，把几何与拓扑放在一起，用单阶段自回归（GPT 式）生成，避免级联的误差累积。
 
-## 核心问题
+**核心问题与本文思路**：
 如何为 B-rep 设计统一局部单元表示，把几何属性与拓扑关系编码进单一格式？如何在此基础上用单阶段自回归 Transformer 高效生成高质量 B-rep？
+
 
 ## 方法详解
 
@@ -70,13 +72,21 @@ VQ-VAE 学习离散表示（codebook size 1024–8192，多 quantizer 提升重�
 
 **token 顺序消融（Vertex-based / Coordinate-first / Topology-first）**：Vertex-based COV 79.32/MMD 0.960/Valid 83.90，三种顺序差异不大。
 
-### 要点
+### 主实验
+
+（详见下方表格与数据。）
+
+### 消融实验
+
+（本地笔记未记录具体消融数据。）
+
+### 关键发现
 - COV 79.32%（DeepCAD）、MMD 0.960、JSD 0.840，全面超越 BRepGen/DTGBrepGen/DeepCAD。
 - 单阶段自回归避免级联误差，复杂模型（多顶点）上优势保持。
 - 多 quantizer 使 VQ-VAE 重建从 95.88% 提升到 99.99%——紧凑表示几乎无损。
 - 支持多模态条件（类别/点云/文本/图像）+ 补全/插值，通用性强。
 
-## 亮点 / 我学到了什么
+## 亮点与洞察
 - **"统一局部单元"消除层级复杂度**：VHP 用一个格式表达几何+拓扑，避免了为不同结构层设计不同编码——找到正确的"原子单元"是简化整个系统的关键。
 - **单阶段 > 级联**：GPT 式自回归一次生成，避免 SolidGen/BRepGen 的多阶段误差累积——架构越简单，误差传播越少。
 - **VQ-VAE 实现紧凑无损编码**：双 VQ-VAE + 多 quantizer 把 B-rep 压成 token 且重建 99.99%——"离散化 + GPT"的成功范式（类似 CAD-Tokenizer 的思路迁移到 B-rep）。
@@ -88,7 +98,7 @@ VQ-VAE 学习离散表示（codebook size 1024–8192，多 quantizer 提升重�
 - VQ-VAE 量化可能损失极精细几何（虽有 99.99% 重建率）。
 - VHP 对自由曲面/复杂拓扑的扩展性未充分验证。
 
-## 与相关工作的对比
+## 相关工作与启发
 - **vs SolidGen（逐步指针）**：BrepGPT 单阶段自回归，避免逐步生成的误差累积。
 - **vs BRepGen（扩散+树）**：COV 79.32 vs 73.87、JSD 0.840 vs 1.286，统一表示 + 单阶段更优。
 - **vs DTGBrepGen（拓扑几何解耦）**：COV/MMD/JSD 全面领先，但 Valid 83.9% 略低于 DTGBrepGen 90.5%。
@@ -102,7 +112,7 @@ BrepGPT 用 Voronoi Half-Patch 把 B-rep 拆成统一局部单元、在单一格
 - 新颖性: ⭐⭐⭐⭐⭐ Voronoi Half-Patch 统一表示 + 单阶段自回归 B-rep 生成
 - 实验充分度: ⭐⭐⭐⭐⭐ 多数据集 + 复杂模型 + VQ-VAE 消融 + token 顺序消融 + 多条件
 - 写作质量: ⭐⭐⭐⭐ TOG 标准，VHP 概念清晰
-- 对我的价值: ⭐⭐⭐⭐ 高覆盖 B-rep + 紧凑表示 + 单阶段，契合我的家具生成与数据 pipeline
+- 价值: ⭐⭐⭐⭐ 高覆盖 B-rep + 紧凑表示 + 单阶段，契合我的家具生成与数据 pipeline
 
 ## 相关论文
 - [\[TOG 2025\] HoLa: B-Rep Generation using Holistic Latent Representation](../SIGGRAPH/hola_b_rep_generation_using_a_holistic_latent_representation.md)

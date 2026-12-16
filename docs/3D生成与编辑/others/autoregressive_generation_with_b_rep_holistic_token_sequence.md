@@ -25,7 +25,8 @@ tags:
 ## 一句话总结
 西北工业大学与 NUS 提出 BrepARG——**首个**把 B-rep 几何与拓扑编码为**整体 token 序列**、用自回归架构生成的方法：3 类 token（几何 token 由 VQ-VAE 编码 UV 采样、位置 token 由均匀标量量化编码包围盒、面索引 token 显式表拓扑），层级化构建序列（几何块→块排序→整体序列）后用 decoder-only Transformer + causal masking 做 next-token prediction；DeepCAD 上 COV 75.45%、MMD 0.89、Valid 87.60% 全面 SOTA，推理仅 1.5s（BRepGen 8.4s），验证了整体 token 序列表示 B-rep 的可行性。
 
-## 背景与动机
+## 研究背景与动机
+**领域现状与现有痛点**：
 现有 B-rep 表示与生成方法依赖图表示，把几何与拓扑通过解耦计算管道分离，无法显示用序列生成框架（如性能卓越的 Transformer）。现有方法的不足：
 - 分阶段学习（分别建模几何与拓扑）或多组件架构 → 表示碎片化、模型复杂；
 - 图形式约束了需要序列输入的高效 Transformer 架构；
@@ -33,8 +34,9 @@ tags:
 
 BrepARG 想把 B-rep 的完整几何与拓扑编码为**单一 token 序列**，直接自回归建模——像 GPT 生成文本一样生成 B-rep。
 
-## 核心问题
+**核心问题与本文思路**：
 如何把异质的 B-rep（参数化面/边/顶点 + 层级拓扑依赖）完整编码为单一 token 序列？如何用自回归 Transformer 在此序列上生成高质量 B-rep？
+
 
 ## 方法详解
 
@@ -51,7 +53,7 @@ B-rep → 整体 token 化 + 序列构建 → 自回归模型 next-token 预测 
 4. **序列顺序消融**：对比 RAND/ZYX/DEG-A/SS/BFS 等排序，"Ours"排序最优（Valid 87.60%）——序列顺序影响生成质量。
 5. **高效推理**：1.5s（vs BRepGen 8.4s、DTGBrepGen 3.6s），训练 1.2 天（vs BRepGen 7.5 天）。
 
-### 训练/推理
+### 损失函数 / 训练策略
 VQ-VAE 学几何 token；均匀标量量化编码位置；Transformer 自回归训练；推理时生成 token 序列 → detokenize。
 
 ## 实验关键数据
@@ -81,13 +83,21 @@ VQ-VAE 学几何 token；均匀标量量化编码位置；Transformer 自回归�
 
 **温度 p 消融**：p=0.9 时 COV 75.45/Valid 87.60（平衡）；p 降低 Valid 升到 90.25% 但 COV 降到 63.50。
 
-### 要点
+### 主实验
+
+（详见下方表格与数据。）
+
+### 消融实验
+
+（本地笔记未记录具体消融数据。）
+
+### 关键发现
 - 全面 SOTA：COV 75.45、MMD 0.89、Valid 87.60%，超 DTGBrepGen/BRepGen/BRepDiff。
 - 效率极高：推理 1.5s（最快）、训练 1.2 天（最短）。
 - Novel/Unique 99.82/99.80，多样性与新颖性最高。
 - 序列顺序设计关键（87.60% vs RAND 67.92%）。
 
-## 亮点 / 我学到了什么
+## 亮点与洞察
 - **"整体 token 序列"的可行性验证**：首次证明 B-rep 这种异质结构可以用单一 token 序列 + 自回归生成——打开了 GPT 范式用于 CAD 的大门，是表示统一的重要突破。
 - **3 类 token 的职责分离**：几何（VQ-VAE）、位置（标量量化）、拓扑（面索引）各有专门编码——统一序列内部的模块化设计。
 - **序列顺序也是设计维度**：不同排序导致 Valid 从 67.92% 到 87.60%——序列表示中"顺序"承载结构信息，需精心设计。
@@ -99,7 +109,7 @@ VQ-VAE 学几何 token；均匀标量量化编码位置；Transformer 自回归�
 - 面索引 token 对极复杂拓扑（多面共享）的表达能力未充分验证。
 - 整体序列长度随模型复杂度增长，极大型 B-rep 的扩展性待验证。
 
-## 与相关工作的对比
+## 相关工作与启发
 - **vs DTGBrepGen（解耦）**：COV/MMD/Valid 全面超越，且训练推理更快。
 - **vs BRepGen**：COV 75.45 vs 72.38、Valid 87.60 vs 68.23、推理快 5.6 倍。
 - **vs AutoBrep（同为统一 token 自回归）**：BrepARG 用 3 类 token + 均匀量化，AutoBrep 用 FSQ——不同量化与序列构建策略。
@@ -113,7 +123,7 @@ BrepARG 把 B-rep 几何与拓扑编码成「整体 token 序列」用自回归�
 - 新颖性: ⭐⭐⭐⭐⭐ 首个整体 token 序列表示 + 自回归 B-rep 生成
 - 实验充分度: ⭐⭐⭐⭐⭐ 多数据集 + 序列顺序消融 + 温度消融 + 效率对比
 - 写作质量: ⭐⭐⭐⭐ arXiv 论文，表示设计清晰
-- 对我的价值: ⭐⭐⭐⭐⭐ 高 Valid + 快推理 + 统一表示，契合我的家具候选生成与数据 pipeline
+- 价值: ⭐⭐⭐⭐⭐ 高 Valid + 快推理 + 统一表示，契合我的家具候选生成与数据 pipeline
 
 ## 相关论文
 - [\[SIGGRAPH Asia 2025\] AutoBrep: Autoregressive B-Rep Generation](../SIGGRAPH/autobrep_autoregressive_b_rep_generation_with_unified_topology_and.md)

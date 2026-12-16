@@ -24,11 +24,13 @@ tags:
 ## 一句话总结
 浙江大学与微软研究院提出 FlexCAD——用微调 LLM 实现跨所有 CAD 构建层级（sketch-extrusion、extrusion、sketch、face、loop、curve）的统一可控生成：把 CAD 表示为结构化文本（每层抽象为 token 序列），提出层级感知 mask 策略（训练时 mask 某层级字段让 LLM 预测），一个模型即可按用户意图在任意粒度编辑 CAD，生成质量与可控性均优。
 
-## 背景与动机
+## 研究背景与动机
+**领域现状与现有痛点**：
 可控 CAD 生成（按用户意图生成）是实际应用关键，但已有工作可控性有限、且不同控制类型需不同模型。SkexGen、Hnc-cad 用解耦 codebook 提供有限控制——每个 codebook 编码一个层级，无法选特定 sketch 修改，也处理不了 face/loop 等细粒度层级。需要一个统一模型支持所有构建层级的可控生成。
 
-## 核心问题
+**核心问题与本文思路**：
 如何用单一模型实现 CAD 所有构建层级（从粗粒度 sketch-extrusion 到细粒度 curve）的统一可控生成与编辑？
+
 
 ## 方法详解
 
@@ -54,11 +56,19 @@ CAD 模型 → 结构化文本（层级 token 序列）→ 层级感知 mask + L
 
 在公开数据集上，生成质量与可控性均优于 SkexGen、Hnc-cad 等。
 
-### 要点
+### 主实验
+
+（详见下方表格与数据。）
+
+### 消融实验
+
+（本地笔记未记录具体消融数据。）
+
+### 关键发现
 - 层级感知 mask 让一个模型覆盖所有粒度，无需为每个控制类型训单独模型。
 - 结构化文本表示让 LLM 能理解 CAD 层级结构。
 
-## 亮点 / 我学到了什么
+## 亮点与洞察
 - **Mask 即控制**：把"可控生成"统一为"mask 预测"——想改哪里就 mask 哪里，优雅地用一个模型覆盖所有编辑粒度，是极简而强大的设计。
 - **层级感知字段的灵活设定**：同一套机制，通过改变 mask 字段范围适配不同层级，思想类似 BERT 的 MLM 但用到 CAD 结构化数据上。
 - **LLM 作为统一生成引擎**：微调 LLM 处理结构化 CAD 文本，继承其序列建模与先验能力。
@@ -69,7 +79,7 @@ CAD 模型 → 结构化文本（层级 token 序列）→ 层级感知 mask + L
 - mask 预测需要准确的层级标注。
 - 生成精度与工程约束对齐仍有空间。
 
-## 与相关工作的对比
+## 相关工作与启发
 - **vs SkexGen/Hnc-cad**：那些用解耦 codebook 提供有限控制且需不同模型，FlexCAD 用统一 mask 覆盖全层级。
 - **vs CAD-Llama**：CAD-Llama 用 SPCC + 指令微调做文本生成，FlexCAD 用层级 mask 做可控编辑，都微调 LLM 但目标不同。
 - **vs DeepCAD**：DeepCAD 无控制（随机生成），FlexCAD 全粒度可控。
@@ -83,7 +93,7 @@ CAD 模型 → 结构化文本（层级 token 序列）→ 层级感知 mask + L
 - 新颖性: ⭐⭐⭐⭐⭐ 层级感知mask统一全粒度可控生成
 - 实验充分度: ⭐⭐⭐⭐ 多层级可控性+生成质量评估
 - 写作质量: ⭐⭐⭐⭐ ICLR 标准，图示例清晰
-- 对我的价值: ⭐⭐⭐⭐⭐ "mask即编辑"对局部结构优化强启发
+- 价值: ⭐⭐⭐⭐⭐ "mask即编辑"对局部结构优化强启发
 
 ## 相关论文
 - [\[CVPR 2025\] CAD-Llama: Leveraging LLMs for Parametric CAD Generation](../CVPR/cad_llama_leveraging_large_language_models_for_computer_aided_design.md)

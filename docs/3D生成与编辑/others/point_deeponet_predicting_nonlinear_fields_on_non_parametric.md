@@ -27,11 +27,13 @@ tags:
 ## 一句话总结
 Point-DeepONet 把 **PointNet 嵌入 DeepONet 算子学习框架**：用 PointNet 从原始点云学几何表示（**免手动参数化**，可处理任意非参数 3D 几何），再把几何 embedding 与载荷条件在 DeepONet 中协同融合，预测三维**位移场与 von Mises 应力场**。在大规模数据集上位移 R² 达 **0.987**、应力 R² 达 **0.923**；对未见过的随机载荷方向仍保持高精度；推理约 **3 秒** vs 非线性 FEA ~19.32 分钟（**约 400 倍加速**），500 次评估摊销时间从 161 小时降到 0.42 小时（**383×**）。
 
-## 背景与动机
+## 研究背景与动机
+**领域现状与现有痛点**：
 非线性结构分析（材料非线性 + 复杂 3D 几何 + 变边界条件）需要大量 FEM 计算，限制其在设计优化、实时控制、不确定性量化中的应用。传统 NN 代理有两个硬伤：①多为规则网格/有限参数范围预测，难处理**非结构化网格与非参数几何**；②载荷/边界/几何稍有变化就要重新训练或迁移学习。作者的目标是一个能处理**任意几何 + 可变载荷**且高保真、可扩展的代理模型。
 
-## 核心问题
+**核心问题与本文思路**：
 如何从原始点云（免参数化）与可变载荷条件，学习到高保真的**全场**（位移 + 应力）预测算子，并对未见几何/载荷方向泛化，同时比非线性 FEA 快数百倍？
+
 
 ## 方法详解
 
@@ -98,7 +100,7 @@ Point-DeepONet 把 **PointNet 嵌入 DeepONet 算子学习框架**：用 PointNe
 - SIREN vs SiLU：R² 0.934 vs 0.905（SIREN 胜）；
 - 融合方式：element-wise multiplication 0.934 > dot product 0.912。
 
-## 亮点 / 我学到了什么
+## 亮点与洞察
 - **算子学习 = 学"求解器"而非学"单个解"**：DeepONet 学的是从几何/载荷到场的映射算子，因此对**新几何、新载荷**都能预测——这是比普通 surrogate 更本质的泛化。
 - **PointNet 解决非参数几何**：点云表示免参数化，直接对接 CAD/3D 生成的输出——非常适配"生成模型 + 仿真代理"的 pipeline。
 - **摊销视角看成本**：一次性 966h 数据生成看似昂贵，但重复评估 383× 加速——只要评估次数够多就值。这对我的 DPO 数据 pipeline 是关键决策依据。
@@ -111,7 +113,7 @@ Point-DeepONet 把 **PointNet 嵌入 DeepONet 算子学习框架**：用 PointNe
 - 非线性材料行为的泛化未充分验证。
 - SDF 预处理虽一次性，但对每几何仍需 45 秒。
 
-## 与相关工作的对比
+## 相关工作与启发
 - **vs CNN/PointNet/GNN 代理**：这些难处理变载荷或高分辨率；Point-DeepONet 全支持。
 - **vs DeepONet/Geom-DeepONet**：后者不支持非参数几何（需参数化）；Point-DeepONet 用 PointNet 解决。
 - **vs FNO**：FNO 依赖规则网格；点云版更灵活。
@@ -125,7 +127,7 @@ Point-DeepONet 用 PointNet 编码免参数化点云几何、预测位移与应�
 - 新颖性: ⭐⭐⭐⭐⭐ PointNet+DeepONet 解决非参数几何+变载荷的算子学习，工程价值高
 - 实验充分度: ⭐⭐⭐⭐⭐ 多方法对比 + 多载荷方向 + 消融 + 摊销分析
 - 写作质量: ⭐⭐⭐⭐ Neural Networks 2026，问题定位与效率分析清晰
-- 对我的价值: ⭐⭐⭐⭐⭐⭐ 直击我 FEA 打分瓶颈，建议优先复现作为 DSO-v2 加速器
+- 价值: ⭐⭐⭐⭐⭐⭐ 直击我 FEA 打分瓶颈，建议优先复现作为 DSO-v2 加速器
 
 ## 相关论文
 - [\[CVPR 2026\] AeroAgent: Vision-Physics-Decision with CFD Surrogate](../CVPR/aeroagent_a_vision_physics_decision_framework_for_aerodynamic_vehicle.md)

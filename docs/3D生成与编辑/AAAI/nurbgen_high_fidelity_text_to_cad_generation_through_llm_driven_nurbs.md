@@ -24,11 +24,13 @@ tags:
 ## 一句话总结
 DFKI 提出 NURBGen——首个用非均匀有理 B 样条（NURBS）从文本直接生成高保真 3D CAD 的框架：微调 LLM 把自由文本翻译为含 NURBS 曲面参数（控制点、节点向量、次数、有理权重）的 JSON，用 Python 直接转 B-Rep；提出混合表示（未修剪 NURBS + 解析基元）稳健处理修剪曲面/退化区域并降低 token 复杂度；构建 partABC 子集并自动标注，几何保真与尺寸精度超以往方法。
 
-## 背景与动机
+## 研究背景与动机
+**领域现状与现有痛点**：
 从自然语言生成可编辑 3D CAD 仍有挑战：已有系统要么输出 mesh，要么依赖稀缺的设计历史数据。几乎所有 text-to-CAD 方法都基于设计历史表示（sketch + 拉伸等操作序列），表达能力受限、难覆盖自由曲面。作者想直接用 NURBS（CAD 工业中表达自由曲面的标准）来生成高保真 CAD。
 
-## 核心问题
+**核心问题与本文思路**：
 如何让 LLM 从文本生成由 NURBS 曲面构成的高保真、可编辑 B-Rep CAD，同时处理修剪曲面/退化区域并控制 token 复杂度？
+
 
 ## 方法详解
 
@@ -55,11 +57,19 @@ DFKI 提出 NURBGen——首个用非均匀有理 B 样条（NURBS）从文本�
 
 在多种 prompt 上超以往方法（几何保真与尺寸精度，专家评估确认）。
 
-### 要点
+### 主实验
+
+（详见下方表格与数据。）
+
+### 消融实验
+
+（本地笔记未记录具体消融数据。）
+
+### 关键发现
 - 混合表示是处理修剪曲面/降 token 复杂度的关键。
 - NURBS 直接生成实现高保真自由曲面 CAD。
 
-## 亮点 / 我学到了什么
+## 亮点与洞察
 - **直接用 NURBS 的高保真路线**：区别于 sketch-extrude 序列，NURBS 能表达复杂自由曲面——这是 text-to-CAD 保真度的重要突破。
 - **混合表示权衡 expressiveness 与效率**：纯 NURBS token 太长，混合解析基元降复杂度又保稳健——很实际的工程折中。
 - **从 ABC 挖组件数据（partABC）**：把大 B-Rep 数据集拆成单组件并自动标注，扩充训练数据。
@@ -70,7 +80,7 @@ DFKI 提出 NURBGen——首个用非均匀有理 B 样条（NURBS）从文本�
 - NURBS 参数长，复杂模型 token 开销大。
 - 装配体、多组件场景未充分验证。
 
-## 与相关工作的对比
+## 相关工作与启发
 - **vs sketch-extrude 方法（CAD-Llama/Text2CAD）**：NURBGen 用 NURBS 直接生成 B-Rep，表达自由曲面能力更强。
 - **vs SolidGen/BrepGen**：那些直接生成 B-Rep 但非文本驱动，NURBGen 是文本→NURBS→B-Rep。
 - 代表"高保真自由曲面 text-to-CAD"新路线。
@@ -83,7 +93,7 @@ NURBGen 用 LLM 把文本翻译成含 NURBS 曲面参数（控制点、节点向
 - 新颖性: ⭐⭐⭐⭐⭐ 首个 NURBS text-to-CAD 框架
 - 实验充分度: ⭐⭐⭐⭐ 专家评估+多prompt
 - 写作质量: ⭐⭐⭐⭐ AAAI 标准
-- 对我的价值: ⭐⭐⭐⭐ 高保真B-Rep生成对我FEA链路有用
+- 价值: ⭐⭐⭐⭐ 高保真B-Rep生成对我FEA链路有用
 
 ## 相关论文
 - [\[TMLR 2023\] SolidGen: Autoregressive Model for Direct B-rep Synthesis](../others/solidgen_an_autoregressive_model_for_direct_b_rep_synthesis.md)

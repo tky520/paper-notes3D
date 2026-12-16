@@ -25,15 +25,17 @@ tags:
 ## 一句话总结
 复旦大学团队提出 FutureCAD——针对"参数化建模"与"B-Rep 合成"两大范式的割裂（高级操作如倒角圆角需要选择 B-Rep 图元，但图元不在参数化设计历史中；B-Rep 又缺参数结构与设计意图），用 LLM 生成可执行 CadQuery 脚本，并引入**文本化查询机制**：LLM 用自然语言（如"主体法兰与点之间的过渡区边"）指定几何选择，BReGround transformer 把文本 grounding 到目标图元；配真实 CAD 数据集，先 SFT 打底再 RL 提泛化。Median CD 14.68、IR 低至 1.01，图元选择 F1 从 21.51 提升到 50.23，全面超越 CADFusion、CAD-LLaMA、Cadrille。
 
-## 背景与动机
+## 研究背景与动机
+**领域现状与现有痛点**：
 CAD 生成有两大范式：
 - **参数化建模**：把 CAD 表示为参数操作序列，可解释、可编辑，但**不支持倒角/圆角等依赖 B-Rep 图元的高级操作**（图元不在设计历史里）；
 - **B-Rep 合成**：直接建模几何与拓扑，克服上述问题，但牺牲了参数结构与设计意图，模型难以复用。
 
 在现代特征 CAD 系统中，二者本应**紧密交织**：B-Rep 在特征执行中增量构建，高级操作在执行时从瞬时 B-Rep（transient B-Rep）里显式选择图元。这种紧耦合正是实现复杂工业产品设计的基础，但现有 AI 方法把它人为割裂了。FutureCAD 要弥合这一范式鸿沟。
 
-## 核心问题
+**核心问题与本文思路**：
 如何让 LLM 生成的 CAD 程序既能保留参数化的可编辑性，又能在需要时精确选择 B-Rep 图元以支持倒角圆角等高级操作？如何用自然语言指定几何选择，并将其准确 grounding 到目标图元？
+
 
 ## 方法详解
 
@@ -88,13 +90,21 @@ FutureCAD = LLM 程序生成 + 基于文本的 B-Rep 图元 grounding（BReGroun
 | w/o BRepGround | 80.36 | 82.22 | 38.50 | 76.01 | 8.29 |
 | **Ours** | **80.54** | **85.35** | **31.12** | **71.39** | **1.01** |
 
-### 要点
+### 主实验
+
+（详见下方表格与数据。）
+
+### 消融实验
+
+（本地笔记未记录具体消融数据。）
+
+### 关键发现
 - IR 断崖式下降：从 SFT 的 42.67% 到 1.01%，BReGround 让程序几乎都能正确执行。
 - CD 显著降低：Standard Median CD 14.68，远低于 CADFusion 42.61、CAD-LLaMA 37.47。
 - grounding 质量：F1 从纯 LLM 查询 21.51 → 50.23，证明专门的 BReGround 模块价值巨大。
 - 域外泛化好：Fusion360 OOD 上 G-F1 90.34、IR 1.00，说明 RL + grounding 的泛化能力。
 
-## 亮点 / 我学到了什么
+## 亮点与洞察
 - **弥合范式割裂比选边站更重要**：不纠结"参数化 vs B-Rep"，而是让二者协同——参数化脚本管结构与可编辑性，B-ReGround 管图元选择，这是解决复杂 CAD 的正确方向。
 - **自然语言作为"查询接口"**：让 LLM 用文本指定几何选择（而非坐标/索引），充分发挥 LLM 语言优势，也更接近人类设计师的表达方式——`fillet(cq.Query("..."))` 是很优雅的设计。
 - **专门的 grounding 模块是落地关键**：纯 LLM 查询 F1 仅 21.51，加 BReGround 后 50.23——复杂视觉-符号对齐任务需要专门模块，不能全靠 LLM。
@@ -106,7 +116,7 @@ FutureCAD = LLM 程序生成 + 基于文本的 B-Rep 图元 grounding（BReGroun
 - 依赖 CadQuery 表达，跨 CAD 内核迁移需适配。
 - 数据来自真实 CAD，但覆盖的操作种类与复杂度边界未充分说明。
 
-## 与相关工作的对比
+## 相关工作与启发
 - **vs CADFusion / CAD-LLaMA（同类 SFT 方法）**：CD 大幅降低（14.68 vs 42.61/37.47），IR 从 ~50% 降到 1%。
 - **vs Text2CAD / CAD-Translator（命令序列）**：支持倒角圆角等高级操作，IR 更低。
 - **vs Text-to-CadQuery / cadrille（代码生成）**：同为 CadQuery，FutureCAD 靠 grounding 解决实体选择，CD/IR 更优。
@@ -120,7 +130,7 @@ FutureCAD 针对「参数化建模」与「B-Rep 合成」的割裂（倒角圆�
 - 新颖性: ⭐⭐⭐⭐⭐ 首个文本化 B-Rep 图元 grounding + 参数/B-Rep 融合框架
 - 实验充分度: ⭐⭐⭐⭐⭐ 多数据集 + 域外 + grounding 专项 + 消融
 - 写作质量: ⭐⭐⭐⭐ ICML 标准，范式割裂问题分析透彻
-- 对我的价值: ⭐⭐⭐⭐⭐ 倒角圆角 + 可网格化率 + SFT+RL，直击我的 FEA 与 DPO 链路
+- 价值: ⭐⭐⭐⭐⭐ 倒角圆角 + 可网格化率 + SFT+RL，直击我的 FEA 与 DPO 链路
 
 ## 相关论文
 - [\[CVPR 2026\] Pointer-CAD: Unifying B-Rep and Command Sequences](../CVPR/pointer_cad_unifying_b_rep_and_command_sequences_via_pointer_based.md)

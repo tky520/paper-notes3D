@@ -25,13 +25,15 @@ tags:
 ## 一句话总结
 Autodesk 提出 AutoBrep——用**单一自回归 Transformer** 按 B-Rep 面邻接图的广度优先逆序（breadth-first reversal）逐步生成几何与拓扑：核心是统一 token 化方案，把几何图元（曲面/曲线）编码为潜在几何 token、结构关系编码为特殊拓扑引用 token，几何与拓扑统一为离散 token 序列用 next-token prediction 生成；COV 71.49%、JSD 0.97、Valid 70.8%、推理仅 0.46s，全面超越 BRepGen/HoLa/DTGBrepGen，且统一 token 化原生支持 B-Rep 自动补全（保证输出精确保留条件面几何）。
 
-## 背景与动机
+## 研究背景与动机
+**领域现状与现有痛点**：
 B-Rep 是 CAD 定义实体模型的标准数据结构。尽管近期有进展，端到端直接生成几何精确、拓扑水密的 B-Rep 仍具挑战。现有方法（SolidGen 逐步指针、BRepGen 树扩散、DTGBrepGen 解耦）多用多阶段/多组件架构，复杂且难以统一。
 
 AutoBrep 想用一个统一 token 化 + 单一自回归 Transformer，像 GPT 生成文本一样生成 B-Rep——简化架构并支持自动补全等编辑能力。
 
-## 核心问题
+**核心问题与本文思路**：
 如何把几何与拓扑统一编码为离散 token 序列，用单一自回归模型生成高质量 B-Rep？如何让序列顺序自然反映 B-Rep 结构并支持自动补全？
+
 
 ## 方法详解
 
@@ -48,7 +50,7 @@ AutoBrep 想用一个统一 token 化 + 单一自回归 Transformer，像 GPT �
 4. **自动补全（原生支持）**：统一 token 化使模型天然支持 B-Rep autocompletion，保证输出几何精确保留条件面——用户可控 CAD 生成。
 5. **高效推理**：0.46s（快于 BRepGen 1.25s、HoLa 1.68s）。
 
-### 训练/推理
+### 损失函数 / 训练策略
 在 B-Rep 数据上做统一 token 化 + 自回归 next-token 训练；推理时按 BFS 逆序生成。
 
 ## 实验关键数据
@@ -74,13 +76,21 @@ AutoBrep 想用一个统一 token 化 + 单一自回归 Transformer，像 GPT �
 
 > FSQ 的 RMSE 远低于 VQ（0.075 vs 0.473），量化更精确。
 
-### 要点
+### 主实验
+
+（详见下方表格与数据。）
+
+### 消融实验
+
+（本地笔记未记录具体消融数据。）
+
+### 关键发现
 - COV 71.49、JSD 0.97、Valid 70.8%，全面超越所有基线。
 - 推理 0.46s，最快。
 - FSQ 量化精度质变（RMSE 0.075 vs VQ 0.473）。
 - 原生支持自动补全——统一 token 化的独特优势。
 
-## 亮点 / 我学到了什么
+## 亮点与洞察
 - **统一 token 化 =  GPT 式生成 B-Rep**：把几何与拓扑统一为 token 序列，让成熟的 Transformer next-token 范式直接用于 B-Rep——"找到对的表示，就能复用最强架构"。
 - **BFS 逆序序列的巧思**：序列顺序自然反映面邻接结构，既利于生成也天然支持"从部分面补全其余"——序列设计承载了结构信息。
 - **FSQ 优于 VQ**：有限标量量化更简单、更精确、无 codebook collapse——量化方法的选择对重建质量影响巨大。
@@ -92,7 +102,7 @@ AutoBrep 想用一个统一 token 化 + 单一自回归 Transformer，像 GPT �
 - FSQ 量化仍可能有细微几何损失（虽 RMSE 很低）。
 - 局部几何控制的精确性（尺寸/公差）未充分验证。
 
-## 与相关工作的对比
+## 相关工作与启发
 - **vs BRepGen（树扩散）**：COV 71.49 vs 67.41、JSD 0.97 vs 3.50、Valid 70.8 vs 46.6，且快 3 倍。
 - **vs HoLa（整体潜在）**：全指标领先。
 - **vs DTGBrepGen（解耦）**：COV/MMD/JSD/Valid 全面领先。
@@ -106,7 +116,7 @@ AutoBrep 的「单一 Transformer 统一生成几何与拓扑」是 B-rep 生成
 - 新颖性: ⭐⭐⭐⭐⭐ 统一 token 化 + BFS 逆序自回归 B-Rep 生成 + 原生补全
 - 实验充分度: ⭐⭐⭐⭐⭐ 多基线 + 量化消融 + 效率对比 + 补全展示
 - 写作质量: ⭐⭐⭐⭐ SIGGRAPH Asia 标准
-- 对我的价值: ⭐⭐⭐⭐⭐ 自动补全 + 统一表示 + FSQ，直击我的家具设计与数据表示需求
+- 价值: ⭐⭐⭐⭐⭐ 自动补全 + 统一表示 + FSQ，直击我的家具设计与数据表示需求
 
 ## 相关论文
 - [\[TOG 2025\] BrepGPT: Autoregressive B-rep Generation with Voronoi Half-Patch](../others/brepgpt_autoregressive_b_rep_generation_with_voronoi_half_patch.md)

@@ -24,11 +24,13 @@ tags:
 ## 一句话总结
 复旦大学提出 CAD-Llama——用层次化标注 pipeline 和类代码格式 SPCC（Structured Parametric CAD Code，含层次语义描述）把 CAD 参数序列转成 LLM 友好的表示，通过 SPCC 自适应预训练 + CAD 专用指令微调，让 LLM 获得参数序列中的空间知识，从文本生成更复杂、更精确的参数化 CAD，超越以往自回归方法和 LLM 基线。
 
-## 背景与动机
+## 研究背景与动机
+**领域现状与现有痛点**：
 LLM 在通用文本生成上成功，但用于参数化 CAD 建造序列生成仍未被充分探索——因为参数序列在预训练中从未出现，LLM 也没有直接的 3D 结构意识，原始参数序列与 LLM 熟悉的自然语言之间存在巨大鸿沟，直接生成困难。
 
-## 核心问题
+**核心问题与本文思路**：
 如何让预训练 LLM 获得参数化 CAD 序列所需的空间知识，并能从文本（抽象或详细）生成复杂的参数化 CAD 模型？
+
 
 ## 方法详解
 
@@ -54,11 +56,19 @@ SPCC 预训练 + CAD 指令微调两阶段，让通用 LLM 迁移到 CAD 参数�
 | 提示 | 抽象 + 详细文本 |
 | 对比 | 超越自回归方法与 LLM 基线 |
 
-### 要点
+### 主实验
+
+（详见下方表格与数据。）
+
+### 消融实验
+
+（本地笔记未记录具体消融数据。）
+
+### 关键发现
 - SPCC 表示是让 LLM 理解参数序列的关键。
 - 指令微调显著提升复杂 CAD 生成能力。
 
-## 亮点 / 我学到了什么
+## 亮点与洞察
 - **"把 CAD 参数翻译成 LLM 能懂的语言"**：SPCC 类代码格式 + 层次语义，是弥合 LLM 与 CAD 表示鸿沟的关键设计——比直接喂参数序列高明。
 - **两阶段训练（预训练+指令微调）**：领域自适应 + 指令对齐，是 LLM 迁移到垂直领域的标准范式，这里做得完整。
 - **复杂模型生成**：相比 DeepCAD 等简单 sketch-extrude，CAD-Llama 能生成齿轮、放样等更复杂结构。
@@ -69,7 +79,7 @@ SPCC 预训练 + CAD 指令微调两阶段，让通用 LLM 迁移到 CAD 参数�
 - 参数精度与真实工程约束的对齐仍有提升空间。
 - 复杂装配体生成未充分验证。
 
-## 与相关工作的对比
+## 相关工作与启发
 - **vs Text2CAD**：Text2CAD 用专用自回归网络+多层级标注，CAD-Llama 用微调 LLM+SPCC，路线不同。
 - **vs CAD-Coder**：CAD-Coder 用 VLM 从图像生成 CadQuery 代码，CAD-Llama 用 LLM 从文本生成 SPCC。
 - **vs DeepCAD**：DeepCAD 是从零训练的自编码器，CAD-Llama 借 LLM 先验，泛化更强。
@@ -83,7 +93,7 @@ SPCC 预训练 + CAD 指令微调两阶段，让通用 LLM 迁移到 CAD 参数�
 - 新颖性: ⭐⭐⭐⭐ SPCC 表示 + 两阶段 LLM 微调
 - 实验充分度: ⭐⭐⭐⭐ 多基线对比，复杂模型展示
 - 写作质量: ⭐⭐⭐⭐ CVPR 标准
-- 对我的价值: ⭐⭐⭐⭐ LLM+CAD 表示设计对我有启发
+- 价值: ⭐⭐⭐⭐ LLM+CAD 表示设计对我有启发
 
 ## 相关论文
 - [\[NeurIPS 2024\] Text2CAD: Generating Sequential CAD Models from Text Prompts](../NeurIPS/text2cad_generating_sequential_cad_models_from_beginner_to_expert.md)
