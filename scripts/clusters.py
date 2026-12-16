@@ -27,6 +27,8 @@ CLUSTERS = [
                    "二是**表示下沉**：从粗糙的命令 token 转向图元级分词与原生 CAD 语义，突破预设操作集的表达力上限。"
                    "三是**条件扩展与数据规模化**：输入从文本扩展到图像/点云，输出趋向工业标准格式；数据靠合成标注与大规模程序集撑起，"
                    "但语义对齐仍依赖合成标注，「为什么这么设计」的设计意图几乎没人建模。",
+        "limitation": "命令类型/参数种类有限，表达能力受限于预设操作集",
+        "limitation_label": "存在的不足",
         "papers": ["deepcad_", "text2cad_", "cad_llama_", "text_to_cad_generation_through",
                    "cad_gpt_", "gencad_", "cad_tokenize", "cadmium_", "freecad_", "cadfs_", "img2cadseq_",
                    "learning_hierarchical_and_geometry_aware", "plan_then_act_"],
