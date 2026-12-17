@@ -609,14 +609,29 @@ def main():
     years = sorted({n["year"] for n in keep if n["year"]})
     span = "%s–%s" % (years[0], years[-1]) if years else "-"
     n_conf = len([c for c in CONFS if c != "others" and by_conf.get(c)])
+
+    # 问题簇短名（首页分组标签用），按 clusters.py 顺序
+    CLUSTER_SHORT = {
+        0: "综述", 1: "B-rep 直接生成", 2: "序列生成", 3: "LLM 生成代码",
+        4: "CAD 编辑", 5: "逆向工程", 6: "物理可行性", 7: "3D 资产生成",
+        8: "通用基础方法",
+    }
+    def cshort(ci):
+        return CLUSTER_SHORT.get(ci, CLUSTERS[ci]["title"][:10])
+
+    # 顶部「会议·年份」快捷导航：每个有论文的 (会议, 年份) 一个锚点
+    conf_year_pairs = collections.defaultdict(set)
+    for n in keep:
+        if n["year"]:
+            conf_year_pairs[n["conf"]].add(n["year"])
+
     lines = [
         "---",
         "title: >-",
         "  %d 篇 3D 生成与编辑顶会论文解读 · 每篇 5 分钟读懂核心思想" % total,
         "description: >-",
         "  %d 篇 3D 生成与编辑方向论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / "
-        "NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，每篇含一句话总结、背景动机、"
-        "方法详解、实验数据、亮点洞察与局限性分析。" % total,
+        "NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，按会议年份与问题簇双重分类。" % total,
         "tags:",
         '  - "3D 生成"',
         '  - "3D 编辑"',
@@ -642,6 +657,7 @@ def main():
         '<div class="stat"><span class="stat-number">%d</span><span class="stat-label">篇笔记</span></div>' % total,
         '<div class="stat"><span class="stat-number">%d</span><span class="stat-label">个会议</span></div>' % n_conf,
         '<div class="stat"><span class="stat-number">%s</span><span class="stat-label">年跨度</span></div>' % span,
+        '<div class="stat"><span class="stat-number">%d</span><span class="stat-label">个问题簇</span></div>' % len(CLUSTERS),
         "</div>",
         "",
         '<a class="github-link" href="https://github.com/tky520/paper-notes3D">GitHub 仓库 →</a>',
@@ -650,9 +666,23 @@ def main():
         "",
         "---",
         "",
-        '<div class="conf-grid" markdown>',
+        '## 🗂️ 会议 · 年份速览',
+        "",
+        '<div class="conf-nav" markdown>',
         "",
     ]
+    # 顶部导航：每个会议下按年份降序列锚点
+    for conf in CONFS:
+        yrs = sorted(conf_year_pairs.get(conf, []), key=lambda y: -int(y))
+        if not yrs:
+            continue
+        anchor = "%s-%s" % (conf.lower(), yrs[0])
+        label = "%s %s" % (conf, " / ".join(yrs))
+        lines.append("[%s](#%s){ .conf-nav-item }" % (label, anchor))
+        lines.append("")
+    lines += ["</div>", "", "---", ""]
+
+    # 主体：会议 → 年份 → 问题簇 → 论文
     for conf in CONFS:
         items = sorted(by_conf.get(conf, []), key=lambda x: (-int(x["year"] or 0), x["h1"]))
         if not items:
@@ -663,31 +693,36 @@ def main():
         lines.append("")
         lines.append('<div class="conf-count">%d 篇 · %s</div>' % (len(items), CONF_SHORT[conf]))
         lines.append("")
-        lines.append('<div class="area-groups" markdown>')
-        shown = items[:CARD_MAX]
-        grouped = collections.defaultdict(list)
-        for n in shown:
-            grouped[n["year"]].append(n)
-        for year in sorted(grouped, key=lambda y: -int(y or 0)):
-            lines.append('<div class="area-group" markdown>')
-            lines.append('<div class="area-group-label">%s</div>' % year)
-            lines.append('<div class="area-tags" markdown>')
-            for n in grouped[year]:
-                # 用 Markdown 链接 + attr_list 加类名：MkDocs 才能重写相对路径并校验死链，
-                # 裸 <a> 标签不会被重写（会点进字面 .md 路径 → 空白页）
-                lines.append("[%s](%s/%s/%s.md){ .area-tag }"
-                             % (short_name(n["h1"]), TOPIC, conf, n["slug"]))
+
+        # 按年份分组
+        by_year = collections.defaultdict(list)
+        for n in items:
+            by_year[n["year"]].append(n)
+        for year in sorted(by_year, key=lambda y: -int(y or 0)):
+            yitems = by_year[year]
+            anchor = "%s-%s" % (conf.lower(), year)
+            lines.append('<div class="year-block" markdown>')
+            lines.append('<div class="year-block-label" id="%s">%s</div>' % (anchor, year or "未标注年份"))
+            # 该年份内按问题簇分组
+            by_cluster = collections.defaultdict(list)
+            for n in yitems:
+                by_cluster[assigned.get(n["slug"], -1)].append(n)
+            for ci in sorted(by_cluster, key=lambda c: (c == -1, c)):
+                cl = by_cluster[ci]
+                cname = "未归类" if ci == -1 else cshort(ci)
+                lines.append('<div class="cluster-group" markdown>')
+                lines.append('<div class="cluster-group-label">%s · %d</div>' % (cname, len(cl)))
+                lines.append('<div class="area-tags" markdown>')
+                for n in sorted(cl, key=lambda x: x["h1"]):
+                    lines.append("[%s](%s/%s/%s.md){ .area-tag }"
+                                 % (short_name(n["h1"]), TOPIC, conf, n["slug"]))
+                lines.append("</div>")
+                lines.append("</div>")
             lines.append("</div>")
-            lines.append("</div>")
-        lines.append("</div>")
-        if len(items) > len(shown):
-            lines.append("[全部 %d 篇 →](%s/%s/index.md){ .area-more }"
-                         % (len(items), TOPIC, conf))
         lines.append("")
         lines.append("</div>")
         lines.append("")
     lines += [
-        "</div>",
         "",
     ]
     write(os.path.join(DOCS, "index.md"), "\n".join(lines).rstrip() + "\n")

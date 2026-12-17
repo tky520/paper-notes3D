@@ -178,3 +178,61 @@
 .conf-card .area-more:hover {
   text-decoration: underline !important;
 }
+
+/* ===== 首页：会议·年份速览导航 ===== */
+.conf-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.5rem 0 1rem;
+}
+.conf-nav-item {
+  display: inline-block;
+  padding: 0.3rem 0.7rem;
+  border: 1px solid color-mix(in srgb, var(--md-accent-fg-color) 30%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--md-accent-fg-color) 7%, transparent);
+  color: var(--md-accent-fg-color) !important;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: background 0.15s, color 0.15s;
+}
+.conf-nav-item:hover {
+  background: var(--md-accent-fg-color);
+  color: #fff !important;
+}
+
+/* ===== 首页：年份区块 ===== */
+.conf-card .year-block {
+  padding: 0.55rem 0 0.2rem;
+  border-top: 1px dashed var(--md-default-fg-color--lightest);
+}
+.conf-card .year-block:first-of-type {
+  border-top: none;
+}
+.year-block-label {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--md-default-fg-color--light);
+  margin-bottom: 0.45rem;
+  scroll-margin-top: 5rem;
+}
+
+/* ===== 首页：问题簇分组 ===== */
+.cluster-group {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.4rem;
+}
+.cluster-group-label {
+  flex: 0 0 8.5rem;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--md-accent-fg-color);
+}
+.cluster-group .area-tags {
+  flex: 1 1 12rem;
+}
