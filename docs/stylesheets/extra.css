@@ -1,5 +1,5 @@
 /* ──────────────────────────────────────────────────────────────
-   首页样式：hero + 会议 × 年份卡片网格
+   首页样式：hero + 会议卡片网格（每个会议一张卡片，不按年份切分）
    结构与配色对齐 papernotes.org（zhaoyang97/Paper-Notes，CC BY-NC-SA 4.0）：
    hero → hr → conf-grid → conf-card → area-groups → area-group → area-tag
    「领域」一维替换为本站的「聚焦的问题」（问题簇）。

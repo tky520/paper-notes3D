@@ -39,53 +39,92 @@ hide:
 
 <div class="conf-card" markdown>
 
+### 🎨 [SIGGRAPH](3D生成与编辑/SIGGRAPH/index.md)
+
+<div class="conf-count">17 篇 · 6 个聚焦的问题 · 2012–2026</div>
+
+<div class="area-groups" markdown>
+
+<div class="area-group" markdown>
+<div class="area-group-label">表示与生成</div>
+<div class="area-tags" markdown>
+[B-rep 直接生成 9](3D生成与编辑/SIGGRAPH/index.md#c1){ .area-tag }
+[命令序列生成 1](3D生成与编辑/SIGGRAPH/index.md#c2){ .area-tag }
+[LLM 生成代码 1](3D生成与编辑/SIGGRAPH/index.md#c3){ .area-tag }
+</div>
+</div>
+
+<div class="area-group" markdown>
+<div class="area-group-label">编辑与逆向</div>
+<div class="area-tags" markdown>
+[CAD 编辑 1](3D生成与编辑/SIGGRAPH/index.md#c4){ .area-tag }
+[逆向工程 1](3D生成与编辑/SIGGRAPH/index.md#c5){ .area-tag }
+</div>
+</div>
+
+<div class="area-group" markdown>
+<div class="area-group-label">物理与资产</div>
+<div class="area-tags" markdown>
+[物理可行性 4](3D生成与编辑/SIGGRAPH/index.md#c6){ .area-tag }
+</div>
+</div>
+
+</div>
+
+</div>
+
+<div class="conf-card" markdown>
+
+### 📷 [CVPR](3D生成与编辑/CVPR/index.md)
+
+<div class="conf-count">24 篇 · 7 个聚焦的问题 · 2019–2026</div>
+
+<div class="area-groups" markdown>
+
+<div class="area-group" markdown>
+<div class="area-group-label">表示与生成</div>
+<div class="area-tags" markdown>
+[B-rep 直接生成 5](3D生成与编辑/CVPR/index.md#c1){ .area-tag }
+[命令序列生成 2](3D生成与编辑/CVPR/index.md#c2){ .area-tag }
+[LLM 生成代码 1](3D生成与编辑/CVPR/index.md#c3){ .area-tag }
+</div>
+</div>
+
+<div class="area-group" markdown>
+<div class="area-group-label">编辑与逆向</div>
+<div class="area-tags" markdown>
+[CAD 编辑 1](3D生成与编辑/CVPR/index.md#c4){ .area-tag }
+[逆向工程 3](3D生成与编辑/CVPR/index.md#c5){ .area-tag }
+</div>
+</div>
+
+<div class="area-group" markdown>
+<div class="area-group-label">物理与资产</div>
+<div class="area-tags" markdown>
+[物理可行性 6](3D生成与编辑/CVPR/index.md#c6){ .area-tag }
+[3D 资产生成 6](3D生成与编辑/CVPR/index.md#c7){ .area-tag }
+</div>
+</div>
+
+</div>
+
+</div>
+
+<div class="conf-card" markdown>
+
 <div class="conf-new-badge" title="最新会议">NEW</div>
 
-### 🤖 [AAAI 2027](3D生成与编辑/AAAI/index.md#y2027)
+### 🤖 [AAAI](3D生成与编辑/AAAI/index.md)
 
-<div class="conf-count">1 篇 · 1 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">表示与生成</div>
-<div class="area-tags" markdown>
-[LLM 生成代码 1](3D生成与编辑/AAAI/index.md#y2027-3){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 🎨 [SIGGRAPH 2026](3D生成与编辑/SIGGRAPH/index.md#y2026)
-
-<div class="conf-count">8 篇 · 5 个聚焦的问题</div>
+<div class="conf-count">4 篇 · 2 个聚焦的问题 · 2025–2027</div>
 
 <div class="area-groups" markdown>
 
 <div class="area-group" markdown>
 <div class="area-group-label">表示与生成</div>
 <div class="area-tags" markdown>
-[B-rep 直接生成 4](3D生成与编辑/SIGGRAPH/index.md#y2026-1){ .area-tag }
-[LLM 生成代码 1](3D生成与编辑/SIGGRAPH/index.md#y2026-3){ .area-tag }
-</div>
-</div>
-
-<div class="area-group" markdown>
-<div class="area-group-label">编辑与逆向</div>
-<div class="area-tags" markdown>
-[CAD 编辑 1](3D生成与编辑/SIGGRAPH/index.md#y2026-4){ .area-tag }
-[逆向工程 1](3D生成与编辑/SIGGRAPH/index.md#y2026-5){ .area-tag }
-</div>
-</div>
-
-<div class="area-group" markdown>
-<div class="area-group-label">物理与资产</div>
-<div class="area-tags" markdown>
-[物理可行性 1](3D生成与编辑/SIGGRAPH/index.md#y2026-6){ .area-tag }
+[命令序列生成 1](3D生成与编辑/AAAI/index.md#c2){ .area-tag }
+[LLM 生成代码 3](3D生成与编辑/AAAI/index.md#c3){ .area-tag }
 </div>
 </div>
 
@@ -95,450 +134,38 @@ hide:
 
 <div class="conf-card" markdown>
 
-### 📷 [CVPR 2026](3D生成与编辑/CVPR/index.md#y2026)
+### 🔬 [ICLR](3D生成与编辑/ICLR/index.md)
 
-<div class="conf-count">14 篇 · 7 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">表示与生成</div>
-<div class="area-tags" markdown>
-[B-rep 直接生成 3](3D生成与编辑/CVPR/index.md#y2026-1){ .area-tag }
-[命令序列生成 1](3D生成与编辑/CVPR/index.md#y2026-2){ .area-tag }
-[LLM 生成代码 1](3D生成与编辑/CVPR/index.md#y2026-3){ .area-tag }
-</div>
-</div>
-
-<div class="area-group" markdown>
-<div class="area-group-label">编辑与逆向</div>
-<div class="area-tags" markdown>
-[CAD 编辑 1](3D生成与编辑/CVPR/index.md#y2026-4){ .area-tag }
-[逆向工程 1](3D生成与编辑/CVPR/index.md#y2026-5){ .area-tag }
-</div>
-</div>
-
-<div class="area-group" markdown>
-<div class="area-group-label">物理与资产</div>
-<div class="area-tags" markdown>
-[物理可行性 5](3D生成与编辑/CVPR/index.md#y2026-6){ .area-tag }
-[3D 资产生成 2](3D生成与编辑/CVPR/index.md#y2026-7){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 🤖 [AAAI 2026](3D生成与编辑/AAAI/index.md#y2026)
-
-<div class="conf-count">2 篇 · 1 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">表示与生成</div>
-<div class="area-tags" markdown>
-[LLM 生成代码 2](3D生成与编辑/AAAI/index.md#y2026-3){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 🔬 [ICLR 2026](3D生成与编辑/ICLR/index.md#y2026)
-
-<div class="conf-count">5 篇 · 2 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">表示与生成</div>
-<div class="area-tags" markdown>
-[命令序列生成 2](3D生成与编辑/ICLR/index.md#y2026-2){ .area-tag }
-[LLM 生成代码 3](3D生成与编辑/ICLR/index.md#y2026-3){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 🧪 [ICML 2026](3D生成与编辑/ICML/index.md#y2026)
-
-<div class="conf-count">2 篇 · 1 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">表示与生成</div>
-<div class="area-tags" markdown>
-[LLM 生成代码 2](3D生成与编辑/ICML/index.md#y2026-3){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 🧠 [NeurIPS 2026](3D生成与编辑/NeurIPS/index.md#y2026)
-
-<div class="conf-count">2 篇 · 1 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">物理与资产</div>
-<div class="area-tags" markdown>
-[物理可行性 2](3D生成与编辑/NeurIPS/index.md#y2026-6){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 👁️ [ECCV 2026](3D生成与编辑/ECCV/index.md#y2026)
-
-<div class="conf-count">2 篇 · 2 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">表示与生成</div>
-<div class="area-tags" markdown>
-[B-rep 直接生成 1](3D生成与编辑/ECCV/index.md#y2026-1){ .area-tag }
-[命令序列生成 1](3D生成与编辑/ECCV/index.md#y2026-2){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 🎨 [SIGGRAPH 2025](3D生成与编辑/SIGGRAPH/index.md#y2025)
-
-<div class="conf-count">4 篇 · 1 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">表示与生成</div>
-<div class="area-tags" markdown>
-[B-rep 直接生成 4](3D生成与编辑/SIGGRAPH/index.md#y2025-1){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 📷 [CVPR 2025](3D生成与编辑/CVPR/index.md#y2025)
-
-<div class="conf-count">6 篇 · 4 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">表示与生成</div>
-<div class="area-tags" markdown>
-[B-rep 直接生成 1](3D生成与编辑/CVPR/index.md#y2025-1){ .area-tag }
-[命令序列生成 1](3D生成与编辑/CVPR/index.md#y2025-2){ .area-tag }
-</div>
-</div>
-
-<div class="area-group" markdown>
-<div class="area-group-label">编辑与逆向</div>
-<div class="area-tags" markdown>
-[逆向工程 2](3D生成与编辑/CVPR/index.md#y2025-5){ .area-tag }
-</div>
-</div>
-
-<div class="area-group" markdown>
-<div class="area-group-label">物理与资产</div>
-<div class="area-tags" markdown>
-[3D 资产生成 2](3D生成与编辑/CVPR/index.md#y2025-7){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 🤖 [AAAI 2025](3D生成与编辑/AAAI/index.md#y2025)
-
-<div class="conf-count">1 篇 · 1 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">表示与生成</div>
-<div class="area-tags" markdown>
-[命令序列生成 1](3D生成与编辑/AAAI/index.md#y2025-2){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 🔬 [ICLR 2025](3D生成与编辑/ICLR/index.md#y2025)
-
-<div class="conf-count">2 篇 · 2 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">编辑与逆向</div>
-<div class="area-tags" markdown>
-[CAD 编辑 1](3D生成与编辑/ICLR/index.md#y2025-4){ .area-tag }
-</div>
-</div>
-
-<div class="area-group" markdown>
-<div class="area-group-label">物理与资产</div>
-<div class="area-tags" markdown>
-[物理可行性 1](3D生成与编辑/ICLR/index.md#y2025-6){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 🧪 [ICML 2025](3D生成与编辑/ICML/index.md#y2025)
-
-<div class="conf-count">2 篇 · 2 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">表示与生成</div>
-<div class="area-tags" markdown>
-[命令序列生成 1](3D生成与编辑/ICML/index.md#y2025-2){ .area-tag }
-</div>
-</div>
-
-<div class="area-group" markdown>
-<div class="area-group-label">编辑与逆向</div>
-<div class="area-tags" markdown>
-[CAD 编辑 1](3D生成与编辑/ICML/index.md#y2025-4){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 🧠 [NeurIPS 2025](3D生成与编辑/NeurIPS/index.md#y2025)
-
-<div class="conf-count">4 篇 · 4 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">表示与生成</div>
-<div class="area-tags" markdown>
-[LLM 生成代码 1](3D生成与编辑/NeurIPS/index.md#y2025-3){ .area-tag }
-</div>
-</div>
-
-<div class="area-group" markdown>
-<div class="area-group-label">编辑与逆向</div>
-<div class="area-tags" markdown>
-[CAD 编辑 1](3D生成与编辑/NeurIPS/index.md#y2025-4){ .area-tag }
-[逆向工程 1](3D生成与编辑/NeurIPS/index.md#y2025-5){ .area-tag }
-</div>
-</div>
-
-<div class="area-group" markdown>
-<div class="area-group-label">物理与资产</div>
-<div class="area-tags" markdown>
-[物理可行性 1](3D生成与编辑/NeurIPS/index.md#y2025-6){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 📹 [ICCV 2025](3D生成与编辑/ICCV/index.md#y2025)
-
-<div class="conf-count">3 篇 · 3 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">表示与生成</div>
-<div class="area-tags" markdown>
-[LLM 生成代码 1](3D生成与编辑/ICCV/index.md#y2025-3){ .area-tag }
-</div>
-</div>
-
-<div class="area-group" markdown>
-<div class="area-group-label">编辑与逆向</div>
-<div class="area-tags" markdown>
-[逆向工程 1](3D生成与编辑/ICCV/index.md#y2025-5){ .area-tag }
-</div>
-</div>
-
-<div class="area-group" markdown>
-<div class="area-group-label">物理与资产</div>
-<div class="area-tags" markdown>
-[物理可行性 1](3D生成与编辑/ICCV/index.md#y2025-6){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 🎨 [SIGGRAPH 2024](3D生成与编辑/SIGGRAPH/index.md#y2024)
-
-<div class="conf-count">1 篇 · 1 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">表示与生成</div>
-<div class="area-tags" markdown>
-[B-rep 直接生成 1](3D生成与编辑/SIGGRAPH/index.md#y2024-1){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 📷 [CVPR 2024](3D生成与编辑/CVPR/index.md#y2024)
-
-<div class="conf-count">1 篇 · 1 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">物理与资产</div>
-<div class="area-tags" markdown>
-[3D 资产生成 1](3D生成与编辑/CVPR/index.md#y2024-7){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 🧠 [NeurIPS 2024](3D生成与编辑/NeurIPS/index.md#y2024)
-
-<div class="conf-count">3 篇 · 2 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">表示与生成</div>
-<div class="area-tags" markdown>
-[命令序列生成 1](3D生成与编辑/NeurIPS/index.md#y2024-2){ .area-tag }
-</div>
-</div>
-
-<div class="area-group" markdown>
-<div class="area-group-label">物理与资产</div>
-<div class="area-tags" markdown>
-[物理可行性 2](3D生成与编辑/NeurIPS/index.md#y2024-6){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 📷 [CVPR 2023](3D生成与编辑/CVPR/index.md#y2023)
-
-<div class="conf-count">1 篇 · 1 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">物理与资产</div>
-<div class="area-tags" markdown>
-[3D 资产生成 1](3D生成与编辑/CVPR/index.md#y2023-7){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 🧠 [NeurIPS 2023](3D生成与编辑/NeurIPS/index.md#y2023)
-
-<div class="conf-count">1 篇 · 1 个聚焦的问题</div>
+<div class="conf-count">8 篇 · 5 个聚焦的问题 · 2022–2026</div>
 
 <div class="area-groups" markdown>
 
 <div class="area-group" markdown>
 <div class="area-group-label">综述与方法</div>
 <div class="area-tags" markdown>
-[通用基础方法 1](3D生成与编辑/NeurIPS/index.md#y2023-8){ .area-tag }
+[通用基础方法 1](3D生成与编辑/ICLR/index.md#c8){ .area-tag }
 </div>
 </div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 📹 [ICCV 2023](3D生成与编辑/ICCV/index.md#y2023)
-
-<div class="conf-count">2 篇 · 2 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
 
 <div class="area-group" markdown>
-<div class="area-group-label">综述与方法</div>
+<div class="area-group-label">表示与生成</div>
 <div class="area-tags" markdown>
-[通用基础方法 1](3D生成与编辑/ICCV/index.md#y2023-8){ .area-tag }
+[命令序列生成 2](3D生成与编辑/ICLR/index.md#c2){ .area-tag }
+[LLM 生成代码 3](3D生成与编辑/ICLR/index.md#c3){ .area-tag }
+</div>
+</div>
+
+<div class="area-group" markdown>
+<div class="area-group-label">编辑与逆向</div>
+<div class="area-tags" markdown>
+[CAD 编辑 1](3D生成与编辑/ICLR/index.md#c4){ .area-tag }
 </div>
 </div>
 
 <div class="area-group" markdown>
 <div class="area-group-label">物理与资产</div>
 <div class="area-tags" markdown>
-[物理可行性 1](3D生成与编辑/ICCV/index.md#y2023-6){ .area-tag }
+[物理可行性 1](3D生成与编辑/ICLR/index.md#c6){ .area-tag }
 </div>
 </div>
 
@@ -548,16 +175,31 @@ hide:
 
 <div class="conf-card" markdown>
 
-### 🔬 [ICLR 2022](3D生成与编辑/ICLR/index.md#y2022)
+### 🧪 [ICML](3D生成与编辑/ICML/index.md)
 
-<div class="conf-count">1 篇 · 1 个聚焦的问题</div>
+<div class="conf-count">5 篇 · 4 个聚焦的问题 · 2021–2026</div>
 
 <div class="area-groups" markdown>
 
 <div class="area-group" markdown>
 <div class="area-group-label">综述与方法</div>
 <div class="area-tags" markdown>
-[通用基础方法 1](3D生成与编辑/ICLR/index.md#y2022-8){ .area-tag }
+[通用基础方法 1](3D生成与编辑/ICML/index.md#c8){ .area-tag }
+</div>
+</div>
+
+<div class="area-group" markdown>
+<div class="area-group-label">表示与生成</div>
+<div class="area-tags" markdown>
+[命令序列生成 1](3D生成与编辑/ICML/index.md#c2){ .area-tag }
+[LLM 生成代码 2](3D生成与编辑/ICML/index.md#c3){ .area-tag }
+</div>
+</div>
+
+<div class="area-group" markdown>
+<div class="area-group-label">编辑与逆向</div>
+<div class="area-tags" markdown>
+[CAD 编辑 1](3D生成与编辑/ICML/index.md#c4){ .area-tag }
 </div>
 </div>
 
@@ -567,156 +209,100 @@ hide:
 
 <div class="conf-card" markdown>
 
-### 🎨 [SIGGRAPH 2021](3D生成与编辑/SIGGRAPH/index.md#y2021)
+### 🧠 [NeurIPS](3D生成与编辑/NeurIPS/index.md)
 
-<div class="conf-count">1 篇 · 1 个聚焦的问题</div>
+<div class="conf-count">11 篇 · 6 个聚焦的问题 · 2017–2026</div>
+
+<div class="area-groups" markdown>
+
+<div class="area-group" markdown>
+<div class="area-group-label">综述与方法</div>
+<div class="area-tags" markdown>
+[通用基础方法 2](3D生成与编辑/NeurIPS/index.md#c8){ .area-tag }
+</div>
+</div>
+
+<div class="area-group" markdown>
+<div class="area-group-label">表示与生成</div>
+<div class="area-tags" markdown>
+[命令序列生成 1](3D生成与编辑/NeurIPS/index.md#c2){ .area-tag }
+[LLM 生成代码 1](3D生成与编辑/NeurIPS/index.md#c3){ .area-tag }
+</div>
+</div>
+
+<div class="area-group" markdown>
+<div class="area-group-label">编辑与逆向</div>
+<div class="area-tags" markdown>
+[CAD 编辑 1](3D生成与编辑/NeurIPS/index.md#c4){ .area-tag }
+[逆向工程 1](3D生成与编辑/NeurIPS/index.md#c5){ .area-tag }
+</div>
+</div>
+
+<div class="area-group" markdown>
+<div class="area-group-label">物理与资产</div>
+<div class="area-tags" markdown>
+[物理可行性 5](3D生成与编辑/NeurIPS/index.md#c6){ .area-tag }
+</div>
+</div>
+
+</div>
+
+</div>
+
+<div class="conf-card" markdown>
+
+### 📹 [ICCV](3D生成与编辑/ICCV/index.md)
+
+<div class="conf-count">6 篇 · 5 个聚焦的问题 · 2021–2025</div>
+
+<div class="area-groups" markdown>
+
+<div class="area-group" markdown>
+<div class="area-group-label">综述与方法</div>
+<div class="area-tags" markdown>
+[通用基础方法 1](3D生成与编辑/ICCV/index.md#c8){ .area-tag }
+</div>
+</div>
+
+<div class="area-group" markdown>
+<div class="area-group-label">表示与生成</div>
+<div class="area-tags" markdown>
+[命令序列生成 1](3D生成与编辑/ICCV/index.md#c2){ .area-tag }
+[LLM 生成代码 1](3D生成与编辑/ICCV/index.md#c3){ .area-tag }
+</div>
+</div>
+
+<div class="area-group" markdown>
+<div class="area-group-label">编辑与逆向</div>
+<div class="area-tags" markdown>
+[逆向工程 1](3D生成与编辑/ICCV/index.md#c5){ .area-tag }
+</div>
+</div>
+
+<div class="area-group" markdown>
+<div class="area-group-label">物理与资产</div>
+<div class="area-tags" markdown>
+[物理可行性 2](3D生成与编辑/ICCV/index.md#c6){ .area-tag }
+</div>
+</div>
+
+</div>
+
+</div>
+
+<div class="conf-card" markdown>
+
+### 👁️ [ECCV](3D生成与编辑/ECCV/index.md)
+
+<div class="conf-count">2 篇 · 2 个聚焦的问题 · 2026</div>
 
 <div class="area-groups" markdown>
 
 <div class="area-group" markdown>
 <div class="area-group-label">表示与生成</div>
 <div class="area-tags" markdown>
-[命令序列生成 1](3D生成与编辑/SIGGRAPH/index.md#y2021-2){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 🧪 [ICML 2021](3D生成与编辑/ICML/index.md#y2021)
-
-<div class="conf-count">1 篇 · 1 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">综述与方法</div>
-<div class="area-tags" markdown>
-[通用基础方法 1](3D生成与编辑/ICML/index.md#y2021-8){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 📹 [ICCV 2021](3D生成与编辑/ICCV/index.md#y2021)
-
-<div class="conf-count">1 篇 · 1 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">表示与生成</div>
-<div class="area-tags" markdown>
-[命令序列生成 1](3D生成与编辑/ICCV/index.md#y2021-2){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 📷 [CVPR 2019](3D生成与编辑/CVPR/index.md#y2019)
-
-<div class="conf-count">2 篇 · 2 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">表示与生成</div>
-<div class="area-tags" markdown>
-[B-rep 直接生成 1](3D生成与编辑/CVPR/index.md#y2019-1){ .area-tag }
-</div>
-</div>
-
-<div class="area-group" markdown>
-<div class="area-group-label">物理与资产</div>
-<div class="area-tags" markdown>
-[物理可行性 1](3D生成与编辑/CVPR/index.md#y2019-6){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 🧠 [NeurIPS 2017](3D生成与编辑/NeurIPS/index.md#y2017)
-
-<div class="conf-count">1 篇 · 1 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">综述与方法</div>
-<div class="area-tags" markdown>
-[通用基础方法 1](3D生成与编辑/NeurIPS/index.md#y2017-8){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 🎨 [SIGGRAPH 2016](3D生成与编辑/SIGGRAPH/index.md#y2016)
-
-<div class="conf-count">1 篇 · 1 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">物理与资产</div>
-<div class="area-tags" markdown>
-[物理可行性 1](3D生成与编辑/SIGGRAPH/index.md#y2016-6){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 🎨 [SIGGRAPH 2013](3D生成与编辑/SIGGRAPH/index.md#y2013)
-
-<div class="conf-count">1 篇 · 1 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">物理与资产</div>
-<div class="area-tags" markdown>
-[物理可行性 1](3D生成与编辑/SIGGRAPH/index.md#y2013-6){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 🎨 [SIGGRAPH 2012](3D生成与编辑/SIGGRAPH/index.md#y2012)
-
-<div class="conf-count">1 篇 · 1 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">物理与资产</div>
-<div class="area-tags" markdown>
-[物理可行性 1](3D生成与编辑/SIGGRAPH/index.md#y2012-6){ .area-tag }
+[B-rep 直接生成 1](3D生成与编辑/ECCV/index.md#c1){ .area-tag }
+[命令序列生成 1](3D生成与编辑/ECCV/index.md#c2){ .area-tag }
 </div>
 </div>
 
@@ -728,7 +314,7 @@ hide:
 
 ### 📂 [others](3D生成与编辑/others/index.md)
 
-<div class="conf-count">29 篇 · 8 个聚焦的问题</div>
+<div class="conf-count">29 篇 · 8 个聚焦的问题 · 2017–2026</div>
 
 <div class="area-groups" markdown>
 

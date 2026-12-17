@@ -82,15 +82,17 @@ item_total: 29
 
 **[AI-Driven Generation of 3D CAD Models: A Survey](ai_driven_generation_of_3d_cad_models_a_survey.md)** · 其他 : 中科大团队在 CVM 2026 发表的系统综述，按 **CAD 表示 → 输入条件 → 学习模型 → LLM 辅助方法** 四个维度梳理 AI 驱动的 3D CAD 生成全景：从几何表示（点云/mesh/B-Rep）到过程化表示（CSG/命令序列/DSL 代码），从数据驱动方法（VAE/AR/扩散/RL）到 LLM 五大范式（数据构建、提示解析、代码生成、语言理解、多智能体协作），并覆盖装配预测、错误检测与修正、物理驱动仿真等扩展任务。综述归纳了六大挑战（数据稀缺、模型复杂度低、有效性差、缺几何约束、交互弱）与五大展望方向，是目前 AI×CAD 生成领域较完整的一张全景图。
 
-**[Advances in 3D Generation: A Survey](advances_in_3d_generation_a_survey.md)** · arXiv : 系统梳理 3D 内容生成领域，建立"3D 表示 → 生成方法（前馈/基于优化/程序化/生成式新视角合成四大范式）→ 数据集 → 应用 → 开放挑战"的结构化路线图，并从算法范式和多维度两个视角对海量工作分类，帮助研究者快速定位。
+**[数据驱动的智能 CAD 研究综述](data_driven_intelligent_cad_survey.md)** · 计算机辅助设计与图形学学报 : 山东大学团队系统综述人工智能与 CAD 的结合，从数据集、CAD 表示、正向工程、逆向工程四大方面梳理 AI 对 CAD 流程的改变，并探讨 LLM 的推动作用，最后指出 CAD 与 CAE 协同优化等未来趋势——这篇中文综述的展望与我做结构仿真（FEA）驱动设计的研究方向高度重合。
 
 **[Large Language Models for Computer-Aided Design: A Survey](large_language_models_for_computer_aided_design_a_survey.md)** · arXiv : 首篇系统梳理 LLM 与 CAD 交叉的综述，在介绍 CAD 工业价值与 LLM 基础（token/上下文/decoder-only Transformer/微调/对齐/prompting）后，归纳出六大应用方向并做分类统计，配套 CAD 评估方法、数据集、工业领域映射与未来方向，是我所在方向（可编辑 CAD 生成）的核心参考地图。
 
-**[数据驱动的智能 CAD 研究综述](data_driven_intelligent_cad_survey.md)** · 计算机辅助设计与图形学学报 : 山东大学团队系统综述人工智能与 CAD 的结合，从数据集、CAD 表示、正向工程、逆向工程四大方面梳理 AI 对 CAD 流程的改变，并探讨 LLM 的推动作用，最后指出 CAD 与 CAE 协同优化等未来趋势——这篇中文综述的展望与我做结构仿真（FEA）驱动设计的研究方向高度重合。
+**[Advances in 3D Generation: A Survey](advances_in_3d_generation_a_survey.md)** · arXiv : 系统梳理 3D 内容生成领域，建立"3D 表示 → 生成方法（前馈/基于优化/程序化/生成式新视角合成四大范式）→ 数据集 → 应用 → 开放挑战"的结构化路线图，并从算法范式和多维度两个视角对海量工作分类，帮助研究者快速定位。
 
 ### B-rep 直接生成 { #c1 }
 
 **[AutoRegressive Generation with B-rep Holistic Token Sequence Representation (BrepARG)](autoregressive_generation_with_b_rep_holistic_token_sequence.md)** · arXiv : 西北工业大学与 NUS 提出 BrepARG——**首个**把 B-rep 几何与拓扑编码为**整体 token 序列**、用自回归架构生成的方法：3 类 token（几何 token 由 VQ-VAE 编码 UV 采样、位置 token 由均匀标量量化编码包围盒、面索引 token 显式表拓扑），层级化构建序列（几何块→块排序→整体序列）后用 decoder-only Transformer + causal masking 做 next-token prediction；DeepCAD 上 COV 75.45%、MMD 0.89、Valid 87.60% 全面 SOTA，推理仅 1.5s（BRepGen 8.4s），验证了整体 token 序列表示 B-rep 的可行性。
+
+**[TG-Diff: Coupling Discrete Topology Diffusion and Topology-conditioned Geometry Diffusions for B-Rep Generation](tg_diff_coupling_discrete_topology_diffusion_and_topology_conditioned.md)** · arXiv : 中国科学院大学与 KAUST 提出 TG-Diff——轻量两阶段 B-rep 生成框架，通过解耦拓扑与几何建模实现高效高质量生成：不同于把拓扑表示为顶点/边/面及其关系，TG-Diff **仅用"面集合 + 面邻接关系"表示拓扑**（面中心表示，天然缓解分别生成的面/边/顶点间的几何-拓扑不一致）；用 D3PM 离散扩散生成面邻接（避免自回归的慢推理），用轻量 DiT 条件潜在扩散生成面 latent（拓扑引导几何、更稳定）；仅 82.18M 参数/2.2GFLOPs，DeepCAD 上 Valid 85.6%、COV 77.9%、JSD 1.07 全面超 DTGBrepGen/BrepDiff，拓扑有效率 99.8%。
 
 **[B-Rep Distance Functions (BR-DF): How to Represent a B-Rep Model by Volumetric Distance Functions?](b_rep_distance_functions_br_df_how_to_represent_a_b_rep_model_by.md)** · arXiv : Simon Fraser University、Autodesk 与 Wayve 提出 BR-DF——一种全新的 B-Rep 几何表示：用**有符号距离函数（SDF）**编码 CAD 模型的表面网格几何，用**逐面无符号距离函数（UDF）**编码 B-Rep 的顶点、边、面及拓扑信息；扩展的 Marching Cubes 算法能**恒定地**（never fails）把 BR-DF 直接转换成水密 faceted B-Rep；利用其体积特性，用 3D U-Net 多分支潜在扩散联合生成 SDF 与逐面 UDF。在 DeepCAD/ABC 上生成质量对标 SOTA，同时达成前所未有的 **100% B-Rep 生成成功率**。
 
@@ -99,8 +101,6 @@ item_total: 29
 **[DTGBrepGen: A Novel B-rep Generative Model through Decoupling Topology and Geometry](dtgbrepgen_a_novel_b_rep_generative_model_through_decoupling_topology.md)** · arXiv : 中国科学技术大学提出 DTGBrepGen——针对 B-rep 拓扑与几何复杂相互依赖、现有方法重几何轻拓扑导致结构有效性差的问题，提出**拓扑-几何解耦框架**：先用两阶段过程（独立建模边-面邻接、边-顶点邻接）生成严格有效的拓扑结构，再用 Transformer 扩散按顺序生成顶点→边→面几何（曲线/曲面用 B-spline 表示，直接学控制点分布，更精确）；在 DeepCAD/ABC/家具数据集上，拓扑有效性与几何精度全面超越 BRepGen 等方法，家具子集（桌/椅/床/沙发）COV/MMD/JSD 全面领先，有效率 88–92%。
 
 **[SolidGen: An Autoregressive Model for Direct B-rep Synthesis](solidgen_an_autoregressive_model_for_direct_b_rep_synthesis.md)** · TMLR : Autodesk 与 TU Munich 等提出 SolidGen——**首个无需 CAD 建模操作序列监督、直接合成 B-rep** 的生成模型：提出 indexed boundary representation 把 B-rep 表示为可学习的数值数组且能完整恢复几何与拓扑，用 Transformer + 两级指针网络逐步生成顶点、边、面；支持类别标签/图像/体素条件生成。顶点/边/面 Top-1 精度达 86%/99%/99%，生成有效率 87%+，是绕过 sketch-extrude 限制、直接生成可编辑 B-rep 的奠基工作。
-
-**[TG-Diff: Coupling Discrete Topology Diffusion and Topology-conditioned Geometry Diffusions for B-Rep Generation](tg_diff_coupling_discrete_topology_diffusion_and_topology_conditioned.md)** · arXiv : 中国科学院大学与 KAUST 提出 TG-Diff——轻量两阶段 B-rep 生成框架，通过解耦拓扑与几何建模实现高效高质量生成：不同于把拓扑表示为顶点/边/面及其关系，TG-Diff **仅用"面集合 + 面邻接关系"表示拓扑**（面中心表示，天然缓解分别生成的面/边/顶点间的几何-拓扑不一致）；用 D3PM 离散扩散生成面邻接（避免自回归的慢推理），用轻量 DiT 条件潜在扩散生成面 latent（拓扑引导几何、更稳定）；仅 82.18M 参数/2.2GFLOPs，DeepCAD 上 Valid 85.6%、COV 77.9%、JSD 1.07 全面超 DTGBrepGen/BrepDiff，拓扑有效率 99.8%。
 
 ### 命令序列生成 { #c2 }
 
@@ -128,8 +128,6 @@ item_total: 29
 
 **[ArtiCAD: Articulated CAD Assembly Design via Multi-Agent Code Generation](articad_articulated_cad_assembly_design_via_multi_agent_code_generation.md)** · arXiv : 北航提出 ArtiCAD——首个无需训练的多 Agent 系统，从文本/图像直接生成可编辑的铰接 CAD 装配体：把复杂任务分给 Design、Generation、Assembly、Review 四个专门 Agent，关键洞察是在**设计阶段而非装配阶段**预测装配关系（用 Connector 显式定义连接点与关节参数），从而绕开当前 LLM/VLM 有限的空间推理能力；配合生成/装配阶段的验证、跨阶段回滚机制、自进化经验库，在三个数据集上验证有效，并可用于需求驱动概念设计、物理原型、URDF 导出具身 AI 资产。
 
-**[MechStyle: Augmenting Generative AI with Mechanical Simulation to Create Stylized and Structurally Viable 3D Models](mechstyle_augmenting_generative_ai_with_mechanical_simulation_to.md)** · SCF : MIT CSAIL 等机构的 MechStyle 把**有限元仿真反馈**接入文本驱动的 3D 风格化流程：风格化模块迭代修改几何，仿真模块对中间模型做力学分析识别高应力区，据此更新 **stylization mask** 抑制对这些区域的修改，从而在"鱼鳞眼镜框保留脆弱鼻梁、花纹药盒保留锐利隔板"等案例中做到**风格化但打印件不折断**（以跌落测试验证）；论文系统比较了三种应力掩码策略与三种自适应调度策略，并给出五个真实应用。
-
 **[PhyScene3D: Physically Consistent Interactive 3D Tabletop Scene Generation](physcene3d_physically_consistent_interactive_3d_tabletop_scene.md)** · arXiv : PhyScene3D 把物理一致的桌面场景生成重构为**"人类式构建过程"（Human-Mimetic Constructive Process）**：用**认知拓扑推理链（CTRC）**做锚点条件的顺序放置（3D AABB 强结构归纳偏置），用**物理感知去噪对齐（PADA）**结合可微分 SDF 与测试时优化把生成场景投影到物理可行流形。质量通过率（τ=7）46.5%（GPT-4o 27.6%），场景级碰撞率 41.6%（参考数据 81.5%，**降 40%**），机器人任务成功率 IID 场景 50.4%（MesaTask 4.6%）。
 
 **[PhysForge: Generating Physics-Grounded 3D Assets for Interactive Virtual World](physforge_generating_physics_grounded_3d_assets_for_interactive.md)** · arXiv : PhysForge（腾讯混元 + HKU 等）提出**解耦两阶段框架**生成物理接地 3D 资产：①VLM 作为"物理架构师"从单图规划**层级物理蓝图**（材料、功能、运动学约束）；②物理接地扩散模型通过 **KineVoxel Injection（KVI）** 把蓝图实现为高保真几何 + 精确关节参数。支撑它的是 **PhysDB**——15 万资产、四层物理标注的大规模数据集。结果：几何 CD 9.21（PhysXGen 9.81）、尺度误差 11.04cm（PhysXGen 25.83cm）、关节轴误差 0.101（Articulate anything 0.608），产出"可直接进仿真"的交互式资产。
@@ -138,13 +136,15 @@ item_total: 29
 
 **[Sketch2Arti: Sketch-based Articulation Modeling of CAD Objects](sketch2arti_sketch_based_articulation_modeling_of_cad_objects.md)** · arXiv : Sketch2Arti 是**首个基于草图的 CAD 物体关节化建模系统**：观察到设计师天然用轻量草图（箭头、笔画）表达部件运动意图，系统让用户从选定视角画 2D 草图指定"怎么动"，自动发现对应可动部件并预测运动参数；支持复杂物体上多关节的迭代建模与细粒度控制（同一车门可画成标准/后铰链/蝴蝶式开启），**类别无关训练**使其泛化到数据集外类别，还能为缺内部结构的壳体模型草图引导补全内部机制。Average-10 F-Score 0.913（FreeArt3D 0.882），关节轴误差 0.220。
 
+**[MechStyle: Augmenting Generative AI with Mechanical Simulation to Create Stylized and Structurally Viable 3D Models](mechstyle_augmenting_generative_ai_with_mechanical_simulation_to.md)** · SCF : MIT CSAIL 等机构的 MechStyle 把**有限元仿真反馈**接入文本驱动的 3D 风格化流程：风格化模块迭代修改几何，仿真模块对中间模型做力学分析识别高应力区，据此更新 **stylization mask** 抑制对这些区域的修改，从而在"鱼鳞眼镜框保留脆弱鼻梁、花纹药盒保留锐利隔板"等案例中做到**风格化但打印件不折断**（以跌落测试验证）；论文系统比较了三种应力掩码策略与三种自适应调度策略，并给出五个真实应用。
+
 ### 3D 资产生成 { #c7 }
+
+**[Text-Image Conditioned 3D Generation (TIGON)](text_image_conditioned_3d_generation_tigon.md)** · arXiv : 上海交通大学、华为与华中科大提出 TIGON——形式化"文本-图像条件 3D 生成"新任务：诊断研究显示即使简单地对文本/图像条件预测做 late fusion，也超过任何单模态模型，揭示强跨模态互补性（图像锚定局部外观、文本补充未观测区域语义）；提出极简双分支 baseline TIGON（独立图文 backbone + 轻量跨模态融合）。文本+图像条件在 View-1 上 CLIP 90.64/FD 82.40，远超图像条件 TRELLIS（88.16/143.58）与文本条件（86.30/148.21），验证视觉-语言互补引导是 3D 生成的重要方向。
 
 **[Hunyuan3D 2.0: Scaling Diffusion Models for High Resolution Textured 3D Assets Generation](hunyuan3d_2_0_scaling_diffusion_models_for_high_resolution_textured_3d.md)** · arXiv : 腾讯 Hunyuan3D 团队提出 Hunyuan3D 2.0——开源的大规模 3D 合成系统，包含两大基础组件：**Hunyuan3D-DiT**（可扩展的 flow-based diffusion transformer，生成与条件图像对齐的几何）+ **Hunyuan3D-Paint**（利用强几何与扩散先验，为生成或手工 mesh 合成高分辨率鲜艳纹理），并配套 Hunyuan3D-Studio 生产平台（支持低模、草图生 3D、动画）；系统评估显示其在几何细节、条件对齐、纹理质量上超越开源与闭源 SOTA，代码与权重公开以填补开源 3D 社区大规模基础模型的空白。
 
 **[InstantMesh: Efficient 3D Mesh Generation from a Single Image with Sparse-view Large Reconstruction Models](instantmesh_efficient_3d_mesh_generation_from_a_single_image_with.md)** · arXiv : 腾讯 ARC Lab 与上海科技大学提出 InstantMesh——前馈式单图 3D 网格生成框架：把现成多视角扩散模型（单图→多视角）与基于 LRM 架构的稀疏视角重建模型（多视角→3D mesh）协同，10 秒内生成多样化高质量 3D 资产，且具显著训练可扩展性；直接输出 mesh（而非 NeRF），避免逐场景优化。LPIPS 0.119、CD 0.177、FS 0.882，全面超越 TripoSR、CRM、LGM 等基线。
-
-**[Text-Image Conditioned 3D Generation (TIGON)](text_image_conditioned_3d_generation_tigon.md)** · arXiv : 上海交通大学、华为与华中科大提出 TIGON——形式化"文本-图像条件 3D 生成"新任务：诊断研究显示即使简单地对文本/图像条件预测做 late fusion，也超过任何单模态模型，揭示强跨模态互补性（图像锚定局部外观、文本补充未观测区域语义）；提出极简双分支 baseline TIGON（独立图文 backbone + 轻量跨模态融合）。文本+图像条件在 View-1 上 CLIP 90.64/FD 82.40，远超图像条件 TRELLIS（88.16/143.58）与文本条件（86.30/148.21），验证视觉-语言互补引导是 3D 生成的重要方向。
 
 **[Unique3D: High-Quality and Efficient 3D Mesh Generation from a Single Image](unique3d_high_quality_and_efficient_3d_mesh_generation_from_a_single.md)** · arXiv : 清华大学与 AVAR Inc. 提出 Unique3D——兼顾高保真度、一致性与效率的单图生 3D 框架：用多视角扩散模型 + 配套法线扩散模型生成多视图图像及其法线图，多级放大策略逐步提升正交多视角分辨率，再用 ISOMER（即时一致网格重建）算法融合颜色与几何先验重建高质量 mesh；30 秒内从单张野外图像生成高保真、带纹理的多样化网格。PSNR 20.06、LPIPS 0.107、F-Score 0.6696 超越 InstantMesh/CRM/Wonder3D，用户研究 Overall Quality 9.02 全面领先。
 
