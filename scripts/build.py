@@ -62,6 +62,21 @@ VENUE_TO_CONF = {
 # 中文标题的手工 slug
 MANUAL_SLUG = {"数据驱动的智能 CAD 研究综述": "data_driven_intelligent_cad_survey"}
 
+# 「3D生成与编辑/」旧总览页的跳转桩（内容已并入首页与顶栏会议入口）
+REDIRECT_INDEX_HTML = """<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="refresh" content="0; url=../">
+<title>3D生成与编辑 · 论文笔记</title>
+<link rel="canonical" href="../">
+</head>
+<body>
+<p>本页已并入首页（按会议聚合 + 聚焦的问题）。<a href="../">前往首页 →</a></p>
+</body>
+</html>
+"""
+
 
 # ---------------------------------------------------------------- 解析工具
 def read(path):
@@ -477,45 +492,11 @@ def main():
             dump_cluster(ci, "c%s" % ci)
         write(os.path.join(conf_dir, "index.md"), "\n".join(lines).rstrip() + "\n")
 
-    # ---- 主题总览
-    lines = [
-        "---",
-        "title: >-",
-        "  %s · %d 篇论文解读" % (TOPIC, total),
-        "description: >-",
-        "  %d 篇论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、"
-        "ACM TOG、TMLR 等来源，聚焦 3D 生成与编辑。" % total,
-        "tags:",
-        '  - "%s"' % TOPIC,
-        '  - "论文解读"',
-        '  - "论文笔记"',
-        "item_total: %d" % total,
-        "---",
-        "",
-        "# 🧊 %s" % TOPIC,
-        "",
-        "**%d** 篇论文解读 · 按会议分类" % total,
-        "",
-        "## 📊 会议分布",
-        "",
-        "| 会议 | 来源 | 篇数 | 索引 |",
-        "|---|---|---|---|",
-    ]
-    for conf in CONFS:
-        cnt = len(by_conf.get(conf, []))
-        lines.append("| %s %s | %s | %d | [%s/index.md](%s/index.md) |"
-                     % (CONF_EMOJI[conf], conf, CONF_DESC[conf], cnt, conf, conf))
-    lines += ["", "## 📂 全部论文", ""]
-    for conf in CONFS:
-        items = by_conf.get(conf, [])
-        if not items:
-            continue
-        lines.append("### %s %s（%d）" % (CONF_EMOJI[conf], conf, len(items)))
-        lines.append("")
-        for n in sorted(items, key=lambda x: (-int(x["year"] or 0), x["h1"])):
-            lines.append("- [%s](%s/%s.md) · %s" % (n["h1"], conf, n["slug"], n["venue_tag"]))
-        lines.append("")
-    write(os.path.join(TOPIC_DIR, "index.md"), "\n".join(lines).rstrip() + "\n")
+    # ---- 旧总览页的跳转桩
+    # 「3D生成与编辑/」总览页（会议分布表 + 全部论文清单）已被首页会议卡片与
+    # 顶栏会议入口取代，页面本身不再生成；但旧链接仍可能存在，
+    # 这里留一个静态跳转桩指回首页，避免 404。
+    write(os.path.join(TOPIC_DIR, "index.html"), REDIRECT_INDEX_HTML)
 
     # ---- 逐篇：研究问题与解决方法
     lines = [

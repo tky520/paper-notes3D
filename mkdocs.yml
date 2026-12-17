@@ -1,5 +1,5 @@
 site_name: 3D 生成与编辑论文笔记
-site_description: 3D 生成与编辑方向论文解读合集（105 篇）
+site_description: 3D 生成与编辑方向论文解读合集（106 篇）
 site_url: https://tky520.github.io/paper-notes3D/
 repo_url: https://github.com/tky520/paper-notes3D
 repo_name: tky520/paper-notes3D
@@ -95,7 +95,6 @@ extra:
 nav:
   - 首页: index.md
   - 3D生成与编辑:
-      - 总览: 3D生成与编辑/index.md
       - 逐篇问题与方法: 3D生成与编辑/问题与方法.md
       - 按问题聚类: 3D生成与编辑/问题聚类.md
       - SIGGRAPH: 3D生成与编辑/SIGGRAPH/index.md
