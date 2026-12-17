@@ -2,7 +2,7 @@
 
 **5 分钟读懂一篇论文，一个仓库读懂 3D 生成与编辑。**
 
-- 📖 **105** 篇论文解读（B-rep / CAD 生成、仿真反馈对齐、结构强度优化、关节化建模）
+- 📖 **106** 篇论文解读（B-rep / CAD 生成、仿真反馈对齐、结构强度优化、关节化建模）
 - 🏛️ 覆盖 SIGGRAPH · CVPR · AAAI · ICLR · ICML · NeurIPS · ICCV · ECCV，以及 arXiv / TMLR / 期刊
 - 🔬 每篇含：一句话总结 · 背景与动机 · 核心问题 · 方法详解 · 实验关键数据 · 与相关工作对比 · 局限与展望
 - 🔄 持续更新中
@@ -23,13 +23,13 @@
 | 🧠 NeurIPS | NeurIPS | 11 | [NeurIPS/index.md →](docs/3D生成与编辑/NeurIPS/index.md) |
 | 📹 ICCV | ICCV | 6 | [ICCV/index.md →](docs/3D生成与编辑/ICCV/index.md) |
 | 👁️ ECCV | ECCV | 2 | [ECCV/index.md →](docs/3D生成与编辑/ECCV/index.md) |
-| 📂 others | arXiv / TMLR / 期刊 / 专题会议 | 28 | [others/index.md →](docs/3D生成与编辑/others/index.md) |
+| 📂 others | arXiv / TMLR / 期刊 / 专题会议 | 29 | [others/index.md →](docs/3D生成与编辑/others/index.md) |
 
 ## 🗂️ 研究领域
 
 | 文件夹 | 领域 | 笔记数 |
 |---|---|---|
-| `3D生成与编辑/` | 🧊  3D 生成与编辑 | 105 |
+| `3D生成与编辑/` | 🧊  3D 生成与编辑 | 106 |
 
 ## 📂 目录结构
 
@@ -38,8 +38,11 @@ docs/
 ├── index.md                              # 站点首页（总索引）
 └── 3D生成与编辑/
     ├── index.md                          # 领域索引（会议分布 + 全部论文清单）
+    ├── 问题与方法.md                     # 逐篇：核心问题 × 解决方法对照表
+    ├── 问题聚类.md                       # 9 个聚焦的问题簇（问题 / 趋势 / 局限）
+    ├── _conf_nav.json                    # 顶栏会议导航清单（由 hooks/conference_nav.py 注入）
     ├── SIGGRAPH/
-    │   ├── index.md                      # 会议索引（按年份聚合）
+    │   ├── index.md                      # 会议索引（按问题簇聚合）
     │   ├── brepdiff_single_stage_b_rep_diffusion_model.md
     │   └── ...
     ├── CVPR/
@@ -51,7 +54,10 @@ docs/
     ├── ECCV/
     └── others/                           # arXiv / TMLR / 期刊 / 专题会议
 scripts/
-└── build.py                              # 由解读笔记一键生成 docs/ 与索引
+├── build.py                              # 由解读笔记一键生成 docs/ 与索引
+└── clusters.py                           # 9 个问题簇的定义与校验
+hooks/
+└── conference_nav.py                     # MkDocs hook：注入顶栏会议导航
 ```
 
 ## 📄 笔记格式
@@ -89,6 +95,8 @@ python scripts/build.py    # 重新生成 docs/ 与全部索引，并自动重�
 
 ## 🔄 更新日志
 
+- **v1.2.0**（2026-12-17）：106 篇；首页与会议索引页取消按年份切分，改为「会议 → 聚焦的问题簇」；顶栏新增各会议快捷入口行；配色与字体对齐 papernotes.org（主色 `#2b2d42`、强调色 `#7c4dff`、系统字体栈）
+- **v1.1.0**（2026-12-16）：新增「逐篇问题与方法」「问题聚类」两页
 - **v1.0.0**（2026-12-11）：首批 91 篇（ima 知识库导出去重）+ 2026-12 新增 5 篇 SIGGRAPH 2026 B-rep/CAD 生成论文解读，共 105 篇，覆盖 9 个会议/来源分类
 
 ## 📄 License
