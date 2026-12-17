@@ -1,8 +1,8 @@
 ---
 title: >-
-  3D生成与编辑 · others 论文汇总 · 29 篇论文解读
+  3D生成与编辑 · others 论文汇总 · 30 篇论文解读
 description: >-
-  29 篇 others（arXiv / TMLR / 期刊 / 专题会议）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
+  30 篇 others（arXiv / TMLR / 期刊 / 专题会议）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
 tags:
   - "others"
   - "3D生成与编辑"
@@ -21,6 +21,8 @@ item_list:
     t: "CAD Designer: Conceptual CAD Model Generation with a General-Purpose Agent"
   - u: "cadmium_fine_tuning_code_language_models_for_text_driven_sequential/"
     t: "CADmium: Fine-Tuning Code Language Models for Text-Driven Sequential CAD Design"
+  - u: "muse_benchmarking_assembly_structure_and_interface_geometry_in_multi/"
+    t: "MUSE: Benchmarking Assembly Structure and Interface Geometry in Multi-Component Text-to-CAD Generation"
   - u: "physcene3d_physically_consistent_interactive_3d_tabletop_scene/"
     t: "PhyScene3D: Physically Consistent Interactive 3D Tabletop Scene Generation"
   - u: "physforge_generating_physics_grounded_3d_assets_for_interactive/"
@@ -67,16 +69,16 @@ item_list:
     t: "SolidGen: An Autoregressive Model for Direct B-rep Synthesis"
   - u: "neural_discrete_representation_learning_vq_vae/"
     t: "Neural Discrete Representation Learning (VQ-VAE)"
-item_total: 29
+item_total: 30
 ---
 
 # 📂 others
 
-**3D生成与编辑** · **29** 篇论文解读 · arXiv / TMLR / 期刊 / 专题会议
+**3D生成与编辑** · **30** 篇论文解读 · arXiv / TMLR / 期刊 / 专题会议
 
 📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (17)](../SIGGRAPH/index.md) · [📷 CVPR (24)](../CVPR/index.md) · [🤖 AAAI (4)](../AAAI/index.md) · [🔬 ICLR (8)](../ICLR/index.md) · [🧪 ICML (5)](../ICML/index.md) · [🧠 NeurIPS (11)](../NeurIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (2)](../ECCV/index.md)
 
-## 全部论文（29 篇）
+## 全部论文（30 篇）
 
 ### 综述 { #c0 }
 
@@ -113,6 +115,8 @@ item_total: 29
 ### LLM 生成代码 { #c3 }
 
 **[CAD Designer: Conceptual CAD Model Generation with a General-Purpose Agent](cad_designer_conceptual_cad_model_generation_with_a_general_purpose.md)** · CAD : 浙江大学提出 CAD Designer——LLM 驱动的概念 CAD 设计 Agent：接受文本描述+草图输入，通过与用户交互对话澄清/细化需求，基于显式上下文命令范式 ECIP（在 CadQuery 上的轻量 API 层）生成高质量建模代码，生成过程中融入迭代视觉反馈提升质量，设计案例存入结构化知识库实现知识持续积累与代码生成改进，概念 CAD 生成超代表性基线。
+
+**[MUSE: Benchmarking Assembly Structure and Interface Geometry in Multi-Component Text-to-CAD Generation](muse_benchmarking_assembly_structure_and_interface_geometry_in_multi.md)** · arXiv : 香港理工与岭南大学提出 MUSE——首个面向**多组件 text-to-CAD** 的评测基准，把「装配结构」与「接口几何」从隐含的图形关系变成**可程序化验证的显式数据结构**：每个实例配一份自然语言设计描述 D 和一张物理装配图 G（节点=组件+语义标签，边=接口类型+参考间隙及允许区间），并提出 SIE 评测框架，直接在 STEP 的 B-rep 上测量组件对应、连通性、接口类型与接口间隙，配上代码/几何/功能三道检查组成五道漏斗；在 6 个闭源 + 10 个开源模型上评测 106 个实例，最强的 GPT-6 Astra 执行成功率 99.06%，联合成功率却只有 57.55%，证明「代码能跑」远不等于「装配正确」。
 
 **[RLCAD: Reinforcement Learning Training Gym for Revolution-Involved CAD Command Sequence Generation](rlcad_reinforcement_learning_training_gym_for_revolution_involved_cad.md)** · CAD : 浙江大学提出 RLCAD——首个面向参数化 CAD 命令序列生成的强化学习训练 Gym，配套 RL 算法从 B-Rep 几何生成命令序列：把 B-Rep 表示为面邻接图用 GNN 编码，策略网络输出动作（含起始面等四元素），gym 结合历史动作生成几何反馈给策略网络，用生成与目标几何差异作奖励更新；支持超越 sketch/布尔/拉伸的**旋转（revolution）操作**，从 B-Rep 生成命令序列达 SOTA。
 

@@ -58,13 +58,14 @@ CLUSTERS = [
                    "工具调用、自精化、多智能体分工（规划—编码—审查）都是这一思路的展开。"
                    "二是**监督信号从「像不像参考形状」转向「可执行 + 几何有效 + 参数精确」**：引入强化学习做几何奖励优化，"
                    "并让模型在生成时能引用 B-rep 图元（解决倒角圆角等需要选面选边的高级操作）。"
-                   "三是**数据从人工标注转向自动合成**：用 agent 在带反馈的 CAD 环境里自举出大规模可执行程序，替代稀缺的人工标注与构造历史数据。",
-        "limitation": "数据集稀缺、模型在预测时对细粒度特征的感知不足",
+                   "三是**数据从人工标注转向自动合成**：用 agent 在带反馈的 CAD 环境里自举出大规模可执行程序，替代稀缺的人工标注与构造历史数据。"
+                   "四是**评测维度从「能执行」深入到「装配正确」**：新一代基准开始直接测量组件对应、连通性、接口类型与接口间隙，把多组件装配的正确性从形状相似度里剥出来。",
+        "limitation": "数据集稀缺、模型在预测时对细粒度特征的感知不足；对多组件装配的结构与接口语义建模仍然薄弱",
         "limitation_label": "存在的不足",
         "papers": ["cad_coder_text_to_cad", "cad_assistant_", "seek_cad_", "recad_", "nurbgen_",
                    "towards_high_fidelity_cad_generation", "cad_designer_", "multi_agent_cad_code",
                    "rlcad_", "gift_", "zero_to_cad_", "tracecad_", "multimat_", "cadfs_",
-                   "learning_hierarchical_and_geometry_aware"],
+                   "learning_hierarchical_and_geometry_aware", "muse_benchmarking"],
     },
     {
         "title": "CAD 编辑：如何只改该改的地方",
