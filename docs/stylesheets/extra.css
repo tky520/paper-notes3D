@@ -96,7 +96,7 @@ body {
 }
 .hero .github-link {
   display: inline-block;
-  margin-top: 0.8rem;
+  margin-top: 0;
   padding: 0.45rem 1.4rem;
   border-radius: 2rem;
   background: var(--md-accent-fg-color);
@@ -108,6 +108,35 @@ body {
 }
 .hero .github-link:hover {
   opacity: 0.85;
+}
+
+/* ── hero 按钮行：逐篇问题与方法 + GitHub ── */
+.hero .hero-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin-top: 1.1rem;
+}
+/* markdown 链接会被包一层 <p>，用 display:contents 消掉盒子，让 <a> 直接成为 flex 项 */
+.hero .hero-actions p {
+  display: contents;
+}
+.hero .hero-link {
+  display: inline-block;
+  padding: 0.45rem 1.4rem;
+  border-radius: 2rem;
+  border: 1px solid var(--md-accent-fg-color);
+  color: var(--md-accent-fg-color) !important;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none !important;
+  transition: background-color 0.2s, color 0.2s;
+}
+.hero .hero-link:hover {
+  background: var(--md-accent-fg-color);
+  color: #fff !important;
 }
 
 /* ── 会议卡片网格 ── */
@@ -262,6 +291,18 @@ body {
 .conf-card .area-tag:focus-visible {
   outline: 2px solid var(--md-accent-fg-color);
   outline-offset: 2px;
+}
+
+/* ── 侧边栏：解除 tabs 模式「只显示当前分支」的限制 ──
+   Material 在 navigation.tabs 开启时给主导航加 .md-nav--lifted，
+   其 CSS 会把所有非当前顶栏项 display:none，侧边栏只剩当前会议一项。
+   我们的 nav 已平铺为「首页 + 各会议」，需要全部平铺显示。 */
+.md-nav--lifted > .md-nav__list > .md-nav__item {
+  display: block;
+}
+/* lifted 模式下当前项默认不可点击，平铺后要恢复 */
+.md-nav--lifted > .md-nav__list > .md-nav__item--active > .md-nav__link:not(.md-nav__container) {
+  pointer-events: auto;
 }
 
 /* ── 顶栏「全部会议」下拉 ── */

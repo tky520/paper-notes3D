@@ -93,16 +93,15 @@ extra:
       link: https://github.com/tky520/paper-notes3D
 
 nav:
+  # 侧边栏平铺：首页 + 各会议。不设「3D生成与编辑」分组，
+  # 避免多出一层无信息量的层级（顶栏同时也是这 10 项）。
   - 首页: index.md
-  - 3D生成与编辑:
-      - 逐篇问题与方法: 3D生成与编辑/问题与方法.md
-      - 按问题聚类: 3D生成与编辑/问题聚类.md
-      - SIGGRAPH: 3D生成与编辑/SIGGRAPH/index.md
-      - CVPR: 3D生成与编辑/CVPR/index.md
-      - AAAI: 3D生成与编辑/AAAI/index.md
-      - ICLR: 3D生成与编辑/ICLR/index.md
-      - ICML: 3D生成与编辑/ICML/index.md
-      - NeurIPS: 3D生成与编辑/NeurIPS/index.md
-      - ICCV: 3D生成与编辑/ICCV/index.md
-      - ECCV: 3D生成与编辑/ECCV/index.md
-      - others: 3D生成与编辑/others/index.md
+  - SIGGRAPH: 3D生成与编辑/SIGGRAPH/index.md
+  - CVPR: 3D生成与编辑/CVPR/index.md
+  - AAAI: 3D生成与编辑/AAAI/index.md
+  - ICLR: 3D生成与编辑/ICLR/index.md
+  - ICML: 3D生成与编辑/ICML/index.md
+  - NeurIPS: 3D生成与编辑/NeurIPS/index.md
+  - ICCV: 3D生成与编辑/ICCV/index.md
+  - ECCV: 3D生成与编辑/ECCV/index.md
+  - others: 3D生成与编辑/others/index.md

@@ -5,17 +5,21 @@
      高亮按当前页所属会议判定（论文页也能正确高亮所属会议）；
   3) 右侧保留「全部会议」下拉菜单。
 
-  注意：nav 里的「3D生成与编辑」是分区（含子项），顶栏不再显示这一项——
-  顶栏只留「首页 + 各会议」，与 papernotes.org 一致；
-  该分区仍完整保留在左侧侧边栏里（逐篇问题与方法 / 按问题聚类 / 各会议）。
+  注意：
+  - nav 已平铺为「首页 + 各会议」（侧边栏不再有「3D生成与编辑」分组），
+    所以顶栏只取 nav 里的首页项，各会议 tab 统一由 conference_nav 提供，
+    两者不重叠。
+  - Material 会把「3D生成与编辑」整个分区在任意子页都标为 active，
+    与会议 tab 撞车。这里在会议页上压制分区的高亮，保证同一时刻只有一个 active。
 -#}
 {% set cur_src = (page.file.src_path | replace("\\", "/")) if (page and page.file) else "" %}
 <nav class="md-tabs" aria-label="{{ lang.t('tabs') }}" data-md-component="tabs">
   <div class="md-grid">
     <ul class="md-tabs__list">
-      {#- 只渲染叶子节点（首页）；分区（3D生成与编辑）不在顶栏出现 -#}
+      {#- 首页（nav 根级 index.md：MkDocs 给它的 url 是空串，过滤器渲染成 "."）；
+          其余 nav 项都是会议，由下面 conference_nav 统一渲染，两者不重叠 -#}
       {% for nav_item in nav.items %}
-        {% if not nav_item.children %}
+        {% if not nav_item.url or nav_item.url == "." %}
         <li class="md-tabs__item{% if nav_item.active %} md-tabs__item--active{% endif %}">
           <a href="{{ nav_item.url | url }}" class="md-tabs__link">🏠 {{ nav_item.title }}</a>
         </li>

@@ -29,7 +29,13 @@ hide:
 [<span class="stat-number">9</span><span class="stat-label">个聚焦问题 →</span>](3D生成与编辑/问题聚类.md){ .stat .stat--link }
 </div>
 
+<div class="hero-actions" markdown>
+
+[逐篇问题与方法 →](3D生成与编辑/问题与方法.md){ .hero-link }
+
 <a class="github-link" href="https://github.com/tky520/paper-notes3D">GitHub 仓库 →</a>
+
+</div>
 
 </div>
 
