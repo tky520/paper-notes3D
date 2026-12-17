@@ -1,4 +1,33 @@
 /* ──────────────────────────────────────────────────────────────
+   主题配色与字体：对齐 papernotes.org（zhaoyang97/Paper-Notes，CC BY-NC-SA 4.0）
+   主色 #2b2d42（深蓝灰）+ 强调色 #7c4dff（紫），系统字体栈（不依赖 CDN）
+   ────────────────────────────────────────────────────────────── */
+
+/* ── 主色 / 强调色（primary: custom 时由这里定义） ── */
+/* 浅色模式：自定义深蓝灰顶栏（与 papernotes.org 一致） */
+:root,
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #2b2d42;
+  --md-primary-fg-color--light: #3d3f5c;
+  --md-primary-fg-color--dark: #1a1b2e;
+  --md-accent-fg-color: #7c4dff;
+}
+
+/* 深色模式：顶栏交回 Material 处理（跟随深色背景），只把强调色调亮 */
+[data-md-color-scheme="slate"] {
+  --md-accent-fg-color: #a78bfa;
+}
+
+/* ── 字体：系统字体栈，避免依赖 Google Fonts CDN ── */
+body {
+  --md-text-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue",
+    Helvetica, Arial, sans-serif;
+  --md-code-font-family: SFMono-Regular, Consolas, "Liberation Mono", Menlo,
+    "Courier New", monospace;
+}
+
+/* ──────────────────────────────────────────────────────────────
    首页样式：hero + 会议卡片网格（每个会议一张卡片，不按年份切分）
    结构与配色对齐 papernotes.org（zhaoyang97/Paper-Notes，CC BY-NC-SA 4.0）：
    hero → hr → conf-grid → conf-card → area-groups → area-group → area-tag

@@ -23,21 +23,19 @@ theme:
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: indigo
-      accent: indigo
+      primary: custom
+      accent: deep purple
       toggle:
         icon: material/weather-night
         name: 切换到深色模式
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: indigo
-      accent: indigo
+      primary: custom
+      accent: deep purple
       toggle:
         icon: material/weather-sunny
         name: 切换到浅色模式
-  font:
-    text: Noto Sans SC
-    code: JetBrains Mono
+  font: false
 
 plugins:
   - search:
