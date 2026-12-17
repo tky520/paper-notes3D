@@ -83,15 +83,16 @@ CLUSTERS = [
     {
         "title": "物理可行性与可用性：让生成结果真的能用",
         "problem": "让生成结果在物理上站得住、动得了、能承重。",
-        "summary": "趋势有三条。一是**物理约束的注入方式逐步前移**：从生成后修正（test-time 优化），到训练时对齐（用仿真器打分做 DPO/RL），再到把物理属性作为生成条件——推理成本越来越低。二是**覆盖的物理性质不断扩展**：从单物体的稳定性，扩展到多物体场景的接触与支撑、结构强度与可制造性、以及关节运动学。三是**评价信号回传与数据成为胜负手**：用偏好反馈闭环（Circular-DPO）与文本引导注意力（X-Mesh）把末端评价跨阶段回传到生成器，同时物理属性、关节化与场景接触数据集陆续出现；但各类性质与风格化各用各的评测，尚无统一基准。",
-        "limitation": "四类物理性质各用各的评测，尚无统一基准；物理评估不可微，反馈信号难直接传回生成器；对齐/风格化方法尚处早期，稳定性与泛化未验证",
+        "summary": "趋势有三条。一是**物理反馈从生成后修正走向训练时对齐与条件注入**：从 test-time 优化，到用仿真器打分做 DPO/RL，再到把物理属性作为生成条件——推理成本越来越低。二是**仿真加速让物理评估进得了闭环**：用代理模型直接预测位移/应力/压力场，把分钟级 FEA/CFD 压到秒级，并从单次预测走向预算感知的 propose-evaluate-refine 闭环，甚至用 agent/MCP 把自然语言翻译成仿真命令。三是**评价信号回传与数据成为胜负手**：用偏好反馈闭环（Circular-DPO）与文本引导注意力（X-Mesh）把末端评价跨阶段回传到生成器，同时物理属性、关节化与场景接触数据集陆续出现；但各类性质各用各的评测，尚无统一基准。",
+        "limitation": "四类物理性质各用各的评测，尚无统一基准；物理评估不可微，反馈信号难直接传回生成器；代理模型精度受训练分布限制、新工况泛化有限；对齐/风格化方法尚处早期",
         "limitation_label": "存在的不足",
         "papers": ["atlas3d_", "physically_compatible_", "dso_", "mechstyle_", "physx_3d_", "physforge_",
                    "physcene3d_", "parse_",
                    "stress_relief_", "worst_case_structural", "stochastic_structural", "field_optimization_",
                    "articulate_anything_", "lam_", "particulate_", "instruct_particulate_",
                    "sketch2arti_", "articad_", "articraft_", "partnet_",
-                   "circular_dpo_", "x_mesh_"],
+                   "circular_dpo_", "x_mesh_",
+                   "point_deeponet_", "aeroagent_", "agentic_ai_for_conversational"],
     },
     {
         "title": "3D 资产（mesh / 纹理）生成：如何又快又好看",
@@ -104,14 +105,6 @@ CLUSTERS = [
                    "text_image_conditioned", "objaverse_"],
     },
 
-    {
-        "title": "仿真加速：用代理模型替代昂贵求解器",
-        "problem": "用代理模型替代昂贵求解器，让物理评估能进生成闭环。",
-        "summary": "趋势有三条。一是**用代理模型直接预测物理场**：以点云或几何为输入，同时预测位移场、应力场、压力场等，把分钟级的 FEA/CFD 压到秒级（约两个数量级加速）。二是**从单次预测走向预算感知的闭环**：propose-evaluate-refine 式迭代，把高保真求解器的调用次数降下来。三是**从专用模型走向自然语言接口**：用 agent / MCP 把自然语言翻译成仿真命令，降低使用门槛。",
-        "limitation": "代理模型精度受训练分布限制，新几何/新工况泛化有限；缺统一基准",
-        "limitation_label": "存在的不足",
-        "papers": ["point_deeponet_", "aeroagent_", "agentic_ai_for_conversational"],
-    },
 
 
     {
