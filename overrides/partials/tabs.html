@@ -1,30 +1,21 @@
 {#-
   覆盖 Material 默认的 tabs 局部（对齐 papernotes.org 的顶栏形态）：
-  1) 「🏠 首页」+「3D生成与编辑」分区入口；
+  1) 「🏠 首页」；
   2) 同一行追加各会议快捷入口（🎨 SIGGRAPH / 📷 CVPR / …），
      高亮按当前页所属会议判定（论文页也能正确高亮所属会议）；
   3) 右侧保留「全部会议」下拉菜单。
 
-  注意：Material 会把「3D生成与编辑」整个分区在任意子页都标为 active，
-  与会议 tab 撞车。这里在会议页上压制分区的高亮，保证同一时刻只有一个 active。
+  注意：nav 里的「3D生成与编辑」是分区（含子项），顶栏不再显示这一项——
+  顶栏只留「首页 + 各会议」，与 papernotes.org 一致；
+  该分区仍完整保留在左侧侧边栏里（逐篇问题与方法 / 按问题聚类 / 各会议）。
 -#}
-{% import "partials/tabs-item.html" as item with context %}
 {% set cur_src = (page.file.src_path | replace("\\", "/")) if (page and page.file) else "" %}
-{% set ns = namespace(conf_active=false) %}
-{% for c in config.extra.conference_nav %}
-  {% if cur_src.startswith(c.src_prefix) %}{% set ns.conf_active = true %}{% endif %}
-{% endfor %}
 <nav class="md-tabs" aria-label="{{ lang.t('tabs') }}" data-md-component="tabs">
   <div class="md-grid">
     <ul class="md-tabs__list">
+      {#- 只渲染叶子节点（首页）；分区（3D生成与编辑）不在顶栏出现 -#}
       {% for nav_item in nav.items %}
-        {% if nav_item.children %}
-          {% set first = nav_item.children | first %}
-          {% set is_active = nav_item.active and not ns.conf_active %}
-          <li class="md-tabs__item{% if is_active %} md-tabs__item--active{% endif %}">
-            <a href="{{ first.url | url }}" class="md-tabs__link">{{ nav_item.title }}</a>
-          </li>
-        {% else %}
+        {% if not nav_item.children %}
         <li class="md-tabs__item{% if nav_item.active %} md-tabs__item--active{% endif %}">
           <a href="{{ nav_item.url | url }}" class="md-tabs__link">🏠 {{ nav_item.title }}</a>
         </li>
