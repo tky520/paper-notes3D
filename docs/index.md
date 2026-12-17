@@ -35,32 +35,6 @@ hide:
 
 ---
 
-## 🗂️ 会议 · 年份速览
-
-<div class="conf-nav" markdown>
-
-[SIGGRAPH 2026 / 2025 / 2024 / 2021 / 2016 / 2013 / 2012](#siggraph-2026){ .conf-nav-item }
-
-[CVPR 2026 / 2025 / 2024 / 2023 / 2019](#cvpr-2026){ .conf-nav-item }
-
-[AAAI 2027 / 2026 / 2025](#aaai-2027){ .conf-nav-item }
-
-[ICLR 2026 / 2025 / 2022](#iclr-2026){ .conf-nav-item }
-
-[ICML 2026 / 2025 / 2021](#icml-2026){ .conf-nav-item }
-
-[NeurIPS 2026 / 2025 / 2024 / 2023 / 2017](#neurips-2026){ .conf-nav-item }
-
-[ICCV 2025 / 2023 / 2021](#iccv-2025){ .conf-nav-item }
-
-[ECCV 2026](#eccv-2026){ .conf-nav-item }
-
-[others 2026 / 2025 / 2024 / 2023 / 2017](#others-2026){ .conf-nav-item }
-
-</div>
-
----
-
 <div class="conf-card" markdown>
 
 ### 🎨 [SIGGRAPH](3D生成与编辑/SIGGRAPH/index.md)

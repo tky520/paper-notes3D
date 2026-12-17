@@ -617,12 +617,6 @@ def main():
     def cshort(ci):
         return CLUSTER_SHORT.get(ci, CLUSTERS[ci]["title"][:10])
 
-    # 顶部「会议·年份」快捷导航：每个有论文的 (会议, 年份) 一个锚点
-    conf_year_pairs = collections.defaultdict(set)
-    for n in keep:
-        if n["year"]:
-            conf_year_pairs[n["conf"]].add(n["year"])
-
     lines = [
         "---",
         "title: >-",
@@ -663,21 +657,7 @@ def main():
         "",
         "---",
         "",
-        '## 🗂️ 会议 · 年份速览',
-        "",
-        '<div class="conf-nav" markdown>',
-        "",
     ]
-    # 顶部导航：每个会议下按年份降序列锚点
-    for conf in CONFS:
-        yrs = sorted(conf_year_pairs.get(conf, []), key=lambda y: -int(y))
-        if not yrs:
-            continue
-        anchor = "%s-%s" % (conf.lower(), yrs[0])
-        label = "%s %s" % (conf, " / ".join(yrs))
-        lines.append("[%s](#%s){ .conf-nav-item }" % (label, anchor))
-        lines.append("")
-    lines += ["</div>", "", "---", ""]
 
     # 主体：会议 → 年份 → 问题簇 → 论文
     for conf in CONFS:
