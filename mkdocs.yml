@@ -9,6 +9,7 @@ copyright: "&copy; 2026 · 内容采用 CC BY-NC-SA 4.0 授权"
 theme:
   name: material
   language: zh
+  custom_dir: overrides
   features:
     - navigation.instant
     - navigation.tracking
@@ -46,6 +47,7 @@ plugins:
 
 hooks:
   - hooks/strip_front_matter.py
+  - hooks/conference_nav.py
 
 markdown_extensions:
   - abbr
@@ -82,6 +84,7 @@ extra_javascript:
   - javascripts/mathjax-tex-mml-chtml.js
   - javascripts/mermaid.min.js
   - javascripts/mermaid-init.js
+  - javascripts/pn-conferences.js
 
 extra_css:
   - stylesheets/extra.css

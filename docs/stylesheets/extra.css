@@ -1,7 +1,8 @@
 /* ──────────────────────────────────────────────────────────────
-   首页样式：hero + 统计数字 + 会议卡片网格
-   设计参考 papernotes.org（zhaoyang97/Paper-Notes，CC BY-NC-SA 4.0），
-   本文件为按本仓库主题色改写的版本。
+   首页样式：hero + 会议 × 年份卡片网格
+   结构与配色对齐 papernotes.org（zhaoyang97/Paper-Notes，CC BY-NC-SA 4.0）：
+   hero → hr → conf-grid → conf-card → area-groups → area-group → area-tag
+   「领域」一维替换为本站的「聚焦的问题」（问题簇）。
    ────────────────────────────────────────────────────────────── */
 
 /* ── 隐藏首页的侧边栏开关（桌面端） ── */
@@ -14,33 +15,50 @@
 /* ── Hero ── */
 .hero {
   text-align: center;
-  padding: 1.2rem 0 0.6rem;
+  padding: 1rem 0 0.5rem;
 }
 .hero h1 {
   font-size: 2.2rem !important;
-  margin-bottom: 0.3rem !important;
+  margin-bottom: 0.2rem !important;
 }
 .hero .hero-subtitle {
   color: var(--md-default-fg-color--light);
-  font-size: 1.02rem;
-  line-height: 1.7;
+  font-size: 1.05rem;
   margin-bottom: 0;
 }
 .hero .hero-stats {
   display: flex;
   justify-content: center;
-  gap: 2.2rem;
-  margin: 0.9rem 0 0.4rem;
+  gap: 2rem;
+  margin: 0.6rem 0 0.3rem;
   flex-wrap: wrap;
+}
+/* markdown 链接会被包一层 <p>，用 display:contents 消掉盒子，让 <a> 直接成为 flex 项 */
+.hero .hero-stats p {
+  display: contents;
 }
 .hero .stat {
   text-align: center;
 }
+.hero a.stat--link {
+  display: inline-block;
+  padding: 0.3rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.08);
+  color: inherit;
+  text-decoration: none !important;
+  transition: background-color 140ms ease, border-color 140ms ease, transform 140ms ease;
+}
+.hero a.stat--link:hover {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: translateY(-1px);
+}
 .hero .stat-number {
   display: block;
-  font-size: 1.9rem;
+  font-size: 1.8rem;
   font-weight: 700;
-  line-height: 1.2;
   color: var(--md-accent-fg-color);
 }
 .hero .stat-label {
@@ -49,7 +67,7 @@
 }
 .hero .github-link {
   display: inline-block;
-  margin-top: 0.9rem;
+  margin-top: 0.8rem;
   padding: 0.45rem 1.4rem;
   border-radius: 2rem;
   background: var(--md-accent-fg-color);
@@ -71,18 +89,23 @@
   margin: 1.5rem 0;
 }
 @media (max-width: 960px) {
-  .conf-grid { grid-template-columns: repeat(2, 1fr); }
+  .conf-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 @media (max-width: 600px) {
-  .conf-grid { grid-template-columns: 1fr; }
+  .conf-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .conf-card {
+  position: relative;
   border: 1px solid var(--md-default-fg-color--lightest);
   border-radius: 8px;
-  padding: 1.1rem 1.3rem 1.2rem;
-  background: var(--md-default-bg-color);
+  padding: 1.2rem 1.5rem;
   transition: box-shadow 0.2s, transform 0.15s;
+  background: var(--md-default-bg-color--light, var(--md-default-bg-color));
 }
 .conf-card:hover {
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
@@ -96,7 +119,8 @@
 }
 .conf-card h3 {
   margin: 0 0 0.3rem 0 !important;
-  font-size: 1.12rem;
+  padding-right: 3.2rem;
+  font-size: 1.15rem;
 }
 .conf-card h3 a {
   color: var(--md-default-fg-color) !important;
@@ -104,9 +128,42 @@
 }
 .conf-card .conf-count {
   color: var(--md-default-fg-color--light);
-  font-size: 0.82rem;
-  margin-bottom: 0.7rem;
+  font-size: 0.85rem;
+  margin-bottom: 0.6rem;
 }
+
+/* 「最新」角标 */
+.conf-card .conf-new-badge {
+  position: absolute;
+  top: 0.78rem;
+  right: 0.82rem;
+  padding: 0.24rem 0.46rem 0.2rem;
+  border: 2px solid #d9364e;
+  border-radius: 2px;
+  background: rgba(217, 54, 78, 0.04);
+  box-shadow: 2px 2px 0 rgba(217, 54, 78, 0.16);
+  color: #d9364e;
+  font-size: 0.6rem;
+  font-weight: 900;
+  line-height: 1;
+  transform: rotate(5deg);
+}
+.conf-card .conf-new-badge::after {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  border: 1px solid currentColor;
+  opacity: 0.48;
+  pointer-events: none;
+}
+[data-md-color-scheme="slate"] .conf-card .conf-new-badge {
+  border-color: #ff5d73;
+  background: rgba(255, 93, 115, 0.05);
+  box-shadow: 2px 2px 0 rgba(255, 93, 115, 0.18);
+  color: #ff6b7f;
+}
+
+/* ── 问题大类分组 ── */
 .conf-card .area-groups {
   display: flex;
   flex-direction: column;
@@ -123,19 +180,24 @@
   letter-spacing: 0.05em;
   opacity: 0.85;
 }
+
+/* ── 聚焦的问题（芯片） ── */
 .conf-card .area-tags {
   display: flex;
   flex-wrap: wrap;
   gap: 0.4rem;
 }
+.conf-card .area-tags p {
+  display: contents;
+}
 .conf-card .area-tag {
   display: inline-flex;
   align-items: center;
   gap: 0.22rem;
-  background: color-mix(in srgb, var(--md-accent-fg-color) 9%, transparent);
+  background: rgba(124, 77, 255, 0.08);
   color: var(--md-accent-fg-color) !important;
   padding: 0.2rem 0.55rem 0.22rem;
-  border: 1px solid color-mix(in srgb, var(--md-accent-fg-color) 26%, transparent);
+  border: 1px solid rgba(124, 77, 255, 0.24);
   border-radius: 6px;
   font-size: 0.75rem;
   font-weight: 600;
@@ -153,11 +215,16 @@
   opacity: 0.65;
   transform: translateY(-0.02rem);
 }
+[data-md-color-scheme="slate"] .conf-card .area-tag {
+  background: rgba(167, 139, 250, 0.12);
+  border-color: rgba(167, 139, 250, 0.28);
+  color: rgba(255, 255, 255, 0.62) !important;
+}
 .conf-card .area-tag:hover {
   background: var(--md-accent-fg-color);
   border-color: var(--md-accent-fg-color);
   color: #fff !important;
-  box-shadow: 0 2px 10px color-mix(in srgb, var(--md-accent-fg-color) 30%, transparent);
+  box-shadow: 0 2px 10px rgba(124, 77, 255, 0.22);
   transform: translateY(-1px);
 }
 .conf-card .area-tag:active {
@@ -167,48 +234,91 @@
   outline: 2px solid var(--md-accent-fg-color);
   outline-offset: 2px;
 }
-.conf-card .area-more {
-  display: inline-block;
-  margin-top: 0.7rem;
-  font-size: 0.78rem;
-  font-weight: 600;
-  color: var(--md-accent-fg-color) !important;
-  text-decoration: none !important;
-}
-.conf-card .area-more:hover {
-  text-decoration: underline !important;
-}
 
-/* ===== 首页：年份区块 ===== */
-.conf-card .year-block {
-  padding: 0.55rem 0 0.2rem;
-  border-top: 1px dashed var(--md-default-fg-color--lightest);
+/* ── 顶栏「全部会议」下拉 ── */
+/* 标签栏改成可溢出（否则下拉菜单会被裁掉），右侧留白给下拉按钮 */
+.md-tabs {
+  overflow: visible;
+  position: relative;
 }
-.conf-card .year-block:first-of-type {
-  border-top: none;
-}
-.year-block-label {
-  font-size: 0.95rem;
-  font-weight: 700;
-  color: var(--md-default-fg-color--light);
-  margin-bottom: 0.45rem;
-  scroll-margin-top: 5rem;
-}
-
-/* ===== 首页：问题簇分组 ===== */
-.cluster-group {
+.md-tabs > .md-grid {
   display: flex;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-bottom: 0.4rem;
+  align-items: stretch;
+  padding-left: 0.4rem;
+  padding-right: 6.4rem;
 }
-.cluster-group-label {
-  flex: 0 0 8.5rem;
-  font-size: 0.76rem;
-  font-weight: 600;
+.md-tabs__list {
+  flex: 1;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.md-tabs__list::-webkit-scrollbar {
+  display: none;
+}
+.pn-conferences {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+.pn-conferences__toggle {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0 0.8rem;
+  border: 0;
+  background: transparent;
+  color: var(--md-primary-bg-color);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.7rem;
+}
+.pn-conferences__toggle svg {
+  width: 0.9rem;
+  height: 0.9rem;
+  fill: currentColor;
+}
+.pn-conferences__toggle:hover,
+.pn-conferences__toggle:focus-visible {
+  background: rgba(255, 255, 255, 0.12);
+}
+.pn-conferences__toggle:focus-visible,
+.pn-conferences__link:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: -2px;
+}
+.pn-conferences__menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  z-index: 10;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: min(390px, calc(100vw - 32px));
+  max-height: min(480px, calc(100vh - 120px));
+  overflow-y: auto;
+  padding: 8px;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 4px;
+  background: var(--md-default-bg-color);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.16);
+}
+.pn-conferences__menu[hidden] {
+  display: none;
+}
+.pn-conferences__link {
+  padding: 10px 12px;
+  border-radius: 3px;
+  color: var(--md-default-fg-color);
+  font-size: 0.72rem;
+  text-decoration: none;
+}
+.pn-conferences__link:hover,
+.pn-conferences__link--active {
+  background: var(--md-default-fg-color--lightest);
   color: var(--md-accent-fg-color);
-}
-.cluster-group .area-tags {
-  flex: 1 1 12rem;
 }

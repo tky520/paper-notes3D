@@ -1,0 +1,27 @@
+{#-
+  覆盖 Material 默认的 tabs 局部：保留原有 tab 列表，
+  并在右侧追加 papernotes.org 那种「全部会议」下拉菜单。
+-#}
+{% import "partials/tabs-item.html" as item with context %}
+<nav class="md-tabs" aria-label="{{ lang.t('tabs') }}" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      {% for nav_item in nav.items %}
+        {{ item.render(nav_item) }}
+      {% endfor %}
+    </ul>
+  </div>
+  {% if config.extra.conference_nav %}
+  <div class="pn-conferences">
+    <button type="button" class="pn-conferences__toggle" aria-label="展开全部会议" aria-expanded="false" aria-controls="pn-conferences-list">
+      全部会议
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7.41 8.58 12 13.17l4.59-4.59L18 10l-6 6-6-6z"/></svg>
+    </button>
+    <div id="pn-conferences-list" class="pn-conferences__menu" hidden>
+      {% for c in config.extra.conference_nav %}
+      <a class="pn-conferences__link" href="{{ c.url | url }}">{{ c.label }}</a>
+      {% endfor %}
+    </div>
+  </div>
+  {% endif %}
+</nav>

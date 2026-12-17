@@ -1,0 +1,212 @@
+[
+ {
+  "label": "🤖 AAAI 2027",
+  "url": "3D生成与编辑/AAAI/",
+  "conf": "AAAI",
+  "year": "2027"
+ },
+ {
+  "label": "🎨 SIGGRAPH 2026",
+  "url": "3D生成与编辑/SIGGRAPH/",
+  "conf": "SIGGRAPH",
+  "year": "2026"
+ },
+ {
+  "label": "📷 CVPR 2026",
+  "url": "3D生成与编辑/CVPR/",
+  "conf": "CVPR",
+  "year": "2026"
+ },
+ {
+  "label": "🤖 AAAI 2026",
+  "url": "3D生成与编辑/AAAI/",
+  "conf": "AAAI",
+  "year": "2026"
+ },
+ {
+  "label": "🔬 ICLR 2026",
+  "url": "3D生成与编辑/ICLR/",
+  "conf": "ICLR",
+  "year": "2026"
+ },
+ {
+  "label": "🧪 ICML 2026",
+  "url": "3D生成与编辑/ICML/",
+  "conf": "ICML",
+  "year": "2026"
+ },
+ {
+  "label": "🧠 NeurIPS 2026",
+  "url": "3D生成与编辑/NeurIPS/",
+  "conf": "NeurIPS",
+  "year": "2026"
+ },
+ {
+  "label": "👁️ ECCV 2026",
+  "url": "3D生成与编辑/ECCV/",
+  "conf": "ECCV",
+  "year": "2026"
+ },
+ {
+  "label": "📂 others 2026",
+  "url": "3D生成与编辑/others/",
+  "conf": "others",
+  "year": "2026"
+ },
+ {
+  "label": "🎨 SIGGRAPH 2025",
+  "url": "3D生成与编辑/SIGGRAPH/",
+  "conf": "SIGGRAPH",
+  "year": "2025"
+ },
+ {
+  "label": "📷 CVPR 2025",
+  "url": "3D生成与编辑/CVPR/",
+  "conf": "CVPR",
+  "year": "2025"
+ },
+ {
+  "label": "🤖 AAAI 2025",
+  "url": "3D生成与编辑/AAAI/",
+  "conf": "AAAI",
+  "year": "2025"
+ },
+ {
+  "label": "🔬 ICLR 2025",
+  "url": "3D生成与编辑/ICLR/",
+  "conf": "ICLR",
+  "year": "2025"
+ },
+ {
+  "label": "🧪 ICML 2025",
+  "url": "3D生成与编辑/ICML/",
+  "conf": "ICML",
+  "year": "2025"
+ },
+ {
+  "label": "🧠 NeurIPS 2025",
+  "url": "3D生成与编辑/NeurIPS/",
+  "conf": "NeurIPS",
+  "year": "2025"
+ },
+ {
+  "label": "📹 ICCV 2025",
+  "url": "3D生成与编辑/ICCV/",
+  "conf": "ICCV",
+  "year": "2025"
+ },
+ {
+  "label": "📂 others 2025",
+  "url": "3D生成与编辑/others/",
+  "conf": "others",
+  "year": "2025"
+ },
+ {
+  "label": "🎨 SIGGRAPH 2024",
+  "url": "3D生成与编辑/SIGGRAPH/",
+  "conf": "SIGGRAPH",
+  "year": "2024"
+ },
+ {
+  "label": "📷 CVPR 2024",
+  "url": "3D生成与编辑/CVPR/",
+  "conf": "CVPR",
+  "year": "2024"
+ },
+ {
+  "label": "🧠 NeurIPS 2024",
+  "url": "3D生成与编辑/NeurIPS/",
+  "conf": "NeurIPS",
+  "year": "2024"
+ },
+ {
+  "label": "📂 others 2024",
+  "url": "3D生成与编辑/others/",
+  "conf": "others",
+  "year": "2024"
+ },
+ {
+  "label": "📷 CVPR 2023",
+  "url": "3D生成与编辑/CVPR/",
+  "conf": "CVPR",
+  "year": "2023"
+ },
+ {
+  "label": "🧠 NeurIPS 2023",
+  "url": "3D生成与编辑/NeurIPS/",
+  "conf": "NeurIPS",
+  "year": "2023"
+ },
+ {
+  "label": "📹 ICCV 2023",
+  "url": "3D生成与编辑/ICCV/",
+  "conf": "ICCV",
+  "year": "2023"
+ },
+ {
+  "label": "📂 others 2023",
+  "url": "3D生成与编辑/others/",
+  "conf": "others",
+  "year": "2023"
+ },
+ {
+  "label": "🔬 ICLR 2022",
+  "url": "3D生成与编辑/ICLR/",
+  "conf": "ICLR",
+  "year": "2022"
+ },
+ {
+  "label": "🎨 SIGGRAPH 2021",
+  "url": "3D生成与编辑/SIGGRAPH/",
+  "conf": "SIGGRAPH",
+  "year": "2021"
+ },
+ {
+  "label": "🧪 ICML 2021",
+  "url": "3D生成与编辑/ICML/",
+  "conf": "ICML",
+  "year": "2021"
+ },
+ {
+  "label": "📹 ICCV 2021",
+  "url": "3D生成与编辑/ICCV/",
+  "conf": "ICCV",
+  "year": "2021"
+ },
+ {
+  "label": "📷 CVPR 2019",
+  "url": "3D生成与编辑/CVPR/",
+  "conf": "CVPR",
+  "year": "2019"
+ },
+ {
+  "label": "🧠 NeurIPS 2017",
+  "url": "3D生成与编辑/NeurIPS/",
+  "conf": "NeurIPS",
+  "year": "2017"
+ },
+ {
+  "label": "📂 others 2017",
+  "url": "3D生成与编辑/others/",
+  "conf": "others",
+  "year": "2017"
+ },
+ {
+  "label": "🎨 SIGGRAPH 2016",
+  "url": "3D生成与编辑/SIGGRAPH/",
+  "conf": "SIGGRAPH",
+  "year": "2016"
+ },
+ {
+  "label": "🎨 SIGGRAPH 2013",
+  "url": "3D生成与编辑/SIGGRAPH/",
+  "conf": "SIGGRAPH",
+  "year": "2013"
+ },
+ {
+  "label": "🎨 SIGGRAPH 2012",
+  "url": "3D生成与编辑/SIGGRAPH/",
+  "conf": "SIGGRAPH",
+  "year": "2012"
+ }
+]
