@@ -301,14 +301,18 @@ body {
   .md-sidebar--primary {
     display: none;
   }
-  /* 左栏让出空间后内容区变宽，给个阅读宽度上限并居中
-     （rem 会被 Material 的 125% 根字号放大，这里直接用 px）
-     选择器要复刻 Material 的特异性，才能盖掉它写死的 margin-left:1.2rem */
+  /* 目录（TOC）从右侧移到正文左边：Material 给 .md-sidebar--secondary 写了 order:2，
+     改成 -1 让它排到 .md-content 之前 */
+  .md-sidebar--secondary {
+    order: -1;
+  }
+  /* 左栏让出空间后正文变宽，用满可用宽度
+     选择器要复刻 Material 的特异性，才能盖掉它写死的 margin */
   [dir="ltr"] .md-sidebar--primary:not([hidden]) ~ .md-content > .md-content__inner,
   [dir="rtl"] .md-sidebar--primary:not([hidden]) ~ .md-content > .md-content__inner {
-    max-width: 800px;
-    margin-left: auto;
-    margin-right: auto;
+    max-width: none;
+    margin-left: 1.2rem;
+    margin-right: 1.2rem;
   }
 }
 
