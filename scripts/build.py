@@ -456,27 +456,39 @@ def main():
             "📌 **同领域跨会议浏览：** %s" % (cross or "（暂无）"),
             "",
         ]
-        # 正文：按 年份 → 问题簇 → 论文 分组；年份与簇都带显式锚点，
-        # 首页「会议 × 年份」卡片里的芯片直接链到这里。
-        by_year = collections.defaultdict(list)
-        for n in items:
-            by_year[n["year"]].append(n)
-        for year in sorted(by_year, key=lambda y: -int(y or 0)):
-            yitems = by_year[year]
-            lines.append("## %s { #%s }" % (year or "未标注年份", yanchor(year)))
+        # 正文：会议按 年份 → 问题簇 → 论文 分组；others 是「其他来源」汇总桶，
+        # 不按年份切分，直接按问题簇分组，全部放一起。
+        def dump_cluster(ci, frag):
+            cl = by_cluster[ci]
+            lines.append("### %s { #%s }" % (cshort(ci), frag))
+            lines.append("")
+            for n in sorted(cl, key=lambda x: x["h1"]):
+                tag = "" if conf != "others" else " · %s" % (n["venue"] or "其他")
+                lines.append("**[%s](%s.md)**%s : %s"
+                             % (n["h1"], n["slug"], tag, n["summary"]))
+                lines.append("")
+
+        if conf == "others":
+            lines.append("## 全部论文（%d 篇）" % len(items))
             lines.append("")
             by_cluster = collections.defaultdict(list)
-            for n in yitems:
+            for n in items:
                 by_cluster[assigned.get(n["slug"], -1)].append(n)
             for ci in sorted(by_cluster, key=lambda c: (c == -1, c)):
-                cl = by_cluster[ci]
-                lines.append("### %s { #%s-%s }" % (cshort(ci), yanchor(year), ci))
+                dump_cluster(ci, "c%s" % ci)
+        else:
+            by_year = collections.defaultdict(list)
+            for n in items:
+                by_year[n["year"]].append(n)
+            for year in sorted(by_year, key=lambda y: -int(y or 0)):
+                yitems = by_year[year]
+                lines.append("## %s { #%s }" % (year or "未标注年份", yanchor(year)))
                 lines.append("")
-                for n in sorted(cl, key=lambda x: x["h1"]):
-                    tag = "" if conf != "others" else " · %s" % (n["venue"] or "其他")
-                    lines.append("**[%s](%s.md)**%s : %s"
-                                 % (n["h1"], n["slug"], tag, n["summary"]))
-                    lines.append("")
+                by_cluster = collections.defaultdict(list)
+                for n in yitems:
+                    by_cluster[assigned.get(n["slug"], -1)].append(n)
+                for ci in sorted(by_cluster, key=lambda c: (c == -1, c)):
+                    dump_cluster(ci, "%s-%s" % (yanchor(year), ci))
         write(os.path.join(conf_dir, "index.md"), "\n".join(lines).rstrip() + "\n")
 
     # ---- 主题总览
@@ -623,10 +635,11 @@ def main():
     # 每张卡片 = 一个「会议 × 年份」，卡片内先按问题大类分组，再列聚焦的问题（带篇数）。
     n_conf = len([c for c in CONFS if c != "others" and by_conf.get(c)])
 
-    # 会议 × 年份
+    # 会议 × 年份；others 是「其他来源」汇总桶，不按年份切分，合成一张卡片
     conf_year = collections.defaultdict(list)
     for n in keep:
-        conf_year[(n["conf"], n["year"])].append(n)
+        year = None if n["conf"] == "others" else n["year"]
+        conf_year[(n["conf"], year)].append(n)
     # 按年份降序，同年份按会议顺序
     pairs = sorted(conf_year, key=lambda k: (-int(k[1] or 0), CONFS.index(k[0])))
     newest_year = max((int(y or 0) for _, y in pairs), default=0)
@@ -690,8 +703,11 @@ def main():
         if year and int(year) == newest_year:
             lines.append('<div class="conf-new-badge" title="最新会议">NEW</div>')
             lines.append("")
-        lines.append("### %s [%s %s](%s#%s)"
-                     % (CONF_EMOJI[conf], conf, year or "未标注年份", conf_page, yanchor(year)))
+        if conf == "others":
+            lines.append("### %s [%s](%s)" % (CONF_EMOJI[conf], conf, conf_page))
+        else:
+            lines.append("### %s [%s %s](%s#%s)"
+                         % (CONF_EMOJI[conf], conf, year or "未标注年份", conf_page, yanchor(year)))
         lines.append("")
         lines.append('<div class="conf-count">%d 篇 · %d 个聚焦的问题</div>'
                      % (len(items), len(cluster_ids)))
@@ -708,8 +724,9 @@ def main():
             lines.append('<div class="area-group-label">%s</div>' % gname)
             lines.append('<div class="area-tags" markdown>')
             for ci in gclusters:
-                lines.append("[%s %d](%s#%s-%s){ .area-tag }"
-                             % (cshort(ci), len(by_cluster[ci]), conf_page, yanchor(year), ci))
+                frag = "c%s" % ci if conf == "others" else "%s-%s" % (yanchor(year), ci)
+                lines.append("[%s %d](%s#%s){ .area-tag }"
+                             % (cshort(ci), len(by_cluster[ci]), conf_page, frag))
             lines.append("</div>")
             lines.append("</div>")
             lines.append("")
@@ -718,8 +735,9 @@ def main():
             lines.append('<div class="area-group" markdown>')
             lines.append('<div class="area-group-label">其他</div>')
             lines.append('<div class="area-tags" markdown>')
-            lines.append("[未归类 %d](%s#%s--1){ .area-tag }"
-                         % (len(by_cluster[-1]), conf_page, yanchor(year)))
+            frag = "c-1" if conf == "others" else "%s--1" % yanchor(year)
+            lines.append("[未归类 %d](%s#%s){ .area-tag }"
+                         % (len(by_cluster[-1]), conf_page, frag))
             lines.append("</div>")
             lines.append("</div>")
             lines.append("")
@@ -733,7 +751,8 @@ def main():
 
     # 顶栏「全部会议」下拉用的清单（由 hooks/conference_nav.py 注入模板）
     nav_items = [{
-        "label": "%s %s %s" % (CONF_EMOJI[conf], conf, year or "未标注年份"),
+        "label": "%s %s" % (CONF_EMOJI[conf], conf if conf == "others"
+                            else "%s %s" % (conf, year or "未标注年份")),
         "url": "%s/%s/" % (TOPIC, conf),
         "conf": conf,
         "year": year or "",

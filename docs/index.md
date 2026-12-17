@@ -229,42 +229,6 @@ hide:
 
 <div class="conf-card" markdown>
 
-### 📂 [others 2026](3D生成与编辑/others/index.md#y2026)
-
-<div class="conf-count">14 篇 · 6 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">综述与方法</div>
-<div class="area-tags" markdown>
-[综述 2](3D生成与编辑/others/index.md#y2026-0){ .area-tag }
-</div>
-</div>
-
-<div class="area-group" markdown>
-<div class="area-group-label">表示与生成</div>
-<div class="area-tags" markdown>
-[B-rep 直接生成 2](3D生成与编辑/others/index.md#y2026-1){ .area-tag }
-[命令序列生成 1](3D生成与编辑/others/index.md#y2026-2){ .area-tag }
-[LLM 生成代码 2](3D生成与编辑/others/index.md#y2026-3){ .area-tag }
-</div>
-</div>
-
-<div class="area-group" markdown>
-<div class="area-group-label">物理与资产</div>
-<div class="area-tags" markdown>
-[物理可行性 6](3D生成与编辑/others/index.md#y2026-6){ .area-tag }
-[3D 资产生成 1](3D生成与编辑/others/index.md#y2026-7){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
 ### 🎨 [SIGGRAPH 2025](3D生成与编辑/SIGGRAPH/index.md#y2025)
 
 <div class="conf-count">4 篇 · 1 个聚焦的问题</div>
@@ -456,49 +420,6 @@ hide:
 
 <div class="conf-card" markdown>
 
-### 📂 [others 2025](3D生成与编辑/others/index.md#y2025)
-
-<div class="conf-count">9 篇 · 7 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">综述与方法</div>
-<div class="area-tags" markdown>
-[综述 1](3D生成与编辑/others/index.md#y2025-0){ .area-tag }
-</div>
-</div>
-
-<div class="area-group" markdown>
-<div class="area-group-label">表示与生成</div>
-<div class="area-tags" markdown>
-[B-rep 直接生成 3](3D生成与编辑/others/index.md#y2025-1){ .area-tag }
-[命令序列生成 1](3D生成与编辑/others/index.md#y2025-2){ .area-tag }
-[LLM 生成代码 1](3D生成与编辑/others/index.md#y2025-3){ .area-tag }
-</div>
-</div>
-
-<div class="area-group" markdown>
-<div class="area-group-label">编辑与逆向</div>
-<div class="area-tags" markdown>
-[逆向工程 1](3D生成与编辑/others/index.md#y2025-5){ .area-tag }
-</div>
-</div>
-
-<div class="area-group" markdown>
-<div class="area-group-label">物理与资产</div>
-<div class="area-tags" markdown>
-[物理可行性 1](3D生成与编辑/others/index.md#y2025-6){ .area-tag }
-[3D 资产生成 1](3D生成与编辑/others/index.md#y2025-7){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
 ### 🎨 [SIGGRAPH 2024](3D生成与编辑/SIGGRAPH/index.md#y2024)
 
 <div class="conf-count">1 篇 · 1 个聚焦的问题</div>
@@ -563,39 +484,6 @@ hide:
 
 <div class="conf-card" markdown>
 
-### 📂 [others 2024](3D生成与编辑/others/index.md#y2024)
-
-<div class="conf-count">4 篇 · 3 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">综述与方法</div>
-<div class="area-tags" markdown>
-[综述 1](3D生成与编辑/others/index.md#y2024-0){ .area-tag }
-</div>
-</div>
-
-<div class="area-group" markdown>
-<div class="area-group-label">表示与生成</div>
-<div class="area-tags" markdown>
-[命令序列生成 1](3D生成与编辑/others/index.md#y2024-2){ .area-tag }
-</div>
-</div>
-
-<div class="area-group" markdown>
-<div class="area-group-label">物理与资产</div>
-<div class="area-tags" markdown>
-[3D 资产生成 2](3D生成与编辑/others/index.md#y2024-7){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
 ### 📷 [CVPR 2023](3D生成与编辑/CVPR/index.md#y2023)
 
 <div class="conf-count">1 篇 · 1 个聚焦的问题</div>
@@ -651,25 +539,6 @@ hide:
 <div class="area-group-label">物理与资产</div>
 <div class="area-tags" markdown>
 [物理可行性 1](3D生成与编辑/ICCV/index.md#y2023-6){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
-### 📂 [others 2023](3D生成与编辑/others/index.md#y2023)
-
-<div class="conf-count">1 篇 · 1 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">表示与生成</div>
-<div class="area-tags" markdown>
-[B-rep 直接生成 1](3D生成与编辑/others/index.md#y2023-1){ .area-tag }
 </div>
 </div>
 
@@ -800,25 +669,6 @@ hide:
 
 <div class="conf-card" markdown>
 
-### 📂 [others 2017](3D生成与编辑/others/index.md#y2017)
-
-<div class="conf-count">1 篇 · 1 个聚焦的问题</div>
-
-<div class="area-groups" markdown>
-
-<div class="area-group" markdown>
-<div class="area-group-label">综述与方法</div>
-<div class="area-tags" markdown>
-[通用基础方法 1](3D生成与编辑/others/index.md#y2017-8){ .area-tag }
-</div>
-</div>
-
-</div>
-
-</div>
-
-<div class="conf-card" markdown>
-
 ### 🎨 [SIGGRAPH 2016](3D生成与编辑/SIGGRAPH/index.md#y2016)
 
 <div class="conf-count">1 篇 · 1 个聚焦的问题</div>
@@ -867,6 +717,50 @@ hide:
 <div class="area-group-label">物理与资产</div>
 <div class="area-tags" markdown>
 [物理可行性 1](3D生成与编辑/SIGGRAPH/index.md#y2012-6){ .area-tag }
+</div>
+</div>
+
+</div>
+
+</div>
+
+<div class="conf-card" markdown>
+
+### 📂 [others](3D生成与编辑/others/index.md)
+
+<div class="conf-count">29 篇 · 8 个聚焦的问题</div>
+
+<div class="area-groups" markdown>
+
+<div class="area-group" markdown>
+<div class="area-group-label">综述与方法</div>
+<div class="area-tags" markdown>
+[综述 4](3D生成与编辑/others/index.md#c0){ .area-tag }
+[通用基础方法 1](3D生成与编辑/others/index.md#c8){ .area-tag }
+</div>
+</div>
+
+<div class="area-group" markdown>
+<div class="area-group-label">表示与生成</div>
+<div class="area-tags" markdown>
+[B-rep 直接生成 6](3D生成与编辑/others/index.md#c1){ .area-tag }
+[命令序列生成 3](3D生成与编辑/others/index.md#c2){ .area-tag }
+[LLM 生成代码 3](3D生成与编辑/others/index.md#c3){ .area-tag }
+</div>
+</div>
+
+<div class="area-group" markdown>
+<div class="area-group-label">编辑与逆向</div>
+<div class="area-tags" markdown>
+[逆向工程 1](3D生成与编辑/others/index.md#c5){ .area-tag }
+</div>
+</div>
+
+<div class="area-group" markdown>
+<div class="area-group-label">物理与资产</div>
+<div class="area-tags" markdown>
+[物理可行性 7](3D生成与编辑/others/index.md#c6){ .area-tag }
+[3D 资产生成 4](3D生成与编辑/others/index.md#c7){ .area-tag }
 </div>
 </div>
 
