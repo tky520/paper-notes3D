@@ -732,10 +732,14 @@ def main():
     lines.append("</div>")
     lines.append("")
 
-    # 顶栏「全部会议」下拉用的清单（由 hooks/conference_nav.py 注入模板）
+    # 顶栏「全部会议」下拉 + 标签行会议快捷入口用的清单
+    # （由 hooks/conference_nav.py 注入模板）
+    # src_prefix：源文件路径前缀（相对 docs/，用 / 分隔），
+    # 用于在模板里判断当前页属于哪个会议（page.url 是 URL 编码的，不能直接比）。
     nav_items = [{
         "label": "%s %s" % (CONF_EMOJI[conf], conf),
         "url": "%s/%s/" % (TOPIC, conf),
+        "src_prefix": "%s/%s/" % (TOPIC, conf),
         "conf": conf,
         "year": "",
     } for conf in conf_items]

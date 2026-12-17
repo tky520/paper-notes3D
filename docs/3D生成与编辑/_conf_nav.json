@@ -2,54 +2,63 @@
  {
   "label": "🎨 SIGGRAPH",
   "url": "3D生成与编辑/SIGGRAPH/",
+  "src_prefix": "3D生成与编辑/SIGGRAPH/",
   "conf": "SIGGRAPH",
   "year": ""
  },
  {
   "label": "📷 CVPR",
   "url": "3D生成与编辑/CVPR/",
+  "src_prefix": "3D生成与编辑/CVPR/",
   "conf": "CVPR",
   "year": ""
  },
  {
   "label": "🤖 AAAI",
   "url": "3D生成与编辑/AAAI/",
+  "src_prefix": "3D生成与编辑/AAAI/",
   "conf": "AAAI",
   "year": ""
  },
  {
   "label": "🔬 ICLR",
   "url": "3D生成与编辑/ICLR/",
+  "src_prefix": "3D生成与编辑/ICLR/",
   "conf": "ICLR",
   "year": ""
  },
  {
   "label": "🧪 ICML",
   "url": "3D生成与编辑/ICML/",
+  "src_prefix": "3D生成与编辑/ICML/",
   "conf": "ICML",
   "year": ""
  },
  {
   "label": "🧠 NeurIPS",
   "url": "3D生成与编辑/NeurIPS/",
+  "src_prefix": "3D生成与编辑/NeurIPS/",
   "conf": "NeurIPS",
   "year": ""
  },
  {
   "label": "📹 ICCV",
   "url": "3D生成与编辑/ICCV/",
+  "src_prefix": "3D生成与编辑/ICCV/",
   "conf": "ICCV",
   "year": ""
  },
  {
   "label": "👁️ ECCV",
   "url": "3D生成与编辑/ECCV/",
+  "src_prefix": "3D生成与编辑/ECCV/",
   "conf": "ECCV",
   "year": ""
  },
  {
   "label": "📂 others",
   "url": "3D生成与编辑/others/",
+  "src_prefix": "3D生成与编辑/others/",
   "conf": "others",
   "year": ""
  }
