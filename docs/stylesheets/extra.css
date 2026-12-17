@@ -293,6 +293,24 @@ body {
   outline-offset: 2px;
 }
 
+/* ── 桌面端隐藏左侧主导航（顶栏已有「首页 + 各会议 + 全部会议∨」完整导航） ──
+   注意断点：Material 在 <76.25em（1216px）时会隐藏顶栏标签行，
+   那个宽度下侧边栏是抽屉、也是唯一的导航入口，必须保留。 */
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--primary {
+    display: none;
+  }
+  /* 左栏让出空间后内容区变宽，给个阅读宽度上限并居中
+     （rem 会被 Material 的 125% 根字号放大，这里直接用 px）
+     选择器要复刻 Material 的特异性，才能盖掉它写死的 margin-left:1.2rem */
+  [dir="ltr"] .md-sidebar--primary:not([hidden]) ~ .md-content > .md-content__inner,
+  [dir="rtl"] .md-sidebar--primary:not([hidden]) ~ .md-content > .md-content__inner {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
 /* ── 侧边栏：解除 tabs 模式「只显示当前分支」的限制 ──
    Material 在 navigation.tabs 开启时给主导航加 .md-nav--lifted，
    其 CSS 会把所有非当前顶栏项 display:none，侧边栏只剩当前会议一项。
