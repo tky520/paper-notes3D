@@ -83,14 +83,15 @@ CLUSTERS = [
     {
         "title": "物理可行性与可用性：让生成结果真的能用",
         "problem": "让生成结果在物理上站得住、动得了、能承重。",
-        "summary": "趋势有三条。一是**物理约束的注入方式逐步前移**：从生成后修正（test-time 优化），到训练时对齐（用仿真器打分做 DPO/RL），再到把物理属性作为生成条件——推理成本越来越低。二是**覆盖的物理性质不断扩展**：从单物体的稳定性，扩展到多物体场景的接触与支撑、结构强度与可制造性、以及关节运动学。三是**数据成为胜负手**：物理属性数据集、关节化资产数据集、场景接触数据集陆续出现，但四类物理性质各用各的评测，尚无统一基准。",
-        "limitation": "四类物理性质各用各的评测，尚无统一基准；物理评估不可微，反馈信号难直接传回生成器",
+        "summary": "趋势有三条。一是**物理约束的注入方式逐步前移**：从生成后修正（test-time 优化），到训练时对齐（用仿真器打分做 DPO/RL），再到把物理属性作为生成条件——推理成本越来越低。二是**覆盖的物理性质不断扩展**：从单物体的稳定性，扩展到多物体场景的接触与支撑、结构强度与可制造性、以及关节运动学。三是**评价信号回传与数据成为胜负手**：用偏好反馈闭环（Circular-DPO）与文本引导注意力（X-Mesh）把末端评价跨阶段回传到生成器，同时物理属性、关节化与场景接触数据集陆续出现；但各类性质与风格化各用各的评测，尚无统一基准。",
+        "limitation": "四类物理性质各用各的评测，尚无统一基准；物理评估不可微，反馈信号难直接传回生成器；对齐/风格化方法尚处早期，稳定性与泛化未验证",
         "limitation_label": "存在的不足",
         "papers": ["atlas3d_", "physically_compatible_", "dso_", "mechstyle_", "physx_3d_", "physforge_",
                    "physcene3d_", "parse_",
                    "stress_relief_", "worst_case_structural", "stochastic_structural", "field_optimization_",
                    "articulate_anything_", "lam_", "particulate_", "instruct_particulate_",
-                   "sketch2arti_", "articad_", "articraft_", "partnet_"],
+                   "sketch2arti_", "articad_", "articraft_", "partnet_",
+                   "circular_dpo_", "x_mesh_"],
     },
     {
         "title": "3D 资产（mesh / 纹理）生成：如何又快又好看",
@@ -122,14 +123,6 @@ CLUSTERS = [
         "papers": ["attention_is_all_you_need", "learning_transferable_visual_models",
                    "neural_discrete_representation", "lora_", "direct_preference_optimization",
                    "adding_conditional_control"],
-    },
-    {
-        "title": "生成对齐与风格化",
-        "problem": "把评价信号回传到生成器各阶段，让生成结果对齐目标。",
-        "summary": "趋势有三条。一是**偏好反馈闭环**：先用末端评价做 DPO，再用优化后的模型输出重新构造偏好对去训练前一阶段，跨过阶段间不可微的鸿沟。二是**文本引导的注意力机制**：让顶点属性预测更贴合目标文本、收敛更快。三是**补齐基准**：提出对应的小规模评测集，让这类方法可比较。",
-        "limitation": "方法尚处早期（仅两篇），跨阶段对齐的稳定性与泛化未验证",
-        "limitation_label": "存在的不足",
-        "papers": ["circular_dpo_", "x_mesh_"],
     },
 
 ]
