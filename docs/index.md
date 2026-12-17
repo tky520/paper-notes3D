@@ -31,8 +31,6 @@ hide:
 
 <div class="hero-actions" markdown>
 
-[逐篇问题与方法 →](3D生成与编辑/问题与方法.md){ .hero-link }
-
 <a class="github-link" href="https://github.com/tky520/paper-notes3D">GitHub 仓库 →</a>
 
 </div>

@@ -110,7 +110,8 @@ body {
   opacity: 0.85;
 }
 
-/* ── hero 按钮行：逐篇问题与方法 + GitHub ── */
+/* ── hero 按钮行 ── */
+/* 目前只有 GitHub 一个按钮；.hero-link（描边样式）留着备用 */
 .hero .hero-actions {
   display: flex;
   justify-content: center;
