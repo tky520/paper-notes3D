@@ -606,8 +606,6 @@ def main():
     write(os.path.join(TOPIC_DIR, "问题聚类.md"), "\n".join(lines).rstrip() + "\n")
 
     # ---- 站点首页（hero + 会议卡片网格，样式见 docs/stylesheets/extra.css）
-    years = sorted({n["year"] for n in keep if n["year"]})
-    span = "%s–%s" % (years[0], years[-1]) if years else "-"
     n_conf = len([c for c in CONFS if c != "others" and by_conf.get(c)])
 
     # 问题簇短名（首页分组标签用），按 clusters.py 顺序
@@ -656,7 +654,6 @@ def main():
         '<div class="hero-stats">',
         '<div class="stat"><span class="stat-number">%d</span><span class="stat-label">篇笔记</span></div>' % total,
         '<div class="stat"><span class="stat-number">%d</span><span class="stat-label">个会议</span></div>' % n_conf,
-        '<div class="stat"><span class="stat-number">%s</span><span class="stat-label">年跨度</span></div>' % span,
         '<div class="stat"><span class="stat-number">%d</span><span class="stat-label">个问题簇</span></div>' % len(CLUSTERS),
         "</div>",
         "",

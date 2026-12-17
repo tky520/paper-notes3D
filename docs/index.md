@@ -26,7 +26,6 @@ hide:
 <div class="hero-stats">
 <div class="stat"><span class="stat-number">106</span><span class="stat-label">篇笔记</span></div>
 <div class="stat"><span class="stat-number">8</span><span class="stat-label">个会议</span></div>
-<div class="stat"><span class="stat-number">2012–2027</span><span class="stat-label">年跨度</span></div>
 <div class="stat"><span class="stat-number">9</span><span class="stat-label">个问题簇</span></div>
 </div>
 
