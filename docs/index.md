@@ -1,8 +1,8 @@
 ---
 title: >-
-  107 篇 3D 生成与编辑顶会论文解读 · 每篇 5 分钟读懂核心思想
+  109 篇 3D 生成与编辑顶会论文解读 · 每篇 5 分钟读懂核心思想
 description: >-
-  107 篇 3D 生成与编辑方向论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，按会议年份与聚焦问题双重分类。
+  109 篇 3D 生成与编辑方向论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，按会议年份与聚焦问题双重分类。
 tags:
   - "3D 生成"
   - "3D 编辑"
@@ -24,7 +24,7 @@ hide:
 <p class="hero-subtitle">B-rep / CAD 生成 · 仿真反馈对齐 · 结构强度优化 · 关节化建模<br>覆盖 SIGGRAPH · CVPR · AAAI · ICLR · ICML · NeurIPS · ICCV · ECCV 等会议<br>持续更新中</p>
 
 <div class="hero-stats" markdown>
-<div class="stat"><span class="stat-number">107</span><span class="stat-label">篇笔记</span></div>
+<div class="stat"><span class="stat-number">109</span><span class="stat-label">篇笔记</span></div>
 <div class="stat"><span class="stat-number">8</span><span class="stat-label">个会议</span></div>
 [<span class="stat-number">9</span><span class="stat-label">个聚焦问题 →</span>](3D生成与编辑/问题聚类.md){ .stat .stat--link }
 </div>
@@ -140,7 +140,7 @@ hide:
 
 ### 🔬 [ICLR](3D生成与编辑/ICLR/index.md)
 
-<div class="conf-count">8 篇 · 5 个聚焦的问题 · 2022–2026</div>
+<div class="conf-count">10 篇 · 6 个聚焦的问题 · 2022–2027</div>
 
 <div class="area-groups" markdown>
 
@@ -155,7 +155,7 @@ hide:
 <div class="area-group-label">表示与生成</div>
 <div class="area-tags" markdown>
 [命令序列生成 2](3D生成与编辑/ICLR/index.md#c2){ .area-tag }
-[LLM 生成代码 3](3D生成与编辑/ICLR/index.md#c3){ .area-tag }
+[LLM 生成代码 4](3D生成与编辑/ICLR/index.md#c3){ .area-tag }
 </div>
 </div>
 
@@ -163,6 +163,7 @@ hide:
 <div class="area-group-label">编辑与逆向</div>
 <div class="area-tags" markdown>
 [CAD 编辑 1](3D生成与编辑/ICLR/index.md#c4){ .area-tag }
+[逆向工程 1](3D生成与编辑/ICLR/index.md#c5){ .area-tag }
 </div>
 </div>
 

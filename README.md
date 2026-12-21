@@ -2,7 +2,7 @@
 
 **5 分钟读懂一篇论文，一个仓库读懂 3D 生成与编辑。**
 
-- 📖 **107** 篇论文解读（B-rep / CAD 生成、仿真反馈对齐、结构强度优化、关节化建模）
+- 📖 **109** 篇论文解读（B-rep / CAD 生成、仿真反馈对齐、结构强度优化、关节化建模）
 - 🏛️ 覆盖 SIGGRAPH · CVPR · AAAI · ICLR · ICML · NeurIPS · ICCV · ECCV，以及 arXiv / TMLR / 期刊
 - 🔬 每篇含：一句话总结 · 背景与动机 · 核心问题 · 方法详解 · 实验关键数据 · 与相关工作对比 · 局限与展望
 - 🔄 持续更新中
@@ -18,7 +18,7 @@
 | 🎨 SIGGRAPH | SIGGRAPH / SIGGRAPH Asia / ACM TOG | 17 | [SIGGRAPH/index.md →](docs/3D生成与编辑/SIGGRAPH/index.md) |
 | 📷 CVPR | CVPR | 24 | [CVPR/index.md →](docs/3D生成与编辑/CVPR/index.md) |
 | 🤖 AAAI | AAAI | 4 | [AAAI/index.md →](docs/3D生成与编辑/AAAI/index.md) |
-| 🔬 ICLR | ICLR | 8 | [ICLR/index.md →](docs/3D生成与编辑/ICLR/index.md) |
+| 🔬 ICLR | ICLR | 10 | [ICLR/index.md →](docs/3D生成与编辑/ICLR/index.md) |
 | 🧪 ICML | ICML | 5 | [ICML/index.md →](docs/3D生成与编辑/ICML/index.md) |
 | 🧠 NeurIPS | NeurIPS | 11 | [NeurIPS/index.md →](docs/3D生成与编辑/NeurIPS/index.md) |
 | 📹 ICCV | ICCV | 6 | [ICCV/index.md →](docs/3D生成与编辑/ICCV/index.md) |
@@ -29,7 +29,7 @@
 
 | 文件夹 | 领域 | 笔记数 |
 |---|---|---|
-| `3D生成与编辑/` | 🧊  3D 生成与编辑 | 107 |
+| `3D生成与编辑/` | 🧊  3D 生成与编辑 | 109 |
 
 ## 📂 目录结构
 
@@ -95,6 +95,7 @@ python scripts/build.py    # 重新生成 docs/ 与全部索引，并自动重�
 
 ## 🔄 更新日志
 
+- **v1.3.0**（2026-12-21）：109 篇（新增 PROCEDURA 程序化配合装配智能体、CADBENCH 多模态 CAD 程序生成基准，均为 ICLR 2027）
 - **v1.2.0**（2026-12-17）：107 篇（新增 MUSE 多组件 text-to-CAD 评测基准）；首页与会议索引页取消按年份切分，改为「会议 → 聚焦的问题簇」；顶栏改为「首页 + 各会议 + 全部会议∨」，与 papernotes.org 一致；桌面端隐藏左侧主导航栏，页面目录移到正文左边，正文加宽到 930px（移动端保留抽屉导航）；侧边栏平铺为「首页 + 各会议」，去掉「3D生成与编辑」分组（两个汇总页改由首页按钮进入）；移除「3D生成与编辑」总览页（会议分布表 + 全部论文清单，内容并入首页，旧链接跳转到首页）；配色与字体对齐 papernotes.org（主色 `#2b2d42`、强调色 `#7c4dff`、系统字体栈）
 - **v1.1.0**（2026-12-16）：新增「逐篇问题与方法」「问题聚类」两页
 - **v1.0.0**（2026-12-11）：首批 91 篇（ima 知识库导出去重）+ 2026-12 新增 5 篇 SIGGRAPH 2026 B-rep/CAD 生成论文解读，共 105 篇，覆盖 9 个会议/来源分类

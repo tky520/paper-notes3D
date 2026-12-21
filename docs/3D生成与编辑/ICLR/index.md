@@ -1,14 +1,18 @@
 ---
 title: >-
-  3D生成与编辑 · ICLR 论文汇总 · 8 篇论文解读
+  3D生成与编辑 · ICLR 论文汇总 · 10 篇论文解读
 description: >-
-  8 篇 ICLR（ICLR）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
+  10 篇 ICLR（ICLR）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
 tags:
   - "ICLR"
   - "3D生成与编辑"
   - "论文解读"
   - "论文笔记"
 item_list:
+  - u: "cadbench_a_multimodal_benchmark_for_ai_assisted_cad_program_generation/"
+    t: "CADBENCH: A Multimodal Benchmark for AI-Assisted CAD Program Generation"
+  - u: "procedura_agentic_3d_modeling_with_procedural_control/"
+    t: "PROCEDURA: AGENTIC 3D MODELING WITH PROCEDURAL CONTROL"
   - u: "cad_tokenize_towards_text_based_cad_prototyping_via_modality_specific/"
     t: "CAD-Tokenize: Towards Text-Based CAD Prototyping via Modality-Specific Tokenization"
   - u: "learning_hierarchical_and_geometry_aware_graph_representations_for/"
@@ -25,16 +29,16 @@ item_list:
     t: "FlexCAD: Unified and Versatile Controllable CAD Generation with Fine-Tuned Large Language Models"
   - u: "lora_low_rank_adaptation_of_large_language_models/"
     t: "LoRA: Low-Rank Adaptation of Large Language Models"
-item_total: 8
+item_total: 10
 ---
 
 # 🔬 ICLR
 
-**3D生成与编辑** · **8** 篇论文解读 · ICLR
+**3D生成与编辑** · **10** 篇论文解读 · ICLR
 
 📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (17)](../SIGGRAPH/index.md) · [📷 CVPR (24)](../CVPR/index.md) · [🤖 AAAI (4)](../AAAI/index.md) · [🧪 ICML (5)](../ICML/index.md) · [🧠 NeurIPS (11)](../NeurIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (2)](../ECCV/index.md) · [📂 others (30)](../others/index.md)
 
-## 全部论文（8 篇）
+## 全部论文（10 篇）
 
 ### 命令序列生成 { #c2 }
 
@@ -43,6 +47,8 @@ item_total: 8
 **[Plan then Act: Bi-level CAD Command Sequence Generation](plan_then_act_bi_level_cad_command_sequence_generation.md)** · 2026 : 针对 LLM 直接生成 CAD 命令序列质量差的问题，本文提出 PTA：先用微调的 Planner（Qwen3-8B）把用户文本解析成「链式高层操作计划」，再由带需求感知机制（RAM）的 Actioner 把它实现为可执行的低层 CAD 命令序列。PTA 把非法率降到 0.85%，并在 Text2CAD 数据集的多项几何指标上取得领先。
 
 ### LLM 生成代码 { #c3 }
+
+**[PROCEDURA: AGENTIC 3D MODELING WITH PROCEDURAL CONTROL](procedura_agentic_3d_modeling_with_procedural_control.md)** · 2027 : Procedura 把「3D 形状即代码」做成一个智能体框架：LLM 不再一次性写出整个模型，而是把物体规划成**一张装配图**——命名零件 + **带类型的配合关系**——再逐个零件写 CSG 程序，每个零件的位置由配合框架**解算**出来而不是模型猜的，并且必须通过**编译 / 配合 / 连通性**三道确定性门禁才能提交；随后由一个与写代码模型**解耦**的视觉 critic 每次只修一个已诊断的缺陷，同一张装配图还能继续承载逐零件 PBR 材质与经 Isaac Sim 验证的关节树。在自建的 36 个硬表面物体基准 MechBench-36 盲评中，综合分 0.694 超过所有原生 3D 生成器与既有 3D 代码智能体，锐边长度 176.2 是所有方法中最多的，且是唯一输出**可编辑、带部件结构的程序**的方法。
 
 **[Learning Hierarchical and Geometry-Aware Graph Representations for Text-to-CAD](learning_hierarchical_and_geometry_aware_graph_representations_for.md)** · 2026 : Graph-CAD 把"文本→CAD 代码"这个长程任务拆成三段，先让 LLM 生成一张**显式表达装配层级与几何约束的分解图**作为中间表示，再依次规划动作、生成 bpy 代码，并配一套结构感知的渐进式课程学习不断逼近模型能力边界，在 CADBench 上的几何约束满足率（GCS）从端到端的 ~0.40 拉到 0.90。
 
@@ -53,6 +59,10 @@ item_total: 8
 ### CAD 编辑 { #c4 }
 
 **[FlexCAD: Unified and Versatile Controllable CAD Generation with Fine-Tuned Large Language Models](flexcad_unified_and_versatile_controllable_cad_generation_with_fine.md)** · 2025 : 浙江大学与微软研究院提出 FlexCAD——用微调 LLM 实现跨所有 CAD 构建层级（sketch-extrusion、extrusion、sketch、face、loop、curve）的统一可控生成：把 CAD 表示为结构化文本（每层抽象为 token 序列），提出层级感知 mask 策略（训练时 mask 某层级字段让 LLM 预测），一个模型即可按用户意图在任意粒度编辑 CAD，生成质量与可控性均优。
+
+### 逆向工程 { #c5 }
+
+**[CADBENCH: A Multimodal Benchmark for AI-Assisted CAD Program Generation](cadbench_a_multimodal_benchmark_for_ai_assisted_cad_program_generation.md)** · 2027 : MIT 团队提出 CADBENCH——一个面向 **CAD 程序生成**的统一多模态基准：18000 个样本、6 个基准族、5 种输入模态、6 个指标，并按 **B-rep 面数分层**、按 **DINOv3 嵌入聚类做多样性采样**，让评测从「一个数据集的一个测试集」变成**可诊断**的实验台；用它评测 11 个模型、生成 140 万+ CAD 程序后暴露三条规律——**几何越复杂重建越差**、**CAD 专用模型在模态偏移下急剧退化（而通用 VLM 稳健但整体不准）**、**模型排名随指标翻转**（Claude IoU 最高、Gemini CD 最低、CAD-Coder SIoU 最高）；理想输入下 mesh-to-CAD 专用模型大幅领先（CADFit IoU 0.859 / VSR 0.981），而**代码生成型 VLM 仍远不可靠**（Claude Opus 4.7 IoU 仅 0.412，GPT-5.4 掉到 0.158）。
 
 ### 物理可行性 { #c6 }
 
