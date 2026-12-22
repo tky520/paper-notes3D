@@ -16,14 +16,14 @@
 | 会议 | 来源 | 篇数 | 索引 |
 |---|---|---|---|
 | 🎨 SIGGRAPH | SIGGRAPH / SIGGRAPH Asia / ACM TOG | 17 | [SIGGRAPH/index.md →](docs/3D生成与编辑/SIGGRAPH/index.md) |
-| 📷 CVPR | CVPR | 24 | [CVPR/index.md →](docs/3D生成与编辑/CVPR/index.md) |
+| 📷 CVPR | CVPR | 25 | [CVPR/index.md →](docs/3D生成与编辑/CVPR/index.md) |
 | 🤖 AAAI | AAAI | 4 | [AAAI/index.md →](docs/3D生成与编辑/AAAI/index.md) |
 | 🔬 ICLR | ICLR | 10 | [ICLR/index.md →](docs/3D生成与编辑/ICLR/index.md) |
 | 🧪 ICML | ICML | 5 | [ICML/index.md →](docs/3D生成与编辑/ICML/index.md) |
 | 🧠 NeurIPS | NeurIPS | 11 | [NeurIPS/index.md →](docs/3D生成与编辑/NeurIPS/index.md) |
 | 📹 ICCV | ICCV | 6 | [ICCV/index.md →](docs/3D生成与编辑/ICCV/index.md) |
 | 👁️ ECCV | ECCV | 2 | [ECCV/index.md →](docs/3D生成与编辑/ECCV/index.md) |
-| 📂 others | arXiv / TMLR / 期刊 / 专题会议 | 30 | [others/index.md →](docs/3D生成与编辑/others/index.md) |
+| 📂 others | arXiv / TMLR / 期刊 / 专题会议 | 29 | [others/index.md →](docs/3D生成与编辑/others/index.md) |
 
 ## 🗂️ 研究领域
 
@@ -95,6 +95,7 @@ python scripts/build.py    # 重新生成 docs/ 与全部索引，并自动重�
 
 ## 🔄 更新日志
 
+- **v1.3.1**（2026-12-22）：DTGBrepGen 会议归属更正为 **CVPR 2025**（原按 arXiv 2025 归在 others），随迁入 CVPR 索引（CVPR 24→25、others 30→29），旧 `others/` 路径留跳转桩；本轮其余新增条目（CLIP / VQ-VAE / LoRA）此前已收录
 - **v1.3.0**（2026-12-21）：109 篇（新增 PROCEDURA 程序化配合装配智能体、CADBENCH 多模态 CAD 程序生成基准，均为 ICLR 2027）
 - **v1.2.0**（2026-12-17）：107 篇（新增 MUSE 多组件 text-to-CAD 评测基准）；首页与会议索引页取消按年份切分，改为「会议 → 聚焦的问题簇」；顶栏改为「首页 + 各会议 + 全部会议∨」，与 papernotes.org 一致；桌面端隐藏左侧主导航栏，页面目录移到正文左边，正文加宽到 930px（移动端保留抽屉导航）；侧边栏平铺为「首页 + 各会议」，去掉「3D生成与编辑」分组（两个汇总页改由首页按钮进入）；移除「3D生成与编辑」总览页（会议分布表 + 全部论文清单，内容并入首页，旧链接跳转到首页）；配色与字体对齐 papernotes.org（主色 `#2b2d42`、强调色 `#7c4dff`、系统字体栈）
 - **v1.1.0**（2026-12-16）：新增「逐篇问题与方法」「问题聚类」两页

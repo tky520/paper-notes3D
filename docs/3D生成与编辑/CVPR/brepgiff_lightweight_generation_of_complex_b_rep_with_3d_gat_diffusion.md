@@ -130,5 +130,5 @@ BrepGiff 解决的是 B-rep 生成的「复杂度天花板」——BrepGen 限 5
 ## 相关论文
 - [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](../SIGGRAPH/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
 - [\[TMLR 2023\] SolidGen: Direct B-rep Synthesis](../others/solidgen_an_autoregressive_model_for_direct_b_rep_synthesis.md)
-- [\[arXiv 2025\] DTGBrepGen: Decoupling Topology and Geometry](../others/dtgbrepgen_a_novel_b_rep_generative_model_through_decoupling_topology.md)
+- [\[CVPR 2025\] DTGBrepGen: Decoupling Topology and Geometry](dtgbrepgen_a_novel_b_rep_generative_model_through_decoupling_topology.md)
 - [\[CVPR 2025\] CADCrafter: CAD from Unconstrained Images](cadcrafter_generating_computer_aided_design_models_from_unconstrained.md)

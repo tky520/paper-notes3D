@@ -78,6 +78,32 @@ REDIRECT_INDEX_HTML = """<!doctype html>
 """
 
 
+def redirect_stub(target_rel, title):
+    """生成一个跳转到新路径的静态 HTML 桩（用于改过目录/会议归属的旧 URL）。"""
+    return """<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="refresh" content="0; url=%s">
+<title>%s</title>
+<link rel="canonical" href="%s">
+</head>
+<body>
+<p>本页已迁移至新位置。<a href="%s">前往新位置 →</a></p>
+</body>
+</html>
+""" % (target_rel, title, target_rel, target_rel)
+
+
+# 旧 URL → 新 URL 的跳转桩（论文换了会议归属时，旧的 docs 路径会 404）
+# 键是旧的 docs 相对路径（不含扩展名），值是新的 docs 相对路径。
+REDIRECT_STUBS = {
+    # DTGBrepGen：2026-12-22 由 arXiv 2025（others）更正为 CVPR 2025（CVPR）
+    "3D生成与编辑/others/dtgbrepgen_a_novel_b_rep_generative_model_through_decoupling_topology":
+        "3D生成与编辑/CVPR/dtgbrepgen_a_novel_b_rep_generative_model_through_decoupling_topology",
+}
+
+
 # ---------------------------------------------------------------- 解析工具
 def read(path):
     with open(path, encoding="utf-8") as f:
@@ -497,6 +523,22 @@ def main():
     # 顶栏会议入口取代，页面本身不再生成；但旧链接仍可能存在，
     # 这里留一个静态跳转桩指回首页，避免 404。
     write(os.path.join(TOPIC_DIR, "index.html"), REDIRECT_INDEX_HTML)
+
+    # ---- 论文换会议归属后，旧路径的跳转桩
+    # 论文的会议归属变了（文件名里的会议前缀改了），旧 URL 会 404；
+    # 在旧位置留一个静态 HTML 桩指到新位置。桩指向 .html（GitHub Pages 上
+    # .md 源文件不直接可访问，MkDocs 会把 .md 渲染成 .html）。
+    for old_rel, new_rel in REDIRECT_STUBS.items():
+        old_path = os.path.join(DOCS, old_rel)
+        old_dir = os.path.dirname(old_path)
+        # new_rel 是相对 docs/ 的路径，先补成绝对路径再算相对位置，
+        # 否则 relpath 会以当前工作目录为基准，算出错误路径。
+        target = os.path.relpath(os.path.join(DOCS, new_rel), old_dir).replace("\\", "/")
+        # MkDocs 默认 use_directory_urls=True，论文页实际落成
+        # <slug>/index.html，所以目标要写成目录式 URL（结尾带 /），
+        # 直接写 .html 会 404。
+        write(old_path + ".html",
+              redirect_stub(target + "/", "DTGBrepGen · 论文解读"))
 
     # ---- 逐篇：研究问题与解决方法
     lines = [

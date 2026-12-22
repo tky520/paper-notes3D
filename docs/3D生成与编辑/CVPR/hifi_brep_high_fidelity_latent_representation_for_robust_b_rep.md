@@ -131,7 +131,7 @@ HiFi-BRep 点破了 B-rep 生成的两类脆弱性：padding 噪声污染潜在�
 - 价值: ⭐⭐⭐⭐⭐ 可微有效性约束 + 可网格化率 + 高保真，直击我的生成-仿真链路
 
 ## 相关论文
-- [\[arXiv 2025\] DTGBrepGen: Decoupling Topology and Geometry](../others/dtgbrepgen_a_novel_b_rep_generative_model_through_decoupling_topology.md)
+- [\[CVPR 2025\] DTGBrepGen: Decoupling Topology and Geometry](dtgbrepgen_a_novel_b_rep_generative_model_through_decoupling_topology.md)
 - [\[TOG 2025\] HoLa: B-Rep Generation using Holistic Latent Representation](../SIGGRAPH/hola_b_rep_generation_using_a_holistic_latent_representation.md)
 - [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](../SIGGRAPH/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
 - [\[arXiv 2025\] BR-DF: B-Rep Distance Functions](../others/b_rep_distance_functions_br_df_how_to_represent_a_b_rep_model_by.md)

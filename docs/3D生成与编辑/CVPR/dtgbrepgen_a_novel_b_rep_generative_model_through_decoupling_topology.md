@@ -2,9 +2,9 @@
 title: >-
   [论文解读] DTGBrepGen: 拓扑与几何解耦的 B-rep 生成模型
 description: >-
-  [arXiv 2025][拓扑-几何解耦][中科大] 针对 B-rep 拓扑几何相互依赖难建模，提出解耦框架：两阶段先独立建模边-面/边-顶点邻接生成有效拓扑（严格拓扑约束），再用 Transformer 扩散按顺序生成顶点→边→面几何（B-spline 表示，直接学控制点）；DeepCAD COV 74.52/MMD 1.07/Valid 79.80% 超 BRepGen，家具子集（桌/椅/床/沙发）全面领先，Valid 88-92%。
+  [CVPR 2025][拓扑-几何解耦][中科大] 针对 B-rep 拓扑几何相互依赖难建模，提出解耦框架：两阶段先独立建模边-面/边-顶点邻接生成有效拓扑（严格拓扑约束），再用 Transformer 扩散按顺序生成顶点→边→面几何（B-spline 表示，直接学控制点）；DeepCAD COV 74.52/MMD 1.07/Valid 79.80% 超 BRepGen，家具子集（桌/椅/床/沙发）全面领先，Valid 88-92%。
 tags:
-  - "arXiv 2025"
+  - "CVPR 2025"
   - "3D生成与编辑"
   - "B-rep生成"
   - "拓扑几何解耦"
@@ -16,9 +16,10 @@ tags:
 ---
 # DTGBrepGen: A Novel B-rep Generative Model through Decoupling Topology and Geometry
 
-**会议**: arXiv 2025 (arXiv:2503.13110v1)
+**会议**: CVPR 2025 (arXiv:2503.13110v1)
 **arXiv**: [2503.13110](https://arxiv.org/abs/2503.13110)
 **代码**: [github.com/jinli99/DTGBrepGen](https://github.com/jinli99/DTGBrepGen)
+**会议主页**: [CVPR 2025 Poster](https://cvpr.thecvf.com/virtual/2025/poster/34428)
 **领域**: B-rep 生成 / 拓扑-几何解耦 / CAD
 **关键词**: DTGBrepGen, 拓扑几何解耦, 两阶段拓扑生成, B-spline, Transformer 扩散, 家具生成, 中科大, 有效性
 
@@ -120,11 +121,11 @@ DTGBrepGen 的「拓扑-几何解耦」直击 B-rep 生成的老毛病——以�
 ## 评分
 - 新颖性: ⭐⭐⭐⭐⭐ 拓扑几何解耦 + 两阶段拓扑 + B-spline 几何的 B-rep 生成
 - 实验充分度: ⭐⭐⭐⭐⭐ 三数据集 + 家具专项 + 细类对比 + 有效率
-- 写作质量: ⭐⭐⭐⭐ arXiv 论文，方法阐述清晰
+- 写作质量: ⭐⭐⭐⭐ CVPR 2025，方法阐述清晰
 - 价值: ⭐⭐⭐⭐⭐ 家具专项 + B-spline 精确几何 + 解耦思路，直击我的 DSO-v2 家具研究
 
 ## 相关论文
 - [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](../SIGGRAPH/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
-- [\[TMLR 2023\] SolidGen: Direct B-rep Synthesis](solidgen_an_autoregressive_model_for_direct_b_rep_synthesis.md)
-- [\[TOG 2025\] BrepGPT: Autoregressive B-rep Generation with Voronoi Half-Patch](brepgpt_autoregressive_b_rep_generation_with_voronoi_half_patch.md)
-- [\[arXiv 2025\] BR-DF: B-Rep Distance Functions](b_rep_distance_functions_br_df_how_to_represent_a_b_rep_model_by.md)
+- [\[TMLR 2023\] SolidGen: Direct B-rep Synthesis](../others/solidgen_an_autoregressive_model_for_direct_b_rep_synthesis.md)
+- [\[TOG 2025\] BrepGPT: Autoregressive B-rep Generation with Voronoi Half-Patch](../others/brepgpt_autoregressive_b_rep_generation_with_voronoi_half_patch.md)
+- [\[arXiv 2025\] BR-DF: B-Rep Distance Functions](../others/b_rep_distance_functions_br_df_how_to_represent_a_b_rep_model_by.md)

@@ -1,8 +1,8 @@
 ---
 title: >-
-  3D生成与编辑 · CVPR 论文汇总 · 24 篇论文解读
+  3D生成与编辑 · CVPR 论文汇总 · 25 篇论文解读
 description: >-
-  24 篇 CVPR（CVPR）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
+  25 篇 CVPR（CVPR）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
 tags:
   - "CVPR"
   - "3D生成与编辑"
@@ -45,6 +45,8 @@ item_list:
     t: "CADCrafter: Generating Computer-Aided Design Models from Unconstrained Images"
   - u: "caddreamer_cad_object_generation_from_single_view_images/"
     t: "CADDreamer: CAD Object Generation from Single-view Images"
+  - u: "dtgbrepgen_a_novel_b_rep_generative_model_through_decoupling_topology/"
+    t: "DTGBrepGen: A Novel B-rep Generative Model through Decoupling Topology and Geometry"
   - u: "kiss3dgen_repurposing_image_diffusion_models_for_3d_asset_generation/"
     t: "Kiss3DGen: Repurposing Image Diffusion Models for 3D Asset Generation"
   - u: "structured_3d_latents_for_scalable_and_versatile_3d_generation_trellis/"
@@ -57,16 +59,16 @@ item_list:
     t: "ABC: A Big CAD Model Dataset For Geometric Deep Learning"
   - u: "partnet_a_large_scale_benchmark_for_fine_grained_and_hierarchical_part/"
     t: "PartNet: A Large-scale Benchmark for Fine-grained and Hierarchical Part-level 3D Object Understanding"
-item_total: 24
+item_total: 25
 ---
 
 # 📷 CVPR
 
-**3D生成与编辑** · **24** 篇论文解读 · CVPR
+**3D生成与编辑** · **25** 篇论文解读 · CVPR
 
-📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (17)](../SIGGRAPH/index.md) · [🤖 AAAI (4)](../AAAI/index.md) · [🔬 ICLR (10)](../ICLR/index.md) · [🧪 ICML (5)](../ICML/index.md) · [🧠 NeurIPS (11)](../NeurIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (2)](../ECCV/index.md) · [📂 others (30)](../others/index.md)
+📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (17)](../SIGGRAPH/index.md) · [🤖 AAAI (4)](../AAAI/index.md) · [🔬 ICLR (10)](../ICLR/index.md) · [🧪 ICML (5)](../ICML/index.md) · [🧠 NeurIPS (11)](../NeurIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (2)](../ECCV/index.md) · [📂 others (29)](../others/index.md)
 
-## 全部论文（24 篇）
+## 全部论文（25 篇）
 
 ### B-rep 直接生成 { #c1 }
 
@@ -77,6 +79,8 @@ item_total: 24
 **[PP-Brep: Few-Shot B-rep Classification with Hybrid Graph Representation](pp_brep_few_shot_b_rep_classification_with_hybrid_graph_representation.md)** · 2026 : 把 CAD 的 B-rep 模型拆成「局部拓扑图 + 全局平行图 + 区域关联超图」三层混合图，配一个层次化异构 GNN，再用 RL 自适应扰动的对比预训练学通用表征、用结构感知的图 prompt 做少样本微调，在 TraceParts-11 / FabWave-31 两个零件数据集上以 1/3/5-shot 显著超过通用图 prompt 方法。
 
 **[BrepGiff: Lightweight Generation of Complex B-rep with 3D GAT Diffusion](brepgiff_lightweight_generation_of_complex_b_rep_with_3d_gat_diffusion.md)** · 2025 : 西北工业大学、上海交大与 NUS 提出 BrepGiff——针对直接生成复杂 B-rep 的困难（参数化难编码、BRepGen 限 50 面以内），提出轻量方法：把 B-rep 转为 **3D 图表示**（节点=3D 空间中面质心，保留邻接与度信息；几何特征从 UV 域采样提取；顶点作为边特征），用 **GAT（图注意力网络）在度引导扩散中从局部到全局强制拓扑约束**；仅 2 张 RTX4090 即可生成 >100 面的复杂 B-rep。COV 75.52%、MMD 0.98、Valid 67.7% 超 BRepGen，参数量仅 78M（BRepGen 456M 的 1/6），训练时间减半。
+
+**[DTGBrepGen: A Novel B-rep Generative Model through Decoupling Topology and Geometry](dtgbrepgen_a_novel_b_rep_generative_model_through_decoupling_topology.md)** · 2025 : 中国科学技术大学提出 DTGBrepGen——针对 B-rep 拓扑与几何复杂相互依赖、现有方法重几何轻拓扑导致结构有效性差的问题，提出**拓扑-几何解耦框架**：先用两阶段过程（独立建模边-面邻接、边-顶点邻接）生成严格有效的拓扑结构，再用 Transformer 扩散按顺序生成顶点→边→面几何（曲线/曲面用 B-spline 表示，直接学控制点分布，更精确）；在 DeepCAD/ABC/家具数据集上，拓扑有效性与几何精度全面超越 BRepGen 等方法，家具子集（桌/椅/床/沙发）COV/MMD/JSD 全面领先，有效率 88–92%。
 
 **[ABC: A Big CAD Model Dataset For Geometric Deep Learning](abc_a_big_cad_model_dataset_for_geometric_deep_learning.md)** · 2019 : TU Berlin、NYU、Skoltech 等联合发布 ABC-Dataset——一个包含**超过 100 万个 CAD 模型**的数据集，每个模型由显式参数化的曲线与曲面构成，为微分量估计、面片分割、几何特征检测、形状重建提供精确真值；通过对参数描述采样可生成不同格式/分辨率的数据（点云/网格），支持公平比较多种几何学习算法。作者用法向量估计作为用例构建大规模 benchmark（7 个深度学习方法 + 5 个传统算法），奠定了后续 CAD 生成（含扩散/自回归模型）广泛依赖的基石数据。
 

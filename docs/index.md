@@ -81,14 +81,14 @@ hide:
 
 ### 📷 [CVPR](3D生成与编辑/CVPR/index.md)
 
-<div class="conf-count">24 篇 · 7 个聚焦的问题 · 2019–2026</div>
+<div class="conf-count">25 篇 · 7 个聚焦的问题 · 2019–2026</div>
 
 <div class="area-groups" markdown>
 
 <div class="area-group" markdown>
 <div class="area-group-label">表示与生成</div>
 <div class="area-tags" markdown>
-[B-rep 直接生成 5](3D生成与编辑/CVPR/index.md#c1){ .area-tag }
+[B-rep 直接生成 6](3D生成与编辑/CVPR/index.md#c1){ .area-tag }
 [命令序列生成 2](3D生成与编辑/CVPR/index.md#c2){ .area-tag }
 [LLM 生成代码 1](3D生成与编辑/CVPR/index.md#c3){ .area-tag }
 </div>
@@ -319,7 +319,7 @@ hide:
 
 ### 📂 [others](3D生成与编辑/others/index.md)
 
-<div class="conf-count">30 篇 · 8 个聚焦的问题 · 2017–2026</div>
+<div class="conf-count">29 篇 · 8 个聚焦的问题 · 2017–2026</div>
 
 <div class="area-groups" markdown>
 
@@ -334,7 +334,7 @@ hide:
 <div class="area-group" markdown>
 <div class="area-group-label">表示与生成</div>
 <div class="area-tags" markdown>
-[B-rep 直接生成 6](3D生成与编辑/others/index.md#c1){ .area-tag }
+[B-rep 直接生成 5](3D生成与编辑/others/index.md#c1){ .area-tag }
 [命令序列生成 3](3D生成与编辑/others/index.md#c2){ .area-tag }
 [LLM 生成代码 4](3D生成与编辑/others/index.md#c3){ .area-tag }
 </div>

@@ -116,6 +116,6 @@ BrepGPT 用 Voronoi Half-Patch 把 B-rep 拆成统一局部单元、在单一格
 
 ## 相关论文
 - [\[TOG 2025\] HoLa: B-Rep Generation using Holistic Latent Representation](../SIGGRAPH/hola_b_rep_generation_using_a_holistic_latent_representation.md)
-- [\[arXiv 2025\] DTGBrepGen: Decoupling Topology and Geometry](dtgbrepgen_a_novel_b_rep_generative_model_through_decoupling_topology.md)
+- [\[CVPR 2025\] DTGBrepGen: Decoupling Topology and Geometry](../CVPR/dtgbrepgen_a_novel_b_rep_generative_model_through_decoupling_topology.md)
 - [\[TOG 2024\] BrepGen: B-rep Generative Diffusion Model](../SIGGRAPH/brepgen_a_b_rep_generative_diffusion_model_with_structured_latent.md)
 - [\[ICLR 2026\] CAD-Tokenizer: Modality-Specific Tokenization](../ICLR/cad_tokenize_towards_text_based_cad_prototyping_via_modality_specific.md)

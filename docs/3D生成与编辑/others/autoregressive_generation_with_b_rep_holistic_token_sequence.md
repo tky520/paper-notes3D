@@ -128,5 +128,5 @@ BrepARG 把 B-rep 几何与拓扑编码成「整体 token 序列」用自回归�
 ## 相关论文
 - [\[SIGGRAPH Asia 2025\] AutoBrep: Autoregressive B-Rep Generation](../SIGGRAPH/autobrep_autoregressive_b_rep_generation_with_unified_topology_and.md)
 - [\[TOG 2025\] BrepGPT: Autoregressive B-rep Generation with Voronoi Half-Patch](brepgpt_autoregressive_b_rep_generation_with_voronoi_half_patch.md)
-- [\[arXiv 2025\] DTGBrepGen: Decoupling Topology and Geometry](dtgbrepgen_a_novel_b_rep_generative_model_through_decoupling_topology.md)
+- [\[CVPR 2025\] DTGBrepGen: Decoupling Topology and Geometry](../CVPR/dtgbrepgen_a_novel_b_rep_generative_model_through_decoupling_topology.md)
 - [\[ICLR 2026\] CAD-Tokenizer: Modality-Specific Tokenization](../ICLR/cad_tokenize_towards_text_based_cad_prototyping_via_modality_specific.md)

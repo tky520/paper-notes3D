@@ -1,8 +1,8 @@
 ---
 title: >-
-  3D生成与编辑 · others 论文汇总 · 30 篇论文解读
+  3D生成与编辑 · others 论文汇总 · 29 篇论文解读
 description: >-
-  30 篇 others（arXiv / TMLR / 期刊 / 专题会议）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
+  29 篇 others（arXiv / TMLR / 期刊 / 专题会议）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
 tags:
   - "others"
   - "3D生成与编辑"
@@ -45,8 +45,6 @@ item_list:
     t: "BrepGPT: Autoregressive B-rep Generation with Voronoi Half-Patch"
   - u: "cad_coder_an_open_source_vision_language_model_for_computer_aided/"
     t: "CAD-Coder: An Open-Source Vision-Language Model for Computer-Aided Design Code Generation"
-  - u: "dtgbrepgen_a_novel_b_rep_generative_model_through_decoupling_topology/"
-    t: "DTGBrepGen: A Novel B-rep Generative Model through Decoupling Topology and Geometry"
   - u: "freecad_a_multimodal_framework_for_3d_cad_model_generation_from_free/"
     t: "FreeCAD: A Multimodal Framework for 3D CAD Model Generation from Free-Form Prompts"
   - u: "hunyuan3d_2_0_scaling_diffusion_models_for_high_resolution_textured_3d/"
@@ -69,16 +67,16 @@ item_list:
     t: "SolidGen: An Autoregressive Model for Direct B-rep Synthesis"
   - u: "neural_discrete_representation_learning_vq_vae/"
     t: "Neural Discrete Representation Learning (VQ-VAE)"
-item_total: 30
+item_total: 29
 ---
 
 # 📂 others
 
-**3D生成与编辑** · **30** 篇论文解读 · arXiv / TMLR / 期刊 / 专题会议
+**3D生成与编辑** · **29** 篇论文解读 · arXiv / TMLR / 期刊 / 专题会议
 
-📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (17)](../SIGGRAPH/index.md) · [📷 CVPR (24)](../CVPR/index.md) · [🤖 AAAI (4)](../AAAI/index.md) · [🔬 ICLR (10)](../ICLR/index.md) · [🧪 ICML (5)](../ICML/index.md) · [🧠 NeurIPS (11)](../NeurIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (2)](../ECCV/index.md)
+📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (17)](../SIGGRAPH/index.md) · [📷 CVPR (25)](../CVPR/index.md) · [🤖 AAAI (4)](../AAAI/index.md) · [🔬 ICLR (10)](../ICLR/index.md) · [🧪 ICML (5)](../ICML/index.md) · [🧠 NeurIPS (11)](../NeurIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (2)](../ECCV/index.md)
 
-## 全部论文（30 篇）
+## 全部论文（29 篇）
 
 ### 综述 { #c0 }
 
@@ -99,8 +97,6 @@ item_total: 30
 **[B-Rep Distance Functions (BR-DF): How to Represent a B-Rep Model by Volumetric Distance Functions?](b_rep_distance_functions_br_df_how_to_represent_a_b_rep_model_by.md)** · arXiv : Simon Fraser University、Autodesk 与 Wayve 提出 BR-DF——一种全新的 B-Rep 几何表示：用**有符号距离函数（SDF）**编码 CAD 模型的表面网格几何，用**逐面无符号距离函数（UDF）**编码 B-Rep 的顶点、边、面及拓扑信息；扩展的 Marching Cubes 算法能**恒定地**（never fails）把 BR-DF 直接转换成水密 faceted B-Rep；利用其体积特性，用 3D U-Net 多分支潜在扩散联合生成 SDF 与逐面 UDF。在 DeepCAD/ABC 上生成质量对标 SOTA，同时达成前所未有的 **100% B-Rep 生成成功率**。
 
 **[BrepGPT: Autoregressive B-rep Generation with Voronoi Half-Patch](brepgpt_autoregressive_b_rep_generation_with_voronoi_half_patch.md)** · arXiv : 中科院自动化所与 KAUST 提出 BrepGPT——针对 B-rep 几何与拓扑紧耦合导致现有方法依赖级联多阶段网络（误差累积、计算低效）的问题，提出**单阶段自回归框架**：核心创新 Voronoi Half-Patch（VHP）表示，把 B-rep 分解为统一局部单元（把几何分配给最近的半边并采样其下一点），在单一格式中统一几何属性与拓扑关系（无需多结构层级的不同编码）；用双 VQ-VAE 把顶点拓扑与 VHP 编码为紧凑的顶点级 token，decoder-only Transformer 自回归预测并解码为完整 B-rep。DeepCAD 上 COV 79.32%、MMD 0.960、JSD 0.840 全面 SOTA，且支持类别/点云/文本/图像条件生成及补全、插值。
-
-**[DTGBrepGen: A Novel B-rep Generative Model through Decoupling Topology and Geometry](dtgbrepgen_a_novel_b_rep_generative_model_through_decoupling_topology.md)** · arXiv : 中国科学技术大学提出 DTGBrepGen——针对 B-rep 拓扑与几何复杂相互依赖、现有方法重几何轻拓扑导致结构有效性差的问题，提出**拓扑-几何解耦框架**：先用两阶段过程（独立建模边-面邻接、边-顶点邻接）生成严格有效的拓扑结构，再用 Transformer 扩散按顺序生成顶点→边→面几何（曲线/曲面用 B-spline 表示，直接学控制点分布，更精确）；在 DeepCAD/ABC/家具数据集上，拓扑有效性与几何精度全面超越 BRepGen 等方法，家具子集（桌/椅/床/沙发）COV/MMD/JSD 全面领先，有效率 88–92%。
 
 **[SolidGen: An Autoregressive Model for Direct B-rep Synthesis](solidgen_an_autoregressive_model_for_direct_b_rep_synthesis.md)** · TMLR : Autodesk 与 TU Munich 等提出 SolidGen——**首个无需 CAD 建模操作序列监督、直接合成 B-rep** 的生成模型：提出 indexed boundary representation 把 B-rep 表示为可学习的数值数组且能完整恢复几何与拓扑，用 Transformer + 两级指针网络逐步生成顶点、边、面；支持类别标签/图像/体素条件生成。顶点/边/面 Top-1 精度达 86%/99%/99%，生成有效率 87%+，是绕过 sketch-extrude 限制、直接生成可编辑 B-rep 的奠基工作。
 
