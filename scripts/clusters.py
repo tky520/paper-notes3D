@@ -41,13 +41,17 @@ CLUSTERS = [
         "summary": "趋势有三条。一是**生成范式升级**：从自回归预测命令序列，转向用 LLM 理解设计意图、再生成序列或代码——LLM 的语义能力成为入口。"
                    "二是**表示下沉**：从粗糙的命令 token 转向图元级分词与原生 CAD 语义，突破预设操作集的表达力上限。"
                    "三是**条件扩展与数据规模化**：输入从文本扩展到图像/点云，输出趋向工业标准格式；数据靠合成标注与大规模程序集撑起，"
-                   "但语义对齐仍依赖合成标注，「为什么这么设计」的设计意图几乎没人建模。",
-        "limitation": "数据集稀缺、命令类型/参数种类有限，表达能力受限于预设操作集",
+                   "但语义对齐仍依赖合成标注，「为什么这么设计」的设计意图几乎没人建模。"
+                   "四是**序列长度成为新瓶颈**：工业零件细粒度复杂，需要更长的参数化序列才能定义，而 Transformer 的二次复杂度与既有数据集偏短偏简"
+                   "（DeepCAD 平均长 15、最大 60）共同限制了这一簇的上限——Mamba-CAD 换用状态空间模型并把 ABC 用脚本反解成长序列，"
+                   "把有效序列平均长从 27.78 抬到 36.75、长度≥60 的有效序列比例从 51.82% 抬到 85.18%。",
+        "limitation": "数据集稀缺、命令类型/参数种类有限，表达能力受限于预设操作集；序列长度受 Transformer 二次复杂度与数据集长度上限双重限制；BRep 里的 fillet/chamfer 等常用命令难以反解回参数化序列",
         "limitation_label": "存在的不足",
         "papers": ["deepcad_", "text2cad_", "cad_llama_", "text_to_cad_generation_through",
                    "cad_gpt_", "gencad_", "cad_tokenize", "cadmium_", "freecad_",
                    "plan_then_act_", "pointer_cad_v2",
-                   "pointer_cad_unifying", "fusion_360_gallery"],
+                   "pointer_cad_unifying", "fusion_360_gallery",
+                   "mamba_cad_"],
     },
     {
         "title": "让 LLM 写出能跑、几何正确的 CAD 代码",
@@ -61,14 +65,18 @@ CLUSTERS = [
                    "三是**数据从人工标注转向自动合成**：用 agent 在带反馈的 CAD 环境里自举出大规模可执行程序，替代稀缺的人工标注与构造历史数据。"
                    "四是**评测维度从「能执行」深入到「装配正确」**：新一代基准开始直接测量组件对应、连通性、接口类型与接口间隙，把多组件装配的正确性从形状相似度里剥出来。"
                    "五是**从「形状正确」推进到「装配体站得住」**：多组件场景显式建模配合关系与接口，把配合类型、容差、连通性变成生成与验收的硬门禁，"
-                   "并把视觉评审与几何验证解耦为独立批评器——「程序能跑」进一步收敛为「装配体物理上说得通」。",
-        "limitation": "数据集稀缺、模型在预测时对细粒度特征的感知不足；对多组件装配的结构与接口语义建模仍然薄弱；配合关系仍需人工指定或额外标注，mate 基元库覆盖有限；依赖 CAD 内核与仿真器做门禁也抬高了使用门槛",
+                   "并把视觉评审与几何验证解耦为独立批评器——「程序能跑」进一步收敛为「装配体物理上说得通」。"
+                   "六是**从「代码能跑」到「语义演化可执行」**：SceneFabric 把场景演化从程序与视觉帧里抽出来做成独立的显式表示层（实体/空间属性/物理属性 + 语义事件/持续状态/状态转换/行为控制器/终止条件），"
+                   "由逻辑—物理混合运行时通过事件提升与动作下降执行，完整执行成功率比最强基线高 39.2 个百分点——同 LLM 同后端、只差一层中间表示就掉近 30 点，收益来自表示而非模型能力。"
+                   "七是**数值精度被单独拎出来**：CAD-RL 用 CoT 冷启动 + RL 后训练，把「可执行性」设为乘性门控（代码跑不通则几何与语义奖励全部屏蔽）、"
+                   "对尺寸类 token 单独加权，结构化输入下 IoU 78.7% / 可执行率 98.83%，但仍有 21.3% 体积不重合——尺寸精度仍是公开难题。",
+        "limitation": "数据集稀缺、模型在预测时对细粒度特征的感知不足；对多组件装配的结构与接口语义建模仍然薄弱；配合关系仍需人工指定或额外标注，mate 基元库覆盖有限；依赖 CAD 内核与仿真器做门禁也抬高了使用门槛；外部评估奖励普遍依赖大模型打分，既有 evaluator 偏差也缺与人工评分的相关性分析",
         "limitation_label": "存在的不足",
         "papers": ["cad_coder_text_to_cad", "cad_assistant_", "seek_cad_", "recad_", "nurbgen_",
                    "towards_high_fidelity_cad_generation", "cad_designer_", "multi_agent_cad_code",
                    "rlcad_", "gift_", "zero_to_cad_", "tracecad_", "multimat_", "cadfs_",
                    "learning_hierarchical_and_geometry_aware", "muse_benchmarking",
-                   "procedura_"],
+                   "procedura_", "scenefabric_", "cad_rl_from_intent_to_execution_mu"],
     },
     {
         "title": "CAD 编辑：如何只改该改的地方",
@@ -101,8 +109,13 @@ CLUSTERS = [
         "group": "物理与资产",
         "short": "物理可行性",
         "problem": "让生成结果在物理上站得住、动得了、能承重。",
-        "summary": "趋势有三条。一是**物理反馈从生成后修正走向训练时对齐与条件注入**：从 test-time 优化，到用仿真器打分做 DPO/RL，再到把物理属性作为生成条件——推理成本越来越低。二是**仿真加速让物理评估进得了闭环**：用代理模型直接预测位移/应力/压力场，把分钟级 FEA/CFD 压到秒级，并从单次预测走向预算感知的 propose-evaluate-refine 闭环，甚至用 agent/MCP 把自然语言翻译成仿真命令。三是**评价信号回传与数据成为胜负手**：用偏好反馈闭环（Circular-DPO）与文本引导注意力（X-Mesh）把末端评价跨阶段回传到生成器，同时物理属性、关节化与场景接触数据集陆续出现；但各类性质各用各的评测，尚无统一基准。",
-        "limitation": "四类物理性质各用各的评测，尚无统一基准；物理评估不可微，反馈信号难直接传回生成器；代理模型精度受训练分布限制、新工况泛化有限；对齐/风格化方法尚处早期",
+        "summary": "趋势有三条。一是**物理反馈从生成后修正走向训练时对齐与条件注入**：从 test-time 优化，到用仿真器打分做 DPO/RL，再到把物理属性作为生成条件——推理成本越来越低。二是**仿真加速让物理评估进得了闭环**：用代理模型直接预测位移/应力/压力场，把分钟级 FEA/CFD 压到秒级，并从单次预测走向预算感知的 propose-evaluate-refine 闭环，甚至用 agent/MCP 把自然语言翻译成仿真命令。三是**评价信号回传与数据成为胜负手**：用偏好反馈闭环（Circular-DPO）与文本引导注意力（X-Mesh）把末端评价跨阶段回传到生成器，同时物理属性、关节化与场景接触数据集陆续出现；但各类性质各用各的评测，尚无统一基准。"
+                   "四是**物理约束的表达方式开始被重新审视**：DensiCrafter 指出物理约束**不必经过仿真器**——把 TRELLIS 的体素输出解释为连续密度场，"
+                   "用质心对齐支撑区 / 最大化底部接触面积 / 降低质心高度三个**解析且可微**的代理量表达自支撑，再加质量正则挖空内部材料，"
+                   "text-to-3D 减重 43%、稳定率升至 92.7%、F-score 0.9988 几乎无损，比 Atlas3D 的逐对象仿真快约 60 倍；"
+                   "且它把「外表面不可动」写进**受限优化域**而非损失权重，并可无架构改动叠在 TRELLIS / DSO / DPO 之后——"
+                   "「物理约束是训练时的损失、还是推理时的修正」正在分化出两条互补路线。",
+        "limitation": "四类物理性质各用各的评测，尚无统一基准；物理评估不可微，反馈信号难直接传回生成器；代理模型精度受训练分布限制、新工况泛化有限；对齐/风格化方法尚处早期；物理约束的解析代理量目前只覆盖刚体自支撑，弹性/柔性、接触、摩擦、多体耦合仍需真仿真",
         "limitation_label": "存在的不足",
         "papers": ["atlas3d_", "physically_compatible_", "dso_", "mechstyle_", "physx_3d_", "physforge_",
                    "physcene3d_", "parse_",
@@ -110,7 +123,8 @@ CLUSTERS = [
                    "articulate_anything_", "lam_", "particulate_", "instruct_particulate_",
                    "sketch2arti_", "articad_", "articraft_", "partnet_",
                    "circular_dpo_", "x_mesh_",
-                   "point_deeponet_", "aeroagent_", "agentic_ai_for_conversational"],
+                   "point_deeponet_", "aeroagent_", "agentic_ai_for_conversational",
+                   "densicrafter_physically_constrained"],
     },
     {
         "title": "3D 资产（mesh / 纹理）生成：如何又快又好看",

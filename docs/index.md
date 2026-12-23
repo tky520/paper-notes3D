@@ -1,8 +1,8 @@
 ---
 title: >-
-  109 篇 3D 生成与编辑顶会论文解读 · 每篇 5 分钟读懂核心思想
+  113 篇 3D 生成与编辑顶会论文解读 · 每篇 5 分钟读懂核心思想
 description: >-
-  109 篇 3D 生成与编辑方向论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，按会议年份与聚焦问题双重分类。
+  113 篇 3D 生成与编辑方向论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，按会议年份与聚焦问题双重分类。
 tags:
   - "3D 生成"
   - "3D 编辑"
@@ -24,7 +24,7 @@ hide:
 <p class="hero-subtitle">B-rep / CAD 生成 · 仿真反馈对齐 · 结构强度优化 · 关节化建模<br>覆盖 SIGGRAPH · CVPR · AAAI · ICLR · ICML · NeurIPS · ICCV · ECCV 等会议<br>持续更新中</p>
 
 <div class="hero-stats" markdown>
-<div class="stat"><span class="stat-number">109</span><span class="stat-label">篇笔记</span></div>
+<div class="stat"><span class="stat-number">113</span><span class="stat-label">篇笔记</span></div>
 <div class="stat"><span class="stat-number">8</span><span class="stat-label">个会议</span></div>
 [<span class="stat-number">9</span><span class="stat-label">个聚焦问题 →</span>](3D生成与编辑/问题聚类.md){ .stat .stat--link }
 </div>
@@ -120,15 +120,22 @@ hide:
 
 ### 🤖 [AAAI](3D生成与编辑/AAAI/index.md)
 
-<div class="conf-count">4 篇 · 2 个聚焦的问题 · 2025–2027</div>
+<div class="conf-count">8 篇 · 3 个聚焦的问题 · 2025–2027</div>
 
 <div class="area-groups" markdown>
 
 <div class="area-group" markdown>
 <div class="area-group-label">表示与生成</div>
 <div class="area-tags" markdown>
-[命令序列生成 1](3D生成与编辑/AAAI/index.md#c2){ .area-tag }
-[LLM 生成代码 3](3D生成与编辑/AAAI/index.md#c3){ .area-tag }
+[命令序列生成 2](3D生成与编辑/AAAI/index.md#c2){ .area-tag }
+[LLM 生成代码 5](3D生成与编辑/AAAI/index.md#c3){ .area-tag }
+</div>
+</div>
+
+<div class="area-group" markdown>
+<div class="area-group-label">物理与资产</div>
+<div class="area-tags" markdown>
+[物理可行性 1](3D生成与编辑/AAAI/index.md#c6){ .area-tag }
 </div>
 </div>
 
