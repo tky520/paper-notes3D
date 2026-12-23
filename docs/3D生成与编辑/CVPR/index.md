@@ -1,8 +1,8 @@
 ---
 title: >-
-  3D生成与编辑 · CVPR 论文汇总 · 25 篇论文解读
+  3D生成与编辑 · CVPR 论文汇总 · 26 篇论文解读
 description: >-
-  25 篇 CVPR（CVPR）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
+  26 篇 CVPR（CVPR）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
 tags:
   - "CVPR"
   - "3D生成与编辑"
@@ -37,6 +37,8 @@ item_list:
     t: "Pointer-CAD: Unifying B-Rep and Command Sequences via Pointer-based Edges & Faces Selection"
   - u: "sketchfacegs_real_time_sketch_driven_face_editing_and_generation_with/"
     t: "SketchFaceGS: Real-Time Sketch-Driven Face Editing and Generation with Gaussian Splatting"
+  - u: "text_image_conditioned_3d_generation_tigon/"
+    t: "Text-Image Conditioned 3D Generation (TIGON)"
   - u: "brepgiff_lightweight_generation_of_complex_b_rep_with_3d_gat_diffusion/"
     t: "BrepGiff: Lightweight Generation of Complex B-rep with 3D GAT Diffusion"
   - u: "cad_llama_leveraging_large_language_models_for_computer_aided_design/"
@@ -59,16 +61,16 @@ item_list:
     t: "ABC: A Big CAD Model Dataset For Geometric Deep Learning"
   - u: "partnet_a_large_scale_benchmark_for_fine_grained_and_hierarchical_part/"
     t: "PartNet: A Large-scale Benchmark for Fine-grained and Hierarchical Part-level 3D Object Understanding"
-item_total: 25
+item_total: 26
 ---
 
 # 📷 CVPR
 
-**3D生成与编辑** · **25** 篇论文解读 · CVPR
+**3D生成与编辑** · **26** 篇论文解读 · CVPR
 
-📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (17)](../SIGGRAPH/index.md) · [🤖 AAAI (8)](../AAAI/index.md) · [🔬 ICLR (10)](../ICLR/index.md) · [🧪 ICML (5)](../ICML/index.md) · [🧠 NeurIPS (11)](../NeurIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (2)](../ECCV/index.md) · [📂 others (29)](../others/index.md)
+📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (17)](../SIGGRAPH/index.md) · [🤖 AAAI (8)](../AAAI/index.md) · [🔬 ICLR (10)](../ICLR/index.md) · [🧪 ICML (7)](../ICML/index.md) · [🧠 NeurIPS (11)](../NeurIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (2)](../ECCV/index.md) · [📂 others (26)](../others/index.md)
 
-## 全部论文（25 篇）
+## 全部论文（26 篇）
 
 ### B-rep 直接生成 { #c1 }
 
@@ -125,6 +127,8 @@ item_total: 25
 **[Native and Compact Structured Latents for 3D Generation (TRELLIS 2)](native_and_compact_structured_latents_for_3d_generation_trellis_2.md)** · 2026 : 清华大学与微软亚洲研究院等提出 TRELLIS 2——提出新的"场无关"（field-free）稀疏体素结构 **O-Voxel**：同时编码几何与外观（含 PBR 物理渲染参数），鲁棒建模任意拓扑（开放、非流形、完全封闭表面），克服现有等值面方法（SDF/Flexicubes）的固有局限；基于 O-Voxel 设计 Sparse Compression VAE（高空间压缩率、紧凑潜在）并训练 **4B 参数** flow-matching 生成模型。1536³ 资产重建、约 1 分钟生成（35s 形状+25s 纹理），紧凑度与保真度远超 TRELLIS/Dora/SparseFlex（Ours 512 仅 2.2K token 达 FI 0.888），几何与材质质量全面超越现有模型。
 
 **[SketchFaceGS: Real-Time Sketch-Driven Face Editing and Generation with Gaussian Splatting](sketchfacegs_real_time_sketch_driven_face_editing_and_generation_with.md)** · 2026 : SketchFaceGS 用一个前馈、coarse-to-fine 架构，把单张手绘草图（加可选参考图）一次性映射成可实时渲染的逼真 3D 高斯人脸，并用 UV Mask Fusion + 逐层特征融合实现自由视角、免优化的局部实时编辑，在生成保真度（FID 92.65）和编辑延迟（~0.3s / 243 FPS）上都超过 SketchFaceNeRF。
+
+**[Text-Image Conditioned 3D Generation (TIGON)](text_image_conditioned_3d_generation_tigon.md)** · 2026 : 上海交通大学、华为与华中科大提出 TIGON——形式化"文本-图像条件 3D 生成"新任务：诊断研究显示即使简单地对文本/图像条件预测做 late fusion，也超过任何单模态模型，揭示强跨模态互补性（图像锚定局部外观、文本补充未观测区域语义）；提出极简双分支 baseline TIGON（独立图文 backbone + 轻量跨模态融合）。文本+图像条件在 View-1 上 CLIP 90.64/FD 82.40，远超图像条件 TRELLIS（88.16/143.58）与文本条件（86.30/148.21），验证视觉-语言互补引导是 3D 生成的重要方向。
 
 **[Kiss3DGen: Repurposing Image Diffusion Models for 3D Asset Generation](kiss3dgen_repurposing_image_diffusion_models_for_3d_asset_generation.md)** · 2025 : 香港科技大学（广州）等提出 Kiss3DGen（Keep It Simple and Straightforward in 3D Generation）——把复杂的 3D 生成问题**转化为简单的 2D 图像生成**：微调一个训练良好的 2D 扩散模型来生成"3D Bundle Image"（多视图图像 + 对应法线图的平铺表示），法线图用于重建 3D mesh、多视图图提供纹理映射，得到完整 3D 模型；无需大规模 3D 训练数据（突破了 3D 数据稀缺瓶颈）。147K 数据下 CLIP 0.844/Quality 3.248 超 MVDream，CD 0.149/FS 0.769 超 Craftsman/Hunyuan3D-1.0，且兼容多种扩散技术，支持文生 3D、图生 3D、3D 编辑、mesh/纹理增强等统一任务。
 

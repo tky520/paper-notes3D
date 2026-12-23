@@ -103,6 +103,6 @@ TRELLIS 2 用场无关 O-Voxel 表示同时编码几何/外观/PBR，4B 参数�
 
 ## 相关论文
 - [\[CVPR 2025\] TRELLIS: Structured 3D Latents](structured_3d_latents_for_scalable_and_versatile_3d_generation_trellis.md)
-- [\[arXiv 2026\] Text-Image Conditioned 3D Generation (TIGON)](../others/text_image_conditioned_3d_generation_tigon.md)
+- [\[CVPR 2026\] Text-Image Conditioned 3D Generation (TIGON)](text_image_conditioned_3d_generation_tigon.md)
 - [\[arXiv 2025\] Hunyuan3D 2.0: Scaling Diffusion for 3D Assets](../others/hunyuan3d_2_0_scaling_diffusion_models_for_high_resolution_textured_3d.md)
 - [\[CVPR 2024\] RichDreamer: Normal-Depth Diffusion](richdreamer_a_generalizable_normal_depth_diffusion_model_for_detail.md)

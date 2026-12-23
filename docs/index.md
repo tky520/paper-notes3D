@@ -81,7 +81,7 @@ hide:
 
 ### 📷 [CVPR](3D生成与编辑/CVPR/index.md)
 
-<div class="conf-count">25 篇 · 7 个聚焦的问题 · 2019–2026</div>
+<div class="conf-count">26 篇 · 7 个聚焦的问题 · 2019–2026</div>
 
 <div class="area-groups" markdown>
 
@@ -106,7 +106,7 @@ hide:
 <div class="area-group-label">物理与资产</div>
 <div class="area-tags" markdown>
 [物理可行性 6](3D生成与编辑/CVPR/index.md#c6){ .area-tag }
-[3D 资产生成 6](3D生成与编辑/CVPR/index.md#c7){ .area-tag }
+[3D 资产生成 7](3D生成与编辑/CVPR/index.md#c7){ .area-tag }
 </div>
 </div>
 
@@ -189,7 +189,7 @@ hide:
 
 ### 🧪 [ICML](3D生成与编辑/ICML/index.md)
 
-<div class="conf-count">5 篇 · 4 个聚焦的问题 · 2021–2026</div>
+<div class="conf-count">7 篇 · 5 个聚焦的问题 · 2021–2026</div>
 
 <div class="area-groups" markdown>
 
@@ -212,6 +212,13 @@ hide:
 <div class="area-group-label">编辑与逆向</div>
 <div class="area-tags" markdown>
 [CAD 编辑 1](3D生成与编辑/ICML/index.md#c4){ .area-tag }
+</div>
+</div>
+
+<div class="area-group" markdown>
+<div class="area-group-label">物理与资产</div>
+<div class="area-tags" markdown>
+[物理可行性 2](3D生成与编辑/ICML/index.md#c6){ .area-tag }
 </div>
 </div>
 
@@ -326,7 +333,7 @@ hide:
 
 ### 📂 [others](3D生成与编辑/others/index.md)
 
-<div class="conf-count">29 篇 · 8 个聚焦的问题 · 2017–2026</div>
+<div class="conf-count">26 篇 · 8 个聚焦的问题 · 2017–2026</div>
 
 <div class="area-groups" markdown>
 
@@ -357,8 +364,8 @@ hide:
 <div class="area-group" markdown>
 <div class="area-group-label">物理与资产</div>
 <div class="area-tags" markdown>
-[物理可行性 7](3D生成与编辑/others/index.md#c6){ .area-tag }
-[3D 资产生成 4](3D生成与编辑/others/index.md#c7){ .area-tag }
+[物理可行性 5](3D生成与编辑/others/index.md#c6){ .area-tag }
+[3D 资产生成 3](3D生成与编辑/others/index.md#c7){ .area-tag }
 </div>
 </div>
 

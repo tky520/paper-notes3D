@@ -102,5 +102,5 @@ Sketch2Arti 是首个基于草图的 CAD 关节化系统：用户画箭头/笔�
 ## 相关论文
 - [\[NeurIPS 2026\] Instruct-Particulate: Scaling Articulation with Kinematic Control](../NeurIPS/instruct_particulate_scaling_feed_forward_3d_object_articulation_with.md)
 - [\[arXiv 2026\] PhysX-3D: Physical-Grounded 3D Asset Generation](../NeurIPS/physx_3d_physical_grounded_3d_asset_generation.md)
-- [\[arXiv 2026\] PhysForge: Physics-Grounded 3D Assets](physforge_generating_physics_grounded_3d_assets_for_interactive.md)
+- [\[ICML 2026\] PhysForge: Physics-Grounded 3D Assets](../ICML/physforge_generating_physics_grounded_3d_assets_for_interactive.md)
 - [\[CVPR 2019\] PartNet: A Large-scale Benchmark for Part-level 3D Understanding](../CVPR/partnet_a_large_scale_benchmark_for_fine_grained_and_hierarchical_part.md)

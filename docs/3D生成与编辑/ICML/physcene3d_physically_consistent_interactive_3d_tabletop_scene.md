@@ -2,9 +2,9 @@
 title: >-
   [论文解读] PhyScene3D: 物理一致的交互式 3D 桌面场景生成
 description: >-
-  [arXiv 2026][中山大学Liang Lin组][具身智能场景生成] 针对桌面场景（密集物体层级 + 不规则 affordance）生成中符号求解器误差传播、端到端回归盲目模仿噪声监督的问题，提出"人类模拟构建过程"框架：CTRC(认知拓扑推理链)做锚点条件式顺序放置 + 3D AABB 强归纳偏置；PADA(物理感知去噪对齐)用可微分 SDF + 测试时优化把场景投影到物理可行流形。质量通过率 τ=7 达 46.5%（GPT-4o 27.6%），场景级碰撞率 41.6%（参考数据 81.5%，降 40%），机器人任务成功率 IID 50.4%（MesaTask 4.6%）。
+  [ICML 2026][中山大学Liang Lin组][具身智能场景生成] 针对桌面场景（密集物体层级 + 不规则 affordance）生成中符号求解器误差传播、端到端回归盲目模仿噪声监督的问题，提出"人类模拟构建过程"框架：CTRC(认知拓扑推理链)做锚点条件式顺序放置 + 3D AABB 强归纳偏置；PADA(物理感知去噪对齐)用可微分 SDF + 测试时优化把场景投影到物理可行流形。质量通过率 τ=7 达 46.5%（GPT-4o 27.6%），场景级碰撞率 41.6%（参考数据 81.5%，降 40%），机器人任务成功率 IID 50.4%（MesaTask 4.6%）。
 tags:
-  - "arXiv 2026"
+  - "ICML 2026"
   - "3D生成与编辑"
   - "桌面场景生成"
   - "具身智能"
@@ -17,6 +17,7 @@ tags:
 ---
 # PhyScene3D: Physically Consistent Interactive 3D Tabletop Scene Generation
 
+**会议**: ICML 2026
 **arXiv**: [2606.01649](https://arxiv.org/abs/2606.01649)
 **作者**: Weixing Chen, Zhuoqian Feng, Yang Liu, Yexin Zhang, Yifan Wen, Yinghong Liao, Weichao Qiu, Guanbin Li, Liang Lin（中山大学等）
 **领域**: 3D 场景生成 / 具身智能 / 物理一致性 / 强化学习对齐
@@ -124,4 +125,4 @@ PhyScene3D 用认知拓扑推理链顺序放置 + 物理感知去噪对齐生成
 - [\[NeurIPS 2024\] Atlas3D: Physically Constrained Self-Supporting Text-to-3D](../NeurIPS/atlas3d_physically_constrained_self_supporting_text_to_3d_for.md)
 - [\[ICCV 2025\] DSO: Aligning 3D Generators with Simulation Feedback](../ICCV/dso_aligning_3d_generators_with_simulation_feedback_for_physical.md)
 - [\[NeurIPS 2025\] PhysX-3D: Physical-Grounded 3D Asset Generation](../NeurIPS/physx_3d_physical_grounded_3d_asset_generation.md)
-- [\[arXiv 2026\] PhysForge: Physics-Grounded 3D Assets](physforge_generating_physics_grounded_3d_assets_for_interactive.md)
+- [\[ICML 2026\] PhysForge: Physics-Grounded 3D Assets](physforge_generating_physics_grounded_3d_assets_for_interactive.md)

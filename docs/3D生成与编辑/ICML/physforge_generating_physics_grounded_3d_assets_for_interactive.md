@@ -2,9 +2,9 @@
 title: >-
   [论文解读] PhysForge: 为交互式虚拟世界生成物理接地的 3D 资产
 description: >-
-  [arXiv 2026][腾讯混元/HKU][物理接地+关节一致性] 针对现有 3D 生成只重静态几何、忽略交互所需功能属性的问题，提出解耦两阶段框架 + PhysDB（15 万资产、四层物理标注）：VLM 作"物理架构师"规划层级物理蓝图（材料/功能/运动学约束），物理接地扩散模型经 KineVoxel Injection(KVI) 实现蓝图并合成保真几何+精确关节参数。CD 9.21 vs PhysXGen 9.81；绝对尺度误差 11.04cm vs 25.83cm；关节轴误差 0.101 vs Articulate anything 0.608；部件 IoU 53.74 优于 OmniPart 52.92。
+  [ICML 2026][腾讯混元/HKU][物理接地+关节一致性] 针对现有 3D 生成只重静态几何、忽略交互所需功能属性的问题，提出解耦两阶段框架 + PhysDB（15 万资产、四层物理标注）：VLM 作"物理架构师"规划层级物理蓝图（材料/功能/运动学约束），物理接地扩散模型经 KineVoxel Injection(KVI) 实现蓝图并合成保真几何+精确关节参数。CD 9.21 vs PhysXGen 9.81；绝对尺度误差 11.04cm vs 25.83cm；关节轴误差 0.101 vs Articulate anything 0.608；部件 IoU 53.74 优于 OmniPart 52.92。
 tags:
-  - "arXiv 2026"
+  - "ICML 2026"
   - "3D生成与编辑"
   - "PhysForge"
   - "腾讯混元"
@@ -16,6 +16,7 @@ tags:
 ---
 # PhysForge: Generating Physics-Grounded 3D Assets for Interactive Virtual World
 
+**会议**: ICML 2026
 **arXiv**: [2605.05163](https://arxiv.org/abs/2605.05163) · 项目页: [hku-mmlab.github.io/PhysForge](https://hku-mmlab.github.io/PhysForge/)
 **作者**: Yunhan Yang, Chunshi Wang, Junliang Ye, Yang Li, Zanxin Chen, Zehuan Huang, Yao Mu, Zhuo Chen, Chunchao Guo, Xihui Liu（HKU / 腾讯混元 / ZJU / THU / SJTU / BUAA）
 **领域**: 物理接地 3D 生成 / 关节化资产 / 具身智能
@@ -120,5 +121,5 @@ PhysForge 用 VLM 出层级物理蓝图（材料/功能/运动学）+ KineVoxel 
 ## 相关论文
 - [\[NeurIPS 2025\] PhysX-3D: Physical-Grounded 3D Asset Generation](../NeurIPS/physx_3d_physical_grounded_3d_asset_generation.md)
 - [\[NeurIPS 2026\] Instruct-Particulate: Scaling Articulation with Kinematic Control](../NeurIPS/instruct_particulate_scaling_feed_forward_3d_object_articulation_with.md)
-- [\[arXiv 2026\] PhyScene3D: Physically Consistent Tabletop Scenes](physcene3d_physically_consistent_interactive_3d_tabletop_scene.md)
+- [\[ICML 2026\] PhyScene3D: Physically Consistent Tabletop Scenes](physcene3d_physically_consistent_interactive_3d_tabletop_scene.md)
 - [\[CVPR 2025\] TRELLIS: Structured 3D Latents](../CVPR/structured_3d_latents_for_scalable_and_versatile_3d_generation_trellis.md)

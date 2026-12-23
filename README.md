@@ -16,14 +16,14 @@
 | 会议 | 来源 | 篇数 | 索引 |
 |---|---|---|---|
 | 🎨 SIGGRAPH | SIGGRAPH / SIGGRAPH Asia / ACM TOG | 17 | [SIGGRAPH/index.md →](docs/3D生成与编辑/SIGGRAPH/index.md) |
-| 📷 CVPR | CVPR | 25 | [CVPR/index.md →](docs/3D生成与编辑/CVPR/index.md) |
+| 📷 CVPR | CVPR | 26 | [CVPR/index.md →](docs/3D生成与编辑/CVPR/index.md) |
 | 🤖 AAAI | AAAI | 8 | [AAAI/index.md →](docs/3D生成与编辑/AAAI/index.md) |
 | 🔬 ICLR | ICLR | 10 | [ICLR/index.md →](docs/3D生成与编辑/ICLR/index.md) |
-| 🧪 ICML | ICML | 5 | [ICML/index.md →](docs/3D生成与编辑/ICML/index.md) |
+| 🧪 ICML | ICML | 7 | [ICML/index.md →](docs/3D生成与编辑/ICML/index.md) |
 | 🧠 NeurIPS | NeurIPS | 11 | [NeurIPS/index.md →](docs/3D生成与编辑/NeurIPS/index.md) |
 | 📹 ICCV | ICCV | 6 | [ICCV/index.md →](docs/3D生成与编辑/ICCV/index.md) |
 | 👁️ ECCV | ECCV | 2 | [ECCV/index.md →](docs/3D生成与编辑/ECCV/index.md) |
-| 📂 others | arXiv / TMLR / 期刊 / 专题会议 | 29 | [others/index.md →](docs/3D生成与编辑/others/index.md) |
+| 📂 others | arXiv / TMLR / 期刊 / 专题会议 | 26 | [others/index.md →](docs/3D生成与编辑/others/index.md) |
 
 ## 🗂️ 研究领域
 
@@ -95,6 +95,7 @@ python scripts/build.py    # 重新生成 docs/ 与全部索引，并自动重�
 
 ## 🔄 更新日志
 
+- **v1.4.1**（2026-12-23）：更正三篇论文的会议归属——**PhysForge**（arXiv → ICML 2026）、**PhyScene3D**（arXiv → ICML 2026）、**TIGON / Text-Image Conditioned 3D Generation**（arXiv → CVPR 2026），随迁入对应会议索引（CVPR 25→26、ICML 5→7、others 29→26），旧 `others/` 路径留跳转桩
 - **v1.4.0**（2026-12-23）：113 篇（新增 4 篇 AAAI 论文）——**DensiCrafter**（AAAI 2026，物理约束空心结构生成，进物理可行性簇）、**SceneFabric**（AAAI 2027，语言编译成可执行动态场景，进 LLM 生成代码簇）、**Mamba-CAD**（AAAI 2025，Mamba 状态空间模型做参数化 CAD 序列生成，进命令序列生成簇）、**CAD-RL**（AAAI 2026，CoT 冷启动 + RL 后训练写 CadQuery 代码，发布 ExeCAD 数据集，进 LLM 生成代码簇）；AAAI 4→8 篇
 - **v1.3.1**（2026-12-22）：DTGBrepGen 会议归属更正为 **CVPR 2025**（原按 arXiv 2025 归在 others），随迁入 CVPR 索引（CVPR 24→25、others 30→29），旧 `others/` 路径留跳转桩；本轮其余新增条目（CLIP / VQ-VAE / LoRA）此前已收录
 - **v1.3.0**（2026-12-21）：109 篇（新增 PROCEDURA 程序化配合装配智能体、CADBENCH 多模态 CAD 程序生成基准，均为 ICLR 2027）

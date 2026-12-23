@@ -2,9 +2,9 @@
 title: >-
   [论文解读] TIGON: 文本-图像联合条件的 3D 生成
 description: >-
-  [arXiv 2026][多模态条件][上交/华为] 形式化"文本-图像条件 3D 生成"新任务：诊断研究显示即使简单 late fusion 地融合文/图条件预测也超单模态，揭示强跨模态互补性；提出极简双分支 baseline TIGON（独立图文 backbone + 轻量跨模态融合）。文本+图像条件在 View-1 上 CLIP 90.64/FD 82.40，远超图像条件 TRELLIS(88.16/143.58)和文本条件(86.30/148.21)，验证视觉-语言互补引导是 3D 生成重要方向。
+  [CVPR 2026][多模态条件][上交/华为] 形式化"文本-图像条件 3D 生成"新任务：诊断研究显示即使简单 late fusion 地融合文/图条件预测也超单模态，揭示强跨模态互补性；提出极简双分支 baseline TIGON（独立图文 backbone + 轻量跨模态融合）。文本+图像条件在 View-1 上 CLIP 90.64/FD 82.40，远超图像条件 TRELLIS(88.16/143.58)和文本条件(86.30/148.21)，验证视觉-语言互补引导是 3D 生成重要方向。
 tags:
-  - "arXiv 2026"
+  - "CVPR 2026"
   - "3D生成与编辑"
   - "多模态条件生成"
   - "TIGON"
@@ -16,7 +16,8 @@ tags:
 ---
 # Text-Image Conditioned 3D Generation (TIGON)
 
-**会议**: arXiv 2026 (arXiv:2603.21295v1)
+**会议**: CVPR 2026（arXiv:2603.21295v1）
+**代码**: https://github.com/Jumpat/tigon · 项目页: https://jumpat.github.io/tigon-page
 **arXiv**: [2603.21295](https://arxiv.org/abs/2603.21295)
 **代码**: [jumpat.github.io/tigon-page](https://jumpat.github.io/tigon-page)
 **领域**: 多模态 3D 生成 / 条件生成 / 跨模态融合
@@ -127,7 +128,7 @@ tags:
 - 价值: ⭐⭐⭐⭐ 多模态条件 + 低信息视角 + 诊断方法，契合我的家具设计意图表达
 
 ## 相关论文
-- [\[CVPR 2025\] TRELLIS: Structured 3D Latents](../CVPR/structured_3d_latents_for_scalable_and_versatile_3d_generation_trellis.md)
-- [\[arXiv 2025\] Hunyuan3D 2.0: Scaling Diffusion for 3D Assets](hunyuan3d_2_0_scaling_diffusion_models_for_high_resolution_textured_3d.md)
+- [\[CVPR 2025\] TRELLIS: Structured 3D Latents](structured_3d_latents_for_scalable_and_versatile_3d_generation_trellis.md)
+- [\[arXiv 2025\] Hunyuan3D 2.0: Scaling Diffusion for 3D Assets](../others/hunyuan3d_2_0_scaling_diffusion_models_for_high_resolution_textured_3d.md)
 - [\[ICLR 2026\] CAD-Tokenizer: Modality-Specific Tokenization](../ICLR/cad_tokenize_towards_text_based_cad_prototyping_via_modality_specific.md)
-- [\[CVPR 2026\] CAD-Refiner: Unified Framework for CAD Generation and Editing](../CVPR/cad_refiner_a_unified_framework_for_cad_generation_and_iterative_editing.md)
+- [\[CVPR 2026\] CAD-Refiner: Unified Framework for CAD Generation and Editing](cad_refiner_a_unified_framework_for_cad_generation_and_iterative_editing.md)

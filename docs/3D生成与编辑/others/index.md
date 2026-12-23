@@ -1,8 +1,8 @@
 ---
 title: >-
-  3D生成与编辑 · others 论文汇总 · 29 篇论文解读
+  3D生成与编辑 · others 论文汇总 · 26 篇论文解读
 description: >-
-  29 篇 others（arXiv / TMLR / 期刊 / 专题会议）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
+  26 篇 others（arXiv / TMLR / 期刊 / 专题会议）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
 tags:
   - "others"
   - "3D生成与编辑"
@@ -23,10 +23,6 @@ item_list:
     t: "CADmium: Fine-Tuning Code Language Models for Text-Driven Sequential CAD Design"
   - u: "muse_benchmarking_assembly_structure_and_interface_geometry_in_multi/"
     t: "MUSE: Benchmarking Assembly Structure and Interface Geometry in Multi-Component Text-to-CAD Generation"
-  - u: "physcene3d_physically_consistent_interactive_3d_tabletop_scene/"
-    t: "PhyScene3D: Physically Consistent Interactive 3D Tabletop Scene Generation"
-  - u: "physforge_generating_physics_grounded_3d_assets_for_interactive/"
-    t: "PhysForge: Generating Physics-Grounded 3D Assets for Interactive Virtual World"
   - u: "point_deeponet_predicting_nonlinear_fields_on_non_parametric/"
     t: "Point-DeepONet: Predicting Nonlinear Fields on Non-Parametric Geometries under Variable Load Conditions"
   - u: "rlcad_reinforcement_learning_training_gym_for_revolution_involved_cad/"
@@ -35,8 +31,6 @@ item_list:
     t: "Sketch2Arti: Sketch-based Articulation Modeling of CAD Objects"
   - u: "tg_diff_coupling_discrete_topology_diffusion_and_topology_conditioned/"
     t: "TG-Diff: Coupling Discrete Topology Diffusion and Topology-conditioned Geometry Diffusions for B-Rep Generation"
-  - u: "text_image_conditioned_3d_generation_tigon/"
-    t: "Text-Image Conditioned 3D Generation (TIGON)"
   - u: "data_driven_intelligent_cad_survey/"
     t: "数据驱动的智能 CAD 研究综述"
   - u: "b_rep_distance_functions_br_df_how_to_represent_a_b_rep_model_by/"
@@ -67,16 +61,16 @@ item_list:
     t: "SolidGen: An Autoregressive Model for Direct B-rep Synthesis"
   - u: "neural_discrete_representation_learning_vq_vae/"
     t: "Neural Discrete Representation Learning (VQ-VAE)"
-item_total: 29
+item_total: 26
 ---
 
 # 📂 others
 
-**3D生成与编辑** · **29** 篇论文解读 · arXiv / TMLR / 期刊 / 专题会议
+**3D生成与编辑** · **26** 篇论文解读 · arXiv / TMLR / 期刊 / 专题会议
 
-📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (17)](../SIGGRAPH/index.md) · [📷 CVPR (25)](../CVPR/index.md) · [🤖 AAAI (8)](../AAAI/index.md) · [🔬 ICLR (10)](../ICLR/index.md) · [🧪 ICML (5)](../ICML/index.md) · [🧠 NeurIPS (11)](../NeurIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (2)](../ECCV/index.md)
+📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (17)](../SIGGRAPH/index.md) · [📷 CVPR (26)](../CVPR/index.md) · [🤖 AAAI (8)](../AAAI/index.md) · [🔬 ICLR (10)](../ICLR/index.md) · [🧪 ICML (7)](../ICML/index.md) · [🧠 NeurIPS (11)](../NeurIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (2)](../ECCV/index.md)
 
-## 全部论文（29 篇）
+## 全部论文（26 篇）
 
 ### 综述 { #c0 }
 
@@ -128,10 +122,6 @@ item_total: 29
 
 **[ArtiCAD: Articulated CAD Assembly Design via Multi-Agent Code Generation](articad_articulated_cad_assembly_design_via_multi_agent_code_generation.md)** · arXiv : 北航提出 ArtiCAD——首个无需训练的多 Agent 系统，从文本/图像直接生成可编辑的铰接 CAD 装配体：把复杂任务分给 Design、Generation、Assembly、Review 四个专门 Agent，关键洞察是在**设计阶段而非装配阶段**预测装配关系（用 Connector 显式定义连接点与关节参数），从而绕开当前 LLM/VLM 有限的空间推理能力；配合生成/装配阶段的验证、跨阶段回滚机制、自进化经验库，在三个数据集上验证有效，并可用于需求驱动概念设计、物理原型、URDF 导出具身 AI 资产。
 
-**[PhyScene3D: Physically Consistent Interactive 3D Tabletop Scene Generation](physcene3d_physically_consistent_interactive_3d_tabletop_scene.md)** · arXiv : PhyScene3D 把物理一致的桌面场景生成重构为**"人类式构建过程"（Human-Mimetic Constructive Process）**：用**认知拓扑推理链（CTRC）**做锚点条件的顺序放置（3D AABB 强结构归纳偏置），用**物理感知去噪对齐（PADA）**结合可微分 SDF 与测试时优化把生成场景投影到物理可行流形。质量通过率（τ=7）46.5%（GPT-4o 27.6%），场景级碰撞率 41.6%（参考数据 81.5%，**降 40%**），机器人任务成功率 IID 场景 50.4%（MesaTask 4.6%）。
-
-**[PhysForge: Generating Physics-Grounded 3D Assets for Interactive Virtual World](physforge_generating_physics_grounded_3d_assets_for_interactive.md)** · arXiv : PhysForge（腾讯混元 + HKU 等）提出**解耦两阶段框架**生成物理接地 3D 资产：①VLM 作为"物理架构师"从单图规划**层级物理蓝图**（材料、功能、运动学约束）；②物理接地扩散模型通过 **KineVoxel Injection（KVI）** 把蓝图实现为高保真几何 + 精确关节参数。支撑它的是 **PhysDB**——15 万资产、四层物理标注的大规模数据集。结果：几何 CD 9.21（PhysXGen 9.81）、尺度误差 11.04cm（PhysXGen 25.83cm）、关节轴误差 0.101（Articulate anything 0.608），产出"可直接进仿真"的交互式资产。
-
 **[Point-DeepONet: Predicting Nonlinear Fields on Non-Parametric Geometries under Variable Load Conditions](point_deeponet_predicting_nonlinear_fields_on_non_parametric.md)** · Neural Networks : Point-DeepONet 把 **PointNet 嵌入 DeepONet 算子学习框架**：用 PointNet 从原始点云学几何表示（**免手动参数化**，可处理任意非参数 3D 几何），再把几何 embedding 与载荷条件在 DeepONet 中协同融合，预测三维**位移场与 von Mises 应力场**。在大规模数据集上位移 R² 达 **0.987**、应力 R² 达 **0.923**；对未见过的随机载荷方向仍保持高精度；推理约 **3 秒** vs 非线性 FEA ~19.32 分钟（**约 400 倍加速**），500 次评估摊销时间从 161 小时降到 0.42 小时（**383×**）。
 
 **[Sketch2Arti: Sketch-based Articulation Modeling of CAD Objects](sketch2arti_sketch_based_articulation_modeling_of_cad_objects.md)** · arXiv : Sketch2Arti 是**首个基于草图的 CAD 物体关节化建模系统**：观察到设计师天然用轻量草图（箭头、笔画）表达部件运动意图，系统让用户从选定视角画 2D 草图指定"怎么动"，自动发现对应可动部件并预测运动参数；支持复杂物体上多关节的迭代建模与细粒度控制（同一车门可画成标准/后铰链/蝴蝶式开启），**类别无关训练**使其泛化到数据集外类别，还能为缺内部结构的壳体模型草图引导补全内部机制。Average-10 F-Score 0.913（FreeArt3D 0.882），关节轴误差 0.220。
@@ -139,8 +129,6 @@ item_total: 29
 **[MechStyle: Augmenting Generative AI with Mechanical Simulation to Create Stylized and Structurally Viable 3D Models](mechstyle_augmenting_generative_ai_with_mechanical_simulation_to.md)** · SCF : MIT CSAIL 等机构的 MechStyle 把**有限元仿真反馈**接入文本驱动的 3D 风格化流程：风格化模块迭代修改几何，仿真模块对中间模型做力学分析识别高应力区，据此更新 **stylization mask** 抑制对这些区域的修改，从而在"鱼鳞眼镜框保留脆弱鼻梁、花纹药盒保留锐利隔板"等案例中做到**风格化但打印件不折断**（以跌落测试验证）；论文系统比较了三种应力掩码策略与三种自适应调度策略，并给出五个真实应用。
 
 ### 3D 资产生成 { #c7 }
-
-**[Text-Image Conditioned 3D Generation (TIGON)](text_image_conditioned_3d_generation_tigon.md)** · arXiv : 上海交通大学、华为与华中科大提出 TIGON——形式化"文本-图像条件 3D 生成"新任务：诊断研究显示即使简单地对文本/图像条件预测做 late fusion，也超过任何单模态模型，揭示强跨模态互补性（图像锚定局部外观、文本补充未观测区域语义）；提出极简双分支 baseline TIGON（独立图文 backbone + 轻量跨模态融合）。文本+图像条件在 View-1 上 CLIP 90.64/FD 82.40，远超图像条件 TRELLIS（88.16/143.58）与文本条件（86.30/148.21），验证视觉-语言互补引导是 3D 生成的重要方向。
 
 **[Hunyuan3D 2.0: Scaling Diffusion Models for High Resolution Textured 3D Assets Generation](hunyuan3d_2_0_scaling_diffusion_models_for_high_resolution_textured_3d.md)** · arXiv : 腾讯 Hunyuan3D 团队提出 Hunyuan3D 2.0——开源的大规模 3D 合成系统，包含两大基础组件：**Hunyuan3D-DiT**（可扩展的 flow-based diffusion transformer，生成与条件图像对齐的几何）+ **Hunyuan3D-Paint**（利用强几何与扩散先验，为生成或手工 mesh 合成高分辨率鲜艳纹理），并配套 Hunyuan3D-Studio 生产平台（支持低模、草图生 3D、动画）；系统评估显示其在几何细节、条件对齐、纹理质量上超越开源与闭源 SOTA，代码与权重公开以填补开源 3D 社区大规模基础模型的空白。
 

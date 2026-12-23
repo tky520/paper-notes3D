@@ -101,6 +101,15 @@ REDIRECT_STUBS = {
     # DTGBrepGen：2026-12-22 由 arXiv 2025（others）更正为 CVPR 2025（CVPR）
     "3D生成与编辑/others/dtgbrepgen_a_novel_b_rep_generative_model_through_decoupling_topology":
         "3D生成与编辑/CVPR/dtgbrepgen_a_novel_b_rep_generative_model_through_decoupling_topology",
+    # PhysForge：2026-12-23 由 arXiv 2026（others）更正为 ICML 2026（ICML）
+    "3D生成与编辑/others/physforge_generating_physics_grounded_3d_assets_for_interactive":
+        "3D生成与编辑/ICML/physforge_generating_physics_grounded_3d_assets_for_interactive",
+    # PhyScene3D：2026-12-23 由 arXiv 2026（others）更正为 ICML 2026（ICML）
+    "3D生成与编辑/others/physcene3d_physically_consistent_interactive_3d_tabletop_scene":
+        "3D生成与编辑/ICML/physcene3d_physically_consistent_interactive_3d_tabletop_scene",
+    # TIGON / Text-Image Conditioned 3D Generation：2026-12-23 由 arXiv 2026（others）更正为 CVPR 2026（CVPR）
+    "3D生成与编辑/others/text_image_conditioned_3d_generation_tigon":
+        "3D生成与编辑/CVPR/text_image_conditioned_3d_generation_tigon",
 }
 
 

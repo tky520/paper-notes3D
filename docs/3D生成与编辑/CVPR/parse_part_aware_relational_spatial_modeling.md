@@ -111,7 +111,7 @@ PARSE 把语言介词细化到部件级关系、用部件装配图（PAG）+ 空
 - 价值: ⭐⭐⭐⭐ 部件级接触图与 FEA 边界条件的对应，对家具结构建模有直接启发
 
 ## 相关论文
-- [\[arXiv 2026\] PhyScene3D: Physically Consistent Tabletop Scenes](../others/physcene3d_physically_consistent_interactive_3d_tabletop_scene.md)
+- [\[ICML 2026\] PhyScene3D: Physically Consistent Tabletop Scenes](../ICML/physcene3d_physically_consistent_interactive_3d_tabletop_scene.md)
 - [\[arXiv 2026\] Sketch2Arti: Sketch-based Articulation Modeling](../others/sketch2arti_sketch_based_articulation_modeling_of_cad_objects.md)
 - [\[CVPR 2019\] PartNet: Part-level 3D Understanding](partnet_a_large_scale_benchmark_for_fine_grained_and_hierarchical_part.md)
 - [\[CVPR 2025\] TRELLIS: Structured 3D Latents](structured_3d_latents_for_scalable_and_versatile_3d_generation_trellis.md)
