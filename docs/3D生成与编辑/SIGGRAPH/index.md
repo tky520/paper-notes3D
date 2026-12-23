@@ -50,7 +50,7 @@ item_total: 17
 
 **3D生成与编辑** · **17** 篇论文解读 · SIGGRAPH / SIGGRAPH Asia / ACM TOG
 
-📌 **同领域跨会议浏览：** [📷 CVPR (26)](../CVPR/index.md) · [🤖 AAAI (8)](../AAAI/index.md) · [🔬 ICLR (10)](../ICLR/index.md) · [🧪 ICML (7)](../ICML/index.md) · [🧠 NeurIPS (11)](../NeurIPS/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (2)](../ECCV/index.md) · [📂 others (26)](../others/index.md)
+📌 **同领域跨会议浏览：** [📷 CVPR (26)](../CVPR/index.md) · [🤖 AAAI (8)](../AAAI/index.md) · [🔬 ICLR (10)](../ICLR/index.md) · [🧪 ICML (7)](../ICML/index.md) · [🧠 NeurIPS (13)](../NeurIPS/index.md) · [📹 ICCV (7)](../ICCV/index.md) · [👁️ ECCV (3)](../ECCV/index.md) · [📂 others (26)](../others/index.md)
 
 ## 全部论文（17 篇）
 

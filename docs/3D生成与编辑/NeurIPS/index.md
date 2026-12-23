@@ -1,8 +1,8 @@
 ---
 title: >-
-  3D生成与编辑 · NeurIPS 论文汇总 · 11 篇论文解读
+  3D生成与编辑 · NeurIPS 论文汇总 · 13 篇论文解读
 description: >-
-  11 篇 NeurIPS（NeurIPS）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
+  13 篇 NeurIPS（NeurIPS）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
 tags:
   - "NeurIPS"
   - "3D生成与编辑"
@@ -13,6 +13,10 @@ item_list:
     t: "Articraft: An Agentic System for Scalable Articulated 3D Asset Generation"
   - u: "instruct_particulate_scaling_feed_forward_3d_object_articulation_with/"
     t: "Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control"
+  - u: "intent2cad_how_semantic_parametric_supervision_shapes_text_to_cad/"
+    t: "Intent2CAD: How Semantic–Parametric Supervision Shapes Text-to-CAD Generation"
+  - u: "so_3_equivariant_learning_on_cad_boundary_representations/"
+    t: "SO(3)-Equivariant Learning on CAD Boundary Representations"
   - u: "cad_coder_text_to_cad_generation_with_chain_of_thought_and_geometric/"
     t: "CAD-Coder: Text-to-CAD Generation with Chain-of-Thought and Geometric Reward"
   - u: "geocad_local_geometry_controllable_cad_generation_with_large_language/"
@@ -31,18 +35,24 @@ item_list:
     t: "Direct Preference Optimization: Your Language Model is Secretly a Reward Model"
   - u: "attention_is_all_you_need/"
     t: "Attention Is All You Need"
-item_total: 11
+item_total: 13
 ---
 
 # 🧠 NeurIPS
 
-**3D生成与编辑** · **11** 篇论文解读 · NeurIPS
+**3D生成与编辑** · **13** 篇论文解读 · NeurIPS
 
-📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (17)](../SIGGRAPH/index.md) · [📷 CVPR (26)](../CVPR/index.md) · [🤖 AAAI (8)](../AAAI/index.md) · [🔬 ICLR (10)](../ICLR/index.md) · [🧪 ICML (7)](../ICML/index.md) · [📹 ICCV (6)](../ICCV/index.md) · [👁️ ECCV (2)](../ECCV/index.md) · [📂 others (26)](../others/index.md)
+📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (17)](../SIGGRAPH/index.md) · [📷 CVPR (26)](../CVPR/index.md) · [🤖 AAAI (8)](../AAAI/index.md) · [🔬 ICLR (10)](../ICLR/index.md) · [🧪 ICML (7)](../ICML/index.md) · [📹 ICCV (7)](../ICCV/index.md) · [👁️ ECCV (3)](../ECCV/index.md) · [📂 others (26)](../others/index.md)
 
-## 全部论文（11 篇）
+## 全部论文（13 篇）
+
+### B-rep 直接生成 { #c1 }
+
+**[SO(3)-Equivariant Learning on CAD Boundary Representations](so_3_equivariant_learning_on_cad_boundary_representations.md)** · 2026 : 根特大学提出 SO3brep——针对"CAD 模型不以规范朝向存储（SOLIDWORKS / Fusion 360 都允许用户自选 Y 或 Z 轴，装配体内的零件还带着装配的坐标系），而现有 B-rep 网络要么在世界系下读坐标与法向（**零件一旋转输入就变、预测就崩**）、要么把每个面编码在自己的局部参考系里（FoV-Net，获得不变性但**面间消息被降为标量、丢掉相邻面的相对朝向**）"这一根本矛盾，提出**首个在 B-rep 面邻接图上做等变（而非不变）消息传递的图神经网络**：节点特征先在各自局部参考系计算、再由 **Wigner D 矩阵**映射到共享坐标系，**Clebsch-Gordan 张量积**把节点特征与面间方向耦合，使相对朝向在消息传递全程保留、输出保持 SE(3) 不变。在 3 个面分割 + 2 个分类共 5 个 CAD 基准（测试件随机旋转）上准确率最高且**参数量最少（0.36–0.41M，UV-Net 是 1.29–1.37M）**，且**标注稀缺时优势最大**——MFCAD++ 上仅用 10 个训练零件就比 FoV-Net 高约 20 个准确率百分点。
 
 ### 命令序列生成 { #c2 }
+
+**[Intent2CAD: How Semantic–Parametric Supervision Shapes Text-to-CAD Generation](intent2cad_how_semantic_parametric_supervision_shapes_text_to_cad.md)** · 2026 : 提出 Intent2CAD——针对"实际 CAD 工作流要求的远不止可执行几何：生成的程序还应暴露**可复用的结构**以支持后续修改"，指出整个领域长期忽略的一个变量：**监督目标代码的表示粒度**。本文不改模型架构、不改训练目标、不改解码，只把监督代码分三级：**primitive-only**（保留线/圆弧/圆等低层构造轨迹）→ **semantic**（把可可靠恢复的 primitive group 重写为 `rect`、多边形、`slot`、`fillet`、`array` 等高层 CadQuery 操作）→ **semantic–parametric**（进一步把共享参数与轻量参数关系显式化为变量或派生表达式）；配套构建 **IntentCAD-100K（10 万配对，由 DeepCAD 低层构造轨迹转成可执行 CadQuery）与 IntentCAD-Edit-1K**。结论分工清晰：**语义提升**主要改善生成可靠性与特征恢复（IR 2.39%→0.22%、API Recovery 99.96%），**参数提升**主要改善需要保持共享/派生关系的零样本编辑（整体编辑成功率 88.90%→92.50%，派生关系编辑 77.09%→88.73%）。
 
 **[Text2CAD: Generating Sequential CAD Models from Beginner-to-Expert Level Text Prompts](text2cad_generating_sequential_cad_models_from_beginner_to_expert.md)** · 2024 : 提出 Text2CAD——首个让各技能水平用户都能用的文本→参数化 CAD 框架：用 Mistral 和 LLaVA-NeXT 为 DeepCAD 数据集的约 170K 模型生成约 660K 条多层级文本标注（从抽象的"长条矩形"到精确的圆/拉伸参数指令），再用端到端 Transformer 自回归网络从文本生成 CAD 命令序列。
 

@@ -24,14 +24,25 @@ CLUSTERS = [
         "problem": "让模型产出精确连续几何的同时满足离散拓扑约束。",
         "summary": "趋势有三条。一是**表示收敛**：从早期分层多结构转向统一表示（单一 token / 单一潜在 / 连续场），减少级联误差与训练推理失配；表示路线也随之分化——有的把离散拓扑写成可微的连续场，有的保留原生参数曲面以维持 CAD 语义与可编辑性。"
                    "二是**拓扑合法性的保证位置出现分化**：一派让表示本身保证有效，一派先生成几何再把拓扑交给后处理推导（换取几何自由与可编辑），一派把拓扑与几何解耦、各用最适合的方法——三条路各有代价，不少工作横跨两条。"
-                   "三是**目标从「有效率」升级为「生成即可用」**：早期比拼有效率与速度，近两年更关注可微约束、原生 CAD 语义、推理时扩展与跨模态编辑，为后续对齐与下游可用性铺路。",
-        "limitation": "缺乏参数化构造历史（Construction History）和设计意图语义，导致无法像传统 CAD 建模那样进行基于特征、约束和参数的工程级编辑。",
+                   "三是**目标从「有效率」升级为「生成即可用」**：早期比拼有效率与速度，近两年更关注可微约束、原生 CAD 语义、推理时扩展与跨模态编辑，为后续对齐与下游可用性铺路。"
+                   "四是**多模态终于接进 B-rep**：CMT 用级联 MAR（先生成边、再以已生成边为条件生成曲面）显式捕获「边勾勒曲面」先验，"
+                   "并用一个 cross-attention 拓扑预测器直接从紧凑 token 预测边-曲面邻接矩阵（256 个模型仅 0.038s，比 Point2CAD 后处理快 4200 倍），"
+                   "配套发布带点云/文本/14 视图标注的 mmABC（1,353,251 个 B-rep）——此前这簇清一色单模态，多模态 + B-rep 是真空。"
+                   "五是**「只需点级监督」打开百万级数据**：DreamCAD 把形状表示为 C0 连续的有理 Bézier 曲面片并做可微 tessellation，"
+                   "于是 CAD 生成可以在无标注 3D 网格上训练；C0 连续用 flood-fill 去掉内部四边形、相邻片共享边界点来**结构化保证**而非几何优化，"
+                   "配套 CADCap-1M（1100 万条 GPT-5 描述），ABC 点云条件 F1 92.12、文本条件 GPT 偏好 85.62%。"
+                   "六是**表示本身的对称性问题被提出来**：SO3brep 指出 CAD 零件不以规范朝向存储，而世界系 B-rep 网络在旋转下会崩"
+                   "（UV-Net 在 SolidLetters 上从 97.36 掉到 9.22），不变方案（LRF）又丢掉面间相对朝向——"
+                   "首个在面邻接图上做 SO(3) 等变消息传递的 B-rep 网络用 Wigner D 矩阵 + Clebsch-Gordan 张量积解决了它，且参数量最少、标注稀缺时优势最大。",
+        "limitation": "缺乏参数化构造历史（Construction History）和设计意图语义，导致无法像传统 CAD 建模那样进行基于特征、约束和参数的工程级编辑；有效率仍未饱和（级联 MAR 也只有 70% Valid），逐 token 自回归推理与高质量拓扑之间存在成本权衡；可微 tessellation 路线只到几何一步，完整拓扑恢复仍是开放问题；等变方法目前只到逐面预测，无法表达随输入旋转而旋转的量（如零件装配变换）",
         "papers": ["solidgen_", "brepgen_", "hola_", "brepgpt_", "brepdiff_", "dtgbrepgen_",
                    "b_rep_distance_functions", "brepgiff_", "autobrep_", "brepvgae_", "hifi_brep_",
                    "autoregressive_generation_with_b_rep", "tg_diff_",
                    "dualbrep_", "autoregressive_b_rep_shape_generation_with_parametric_surfaces_paracad",
                    "flatten_the_complex_", "brepforge_", "stitch_a_shape_",
-                   "pp_brep_", "brepllm_", "abc_"],
+                   "pp_brep_", "brepllm_", "abc_",
+                   "cmt_a_cascade_mar_with_topology_", "dreamcad_scaling_multi_modal_cad",
+                   "so_3_equivariant_learning_on_cad"],
     },
     {
         "title": "文本 / 多模态 → 参数化 CAD 序列：如何让模型听懂设计意图",
@@ -44,14 +55,18 @@ CLUSTERS = [
                    "但语义对齐仍依赖合成标注，「为什么这么设计」的设计意图几乎没人建模。"
                    "四是**序列长度成为新瓶颈**：工业零件细粒度复杂，需要更长的参数化序列才能定义，而 Transformer 的二次复杂度与既有数据集偏短偏简"
                    "（DeepCAD 平均长 15、最大 60）共同限制了这一簇的上限——Mamba-CAD 换用状态空间模型并把 ABC 用脚本反解成长序列，"
-                   "把有效序列平均长从 27.78 抬到 36.75、长度≥60 的有效序列比例从 51.82% 抬到 85.18%。",
-        "limitation": "数据集稀缺、命令类型/参数种类有限，表达能力受限于预设操作集；序列长度受 Transformer 二次复杂度与数据集长度上限双重限制；BRep 里的 fillet/chamfer 等常用命令难以反解回参数化序列",
+                   "把有效序列平均长从 27.78 抬到 36.75、长度≥60 的有效序列比例从 51.82% 抬到 85.18%。"
+                   "五是**监督表示的粒度成为被研究的变量**：Intent2CAD 指出社区长期默认「原始 primitive 轨迹是唯一诚实的监督」是错的——"
+                   "在基础模型、数据划分、文本指令与解码配置完全一致的前提下，只把目标代码从低层操作改写成语义特征（rect/slot/fillet/array）"
+                   "与显式参数关系，无效率就从 2.39% 降到 0.22%、API 恢复达 99.96%，零样本意图保持编辑成功率从 41.80% 抬到 92.50%——"
+                   "「代码长什么样」直接决定模型学到的是结构还是形状。",
+        "limitation": "数据集稀缺、命令类型/参数种类有限，表达能力受限于预设操作集；序列长度受 Transformer 二次复杂度与数据集长度上限双重限制；BRep 里的 fillet/chamfer 等常用命令难以反解回参数化序列；语义提升只覆盖一组保守可恢复的特征，长尾工程特征仍留在 primitive 层，且语义与参数关系的暴露不等于完整约束系统",
         "limitation_label": "存在的不足",
         "papers": ["deepcad_", "text2cad_", "cad_llama_", "text_to_cad_generation_through",
                    "cad_gpt_", "gencad_", "cad_tokenize", "cadmium_", "freecad_",
                    "plan_then_act_", "pointer_cad_v2",
                    "pointer_cad_unifying", "fusion_360_gallery",
-                   "mamba_cad_"],
+                   "mamba_cad_", "intent2cad_how_semantic_parametr"],
     },
     {
         "title": "让 LLM 写出能跑、几何正确的 CAD 代码",

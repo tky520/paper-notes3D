@@ -1,8 +1,8 @@
 ---
 title: >-
-  3D生成与编辑 · ICCV 论文汇总 · 6 篇论文解读
+  3D生成与编辑 · ICCV 论文汇总 · 7 篇论文解读
 description: >-
-  6 篇 ICCV（ICCV）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
+  7 篇 ICCV（ICCV）论文解读，聚焦 3D 生成与编辑方向，涵盖 B-rep/CAD 生成、仿真反馈对齐、结构强度优化、关节化建模等。每篇含一句话总结、背景动机、方法详解、实验关键数据与局限展望。
 tags:
   - "ICCV"
   - "3D生成与编辑"
@@ -13,6 +13,8 @@ item_list:
     t: "CAD-Assistant: Tool-Augmented VLLMs as Generic CAD Task Solvers"
   - u: "cad_recode_reverse_engineering_cad_code_from_point_clouds/"
     t: "CAD-Recode: Reverse Engineering CAD Code from Point Clouds"
+  - u: "cmt_a_cascade_mar_with_topology_predictor_for_multimodal_conditional/"
+    t: "CMT: A Cascade MAR with Topology Predictor for Multimodal Conditional CAD Generation"
   - u: "dso_aligning_3d_generators_with_simulation_feedback_for_physical/"
     t: "DSO: Aligning 3D Generators with Simulation Feedback for Physical Soundness"
   - u: "adding_conditional_control_to_text_to_image_diffusion_models_controlnet/"
@@ -21,16 +23,20 @@ item_list:
     t: "X-Mesh: Towards Fast and Accurate Text-driven 3D Stylization via Dynamic Textual Guidance"
   - u: "deepcad_a_deep_generative_network_for_computer_aided_design_models/"
     t: "DeepCAD: A Deep Generative Network for Computer-Aided Design Models"
-item_total: 6
+item_total: 7
 ---
 
 # 📹 ICCV
 
-**3D生成与编辑** · **6** 篇论文解读 · ICCV
+**3D生成与编辑** · **7** 篇论文解读 · ICCV
 
-📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (17)](../SIGGRAPH/index.md) · [📷 CVPR (26)](../CVPR/index.md) · [🤖 AAAI (8)](../AAAI/index.md) · [🔬 ICLR (10)](../ICLR/index.md) · [🧪 ICML (7)](../ICML/index.md) · [🧠 NeurIPS (11)](../NeurIPS/index.md) · [👁️ ECCV (2)](../ECCV/index.md) · [📂 others (26)](../others/index.md)
+📌 **同领域跨会议浏览：** [🎨 SIGGRAPH (17)](../SIGGRAPH/index.md) · [📷 CVPR (26)](../CVPR/index.md) · [🤖 AAAI (8)](../AAAI/index.md) · [🔬 ICLR (10)](../ICLR/index.md) · [🧪 ICML (7)](../ICML/index.md) · [🧠 NeurIPS (13)](../NeurIPS/index.md) · [👁️ ECCV (3)](../ECCV/index.md) · [📂 others (26)](../others/index.md)
 
-## 全部论文（6 篇）
+## 全部论文（7 篇）
+
+### B-rep 直接生成 { #c1 }
+
+**[CMT: A Cascade MAR with Topology Predictor for Multimodal Conditional CAD Generation](cmt_a_cascade_mar_with_topology_predictor_for_multimodal_conditional.md)** · 2025 : MIT 与上海交大提出 CMT——针对现有 CAD 生成"表示过度简化、架构无法支撑多模态设计需求"的问题，提出**首个基于 B-Rep 表示的多模态 CAD 生成框架**：用**级联 MAR**（Masked Autoregressive Network）先在连续 token 空间生成边、再以已生成的边为条件生成曲面，显式捕获 B-Rep 的"边勾勒曲面"拓扑先验（消融显示相对单网络同步生成带来 Coverage +9.91%、Valid +22.96%）；再用一个 cross-attention **拓扑预测器**直接从紧凑 token 预测边—曲面邻接矩阵来组装完整 B-rep（256 个模型仅 0.038 秒，比 Point2CAD 后处理快 4200 倍以上）；配套发布 **mmABC 数据集（1,353,251 个带点云、文本、14 视图标注的 B-rep 模型）**。ABC 无条件生成上 Coverage 57.92→68.60（+10.68）、Valid 48.2→58.5（+10.3），图像条件生成 Chamfer 改善 4.01，文本条件在 GPT-4o 与人工评估中分别以 75%/80% 胜率领先。
 
 ### 命令序列生成 { #c2 }
 

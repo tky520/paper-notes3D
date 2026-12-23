@@ -1,8 +1,8 @@
 ---
 title: >-
-  113 篇 3D 生成与编辑顶会论文解读 · 每篇 5 分钟读懂核心思想
+  117 篇 3D 生成与编辑顶会论文解读 · 每篇 5 分钟读懂核心思想
 description: >-
-  113 篇 3D 生成与编辑方向论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，按会议年份与聚焦问题双重分类。
+  117 篇 3D 生成与编辑方向论文解读，覆盖 SIGGRAPH / CVPR / AAAI / ICLR / ICML / NeurIPS / ICCV / ECCV 及 arXiv、ACM TOG、TMLR 等来源，按会议年份与聚焦问题双重分类。
 tags:
   - "3D 生成"
   - "3D 编辑"
@@ -24,7 +24,7 @@ hide:
 <p class="hero-subtitle">B-rep / CAD 生成 · 仿真反馈对齐 · 结构强度优化 · 关节化建模<br>覆盖 SIGGRAPH · CVPR · AAAI · ICLR · ICML · NeurIPS · ICCV · ECCV 等会议<br>持续更新中</p>
 
 <div class="hero-stats" markdown>
-<div class="stat"><span class="stat-number">113</span><span class="stat-label">篇笔记</span></div>
+<div class="stat"><span class="stat-number">117</span><span class="stat-label">篇笔记</span></div>
 <div class="stat"><span class="stat-number">8</span><span class="stat-label">个会议</span></div>
 [<span class="stat-number">9</span><span class="stat-label">个聚焦问题 →</span>](3D生成与编辑/问题聚类.md){ .stat .stat--link }
 </div>
@@ -230,7 +230,7 @@ hide:
 
 ### 🧠 [NeurIPS](3D生成与编辑/NeurIPS/index.md)
 
-<div class="conf-count">11 篇 · 6 个聚焦的问题 · 2017–2026</div>
+<div class="conf-count">13 篇 · 7 个聚焦的问题 · 2017–2026</div>
 
 <div class="area-groups" markdown>
 
@@ -244,7 +244,8 @@ hide:
 <div class="area-group" markdown>
 <div class="area-group-label">表示与生成</div>
 <div class="area-tags" markdown>
-[命令序列生成 1](3D生成与编辑/NeurIPS/index.md#c2){ .area-tag }
+[B-rep 直接生成 1](3D生成与编辑/NeurIPS/index.md#c1){ .area-tag }
+[命令序列生成 2](3D生成与编辑/NeurIPS/index.md#c2){ .area-tag }
 [LLM 生成代码 1](3D生成与编辑/NeurIPS/index.md#c3){ .area-tag }
 </div>
 </div>
@@ -272,7 +273,7 @@ hide:
 
 ### 📹 [ICCV](3D生成与编辑/ICCV/index.md)
 
-<div class="conf-count">6 篇 · 5 个聚焦的问题 · 2021–2025</div>
+<div class="conf-count">7 篇 · 6 个聚焦的问题 · 2021–2025</div>
 
 <div class="area-groups" markdown>
 
@@ -286,6 +287,7 @@ hide:
 <div class="area-group" markdown>
 <div class="area-group-label">表示与生成</div>
 <div class="area-tags" markdown>
+[B-rep 直接生成 1](3D生成与编辑/ICCV/index.md#c1){ .area-tag }
 [命令序列生成 1](3D生成与编辑/ICCV/index.md#c2){ .area-tag }
 [LLM 生成代码 1](3D生成与编辑/ICCV/index.md#c3){ .area-tag }
 </div>
@@ -313,14 +315,14 @@ hide:
 
 ### 👁️ [ECCV](3D生成与编辑/ECCV/index.md)
 
-<div class="conf-count">2 篇 · 2 个聚焦的问题 · 2026</div>
+<div class="conf-count">3 篇 · 2 个聚焦的问题 · 2026</div>
 
 <div class="area-groups" markdown>
 
 <div class="area-group" markdown>
 <div class="area-group-label">表示与生成</div>
 <div class="area-tags" markdown>
-[B-rep 直接生成 1](3D生成与编辑/ECCV/index.md#c1){ .area-tag }
+[B-rep 直接生成 2](3D生成与编辑/ECCV/index.md#c1){ .area-tag }
 [命令序列生成 1](3D生成与编辑/ECCV/index.md#c2){ .area-tag }
 </div>
 </div>

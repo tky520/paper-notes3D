@@ -2,7 +2,7 @@
 
 **5 分钟读懂一篇论文，一个仓库读懂 3D 生成与编辑。**
 
-- 📖 **113** 篇论文解读（B-rep / CAD 生成、仿真反馈对齐、结构强度优化、关节化建模）
+- 📖 **117** 篇论文解读（B-rep / CAD 生成、仿真反馈对齐、结构强度优化、关节化建模）
 - 🏛️ 覆盖 SIGGRAPH · CVPR · AAAI · ICLR · ICML · NeurIPS · ICCV · ECCV，以及 arXiv / TMLR / 期刊
 - 🔬 每篇含：一句话总结 · 背景与动机 · 核心问题 · 方法详解 · 实验关键数据 · 与相关工作对比 · 局限与展望
 - 🔄 持续更新中
@@ -20,16 +20,16 @@
 | 🤖 AAAI | AAAI | 8 | [AAAI/index.md →](docs/3D生成与编辑/AAAI/index.md) |
 | 🔬 ICLR | ICLR | 10 | [ICLR/index.md →](docs/3D生成与编辑/ICLR/index.md) |
 | 🧪 ICML | ICML | 7 | [ICML/index.md →](docs/3D生成与编辑/ICML/index.md) |
-| 🧠 NeurIPS | NeurIPS | 11 | [NeurIPS/index.md →](docs/3D生成与编辑/NeurIPS/index.md) |
-| 📹 ICCV | ICCV | 6 | [ICCV/index.md →](docs/3D生成与编辑/ICCV/index.md) |
-| 👁️ ECCV | ECCV | 2 | [ECCV/index.md →](docs/3D生成与编辑/ECCV/index.md) |
+| 🧠 NeurIPS | NeurIPS | 13 | [NeurIPS/index.md →](docs/3D生成与编辑/NeurIPS/index.md) |
+| 📹 ICCV | ICCV | 7 | [ICCV/index.md →](docs/3D生成与编辑/ICCV/index.md) |
+| 👁️ ECCV | ECCV | 3 | [ECCV/index.md →](docs/3D生成与编辑/ECCV/index.md) |
 | 📂 others | arXiv / TMLR / 期刊 / 专题会议 | 26 | [others/index.md →](docs/3D生成与编辑/others/index.md) |
 
 ## 🗂️ 研究领域
 
 | 文件夹 | 领域 | 笔记数 |
 |---|---|---|
-| `3D生成与编辑/` | 🧊  3D 生成与编辑 | 113 |
+| `3D生成与编辑/` | 🧊  3D 生成与编辑 | 117 |
 
 ## 📂 目录结构
 
@@ -95,6 +95,7 @@ python scripts/build.py    # 重新生成 docs/ 与全部索引，并自动重�
 
 ## 🔄 更新日志
 
+- **v1.5.0**（2026-12-23）：117 篇（新增 4 篇）——**CMT**（ICCV 2025，级联 MAR + 拓扑预测器的多模态 B-rep 生成，配 mmABC 130 万）、**DreamCAD**（ECCV 2026，可微参数曲面 + 可微 tessellation，只需点级监督，配 CADCap-1M 1100 万描述）、**SO3brep**（NeurIPS 2026，B-rep 面邻接图上的 SO(3) 等变消息传递）、**Intent2CAD**（NeurIPS 2026，语义-参数化监督粒度如何塑造 text-to-CAD，配 IntentCAD-100K）；ICCV 6→7、ECCV 2→3、NeurIPS 11→13
 - **v1.4.1**（2026-12-23）：更正三篇论文的会议归属——**PhysForge**（arXiv → ICML 2026）、**PhyScene3D**（arXiv → ICML 2026）、**TIGON / Text-Image Conditioned 3D Generation**（arXiv → CVPR 2026），随迁入对应会议索引（CVPR 25→26、ICML 5→7、others 29→26），旧 `others/` 路径留跳转桩
 - **v1.4.0**（2026-12-23）：113 篇（新增 4 篇 AAAI 论文）——**DensiCrafter**（AAAI 2026，物理约束空心结构生成，进物理可行性簇）、**SceneFabric**（AAAI 2027，语言编译成可执行动态场景，进 LLM 生成代码簇）、**Mamba-CAD**（AAAI 2025，Mamba 状态空间模型做参数化 CAD 序列生成，进命令序列生成簇）、**CAD-RL**（AAAI 2026，CoT 冷启动 + RL 后训练写 CadQuery 代码，发布 ExeCAD 数据集，进 LLM 生成代码簇）；AAAI 4→8 篇
 - **v1.3.1**（2026-12-22）：DTGBrepGen 会议归属更正为 **CVPR 2025**（原按 arXiv 2025 归在 others），随迁入 CVPR 索引（CVPR 24→25、others 30→29），旧 `others/` 路径留跳转桩；本轮其余新增条目（CLIP / VQ-VAE / LoRA）此前已收录
