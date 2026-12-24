@@ -510,12 +510,14 @@ def main():
             lines.append("### %s { #%s }" % (cshort(ci), frag))
             lines.append("")
             for n in sorted(cl, key=lambda x: (-int(x["year"] or 0), x["h1"])):
+                # 年份前置并标红（样式见 docs/stylesheets/extra.css .pn-year）
+                yr = '<span class="pn-year">%s</span>' % (n["year"] or "未标注年份")
                 if conf == "others":
-                    tag = " · %s" % (n["venue"] or "其他")
+                    prefix = "%s · %s · " % (yr, n["venue"] or "其他")
                 else:
-                    tag = " · %s" % (n["year"] or "未标注年份")
-                lines.append("**[%s](%s.md)**%s : %s"
-                             % (n["h1"], n["slug"], tag, n["summary"]))
+                    prefix = "%s · " % yr
+                lines.append("%s**[%s](%s.md)** : %s"
+                             % (prefix, n["h1"], n["slug"], n["summary"]))
                 lines.append("")
 
         lines.append("## 全部论文（%d 篇）" % len(items))

@@ -415,3 +415,13 @@ body {
   background: var(--md-default-fg-color--lightest);
   color: var(--md-accent-fg-color);
 }
+
+/* ── 会议索引页：论文条目前的红色年份 ── */
+.pn-year {
+  color: #d9364e;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+[data-md-color-scheme="slate"] .pn-year {
+  color: #ff6b7f;
+}
